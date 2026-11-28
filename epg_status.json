@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:07:18.412407+00:00",
+  "generated_at": "2026-11-28T23:07:18.447196+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -16,122 +16,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-11-28",
-      "time": "03:30",
-      "title": "San Antonio Spurs-Los Angeles Lakers",
-      "broadcasters": [
-        "Amazon Prime Video Italy"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "13:00",
-      "title": "Juventus-Hellas Verona",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "15:00",
-      "title": "Ascoli-Virtus Entella",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "15:00",
-      "title": "Carrarese-Juve Stabia",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "15:00",
-      "title": "Empoli-Hellas Verona",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "15:00",
-      "title": "GP Valencia",
-      "broadcasters": [
-        "Sky Sport MotoGP",
-        "TV8",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "15:30",
-      "title": "Hamburg-Bayern Munich",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "15:30",
-      "title": "Slalom Gigante F (1a manche): 1a manche",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "17:15",
-      "title": "Vicenza-Cesena",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "17:40",
-      "title": "England Rugby-New Zealand Rugby",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "17:40",
-      "title": "Inghilterra-Nuova Zelanda",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "18:30",
-      "title": "Slalom Gigante F (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "19:30",
-      "title": "Palermo-Benevento",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "time": "19:45",
-      "title": "Copper Mountain. Super G M",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
     {
       "date": "2026-11-29",
       "time": "11:00",
