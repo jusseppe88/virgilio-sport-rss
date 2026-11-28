@@ -8,13 +8,20 @@
   ],
   "unresolved_broadcasters": [
     "Amazon Prime Video Italy",
-    "DAZN Italy",
     "Dazn",
     "Eurosport",
     "Mediaset Infinity",
     "Sky"
   ],
   "unmatched_events": [
+    {
+      "date": "2026-11-28",
+      "time": "03:30",
+      "title": "San Antonio Spurs-Los Angeles Lakers",
+      "broadcasters": [
+        "Amazon Prime Video Italy"
+      ]
+    },
     {
       "date": "2026-11-28",
       "time": "13:00",
@@ -53,8 +60,16 @@
       "title": "GP Valencia",
       "broadcasters": [
         "Sky Sport MotoGP",
-        "Sky Sport 1",
-        "TV8"
+        "TV8",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "time": "15:30",
+      "title": "Hamburg-Bayern Munich",
+      "broadcasters": [
+        "Sky Sport Max"
       ]
     },
     {
@@ -71,6 +86,22 @@
       "title": "Vicenza-Cesena",
       "broadcasters": [
         "Dazn"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "time": "17:40",
+      "title": "England Rugby-New Zealand Rugby",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "time": "17:40",
+      "title": "Inghilterra-Nuova Zelanda",
+      "broadcasters": [
+        "Sky Sport Arena"
       ]
     },
     {
@@ -236,6 +267,22 @@
     },
     {
       "date": "2026-11-30",
+      "time": "01:30",
+      "title": "Houston Rockets-Los Angeles Lakers",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "time": "14:30",
+      "title": "Italia-Portogallo",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-11-30",
       "time": "20:30",
       "title": "Catanzaro-Avellino",
       "broadcasters": [
@@ -252,10 +299,51 @@
     },
     {
       "date": "2026-12-01",
+      "time": "02:00",
+      "title": "Chicago Bulls-New York Knicks",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "time": "17:30",
       "title": "Finlandia-Italia",
       "broadcasters": [
         "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "time": "18:30",
+      "title": "Budapest-Milano",
+      "broadcasters": [
+        "Sky Sport 1",
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "time": "19:00",
+      "title": "Dresdner SC-Conegliano",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "time": "20:30",
+      "title": "Manchester City-Leeds United",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "time": "20:30",
+      "title": "Novara-Rzeszow",
+      "broadcasters": [
+        "Sky Sport Max"
       ]
     },
     {
@@ -265,6 +353,14 @@
       "broadcasters": [
         "Mediaset Infinity",
         "Italia 1"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "time": "21:15",
+      "title": "Brentford-Arsenal",
+      "broadcasters": [
+        "Sky Sport Arena"
       ]
     },
     {
@@ -302,6 +398,22 @@
     },
     {
       "date": "2026-12-03",
+      "time": "19:00",
+      "title": "Tent Obrenovac-Scandicci",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "time": "19:45",
+      "title": "Hapoel Tel Aviv-Olimpia Milano",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-03",
       "time": "21:00",
       "title": "Juventus-Sassuolo",
       "broadcasters": [
@@ -312,9 +424,107 @@
     {
       "date": "2026-12-03",
       "time": "21:00",
+      "title": "Tottenham-Fulham",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "time": "21:00",
       "title": "Virtus Bologna-Partizan",
       "broadcasters": [
         "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "time": "21:45",
+      "title": "Virtus Bologna-Partizan Belgrado",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "13:55",
+      "title": "Al Khaleej-Al Ittihad",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "16:00",
+      "title": "Roma-Bologna",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "18:30",
+      "title": "Al Nassr-Al Qadsiah",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "19:00",
+      "title": "Beaver Creek. Discesa Libera M",
+      "broadcasters": [
+        "Eurosport",
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "19:00",
+      "title": "Zalgiris-Dubai Basketball",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "20:30",
+      "title": "Audace Cerignola-Sorrento",
+      "broadcasters": [
+        "Sky Sport Max",
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "20:30",
+      "title": "Bayern Monaco-Paderborn",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "20:30",
+      "title": "Livorno-Vis Pesaro",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "20:30",
+      "title": "Pisa-Sampdoria",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "20:45",
+      "title": "Bologna-Roma",
+      "broadcasters": [
+        "Dazn"
       ]
     }
   ]
