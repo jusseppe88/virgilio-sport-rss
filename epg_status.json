@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:07:18.384755+00:00",
+  "generated_at": "2026-11-29T23:07:18.389559+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -24,141 +24,6 @@
     "Sky Sport"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-11-29",
-      "time": "05:45",
-      "title": "Adelaide Grand Final Race 37",
-      "broadcasters": [
-        "Sky Sport"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "11:00",
-      "title": "GP Valencia",
-      "broadcasters": [
-        "Sky Sport MotoGP",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "12:15",
-      "title": "GP Valencia",
-      "broadcasters": [
-        "Sky Sport MotoGP",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "14:00",
-      "title": "GP Valencia",
-      "broadcasters": [
-        "Sky Sport MotoGP",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "14:15",
-      "title": "Vicenza-Roma",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "15:00",
-      "title": "Modena-Padova",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "15:00",
-      "title": "Sudtirol-Mantova",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "15:00",
-      "title": "Verona-Trentino",
-      "broadcasters": [
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "16:30",
-      "title": "Slalom F (1a manche): 1a manche",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "17:00",
-      "title": "GP Qatar",
-      "broadcasters": [
-        "Sky Sport F1",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "17:15",
-      "title": "Sampdoria-Cremonese",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "18:00",
-      "title": "Bosnia ed Erzegovina-Lituania",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "18:00",
-      "title": "Slalom Gigante M (1a manche): 1a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "19:30",
-      "title": "Arezzo-Pisa",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "19:30",
-      "title": "Slalom F (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "time": "21:00",
-      "title": "Slalom Gigante M (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
     {
       "date": "2026-11-30",
       "time": "00:30",
@@ -326,14 +191,6 @@
     {
       "date": "2026-12-03",
       "time": "21:00",
-      "title": "Tottenham-Fulham",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time": "21:00",
       "title": "Virtus Bologna-Partizan",
       "broadcasters": [
         "Sky Sport Basket"
@@ -489,14 +346,6 @@
       "date": "2026-12-05",
       "time": "15:00",
       "title": "Modena-Arezzo",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "15:00",
-      "title": "Monza-Como",
       "broadcasters": [
         "Dazn"
       ]
