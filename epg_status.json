@@ -13,9 +13,18 @@
     "Dazn",
     "Eurosport",
     "Mediaset Infinity",
-    "Sky"
+    "Sky",
+    "Sky Sport"
   ],
   "unmatched_events": [
+    {
+      "date": "2026-11-29",
+      "time": "05:45",
+      "title": "Adelaide Grand Final Race 37",
+      "broadcasters": [
+        "Sky Sport"
+      ]
+    },
     {
       "date": "2026-11-29",
       "time": "11:00",
@@ -403,6 +412,241 @@
       "title": "Bologna-Roma",
       "broadcasters": [
         "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "10:30",
+      "title": "Fiorentina-Cagliari",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "13:00",
+      "title": "1. FC Norimberga-Bochum",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "13:00",
+      "title": "Torino-Inter",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "13:30",
+      "title": "Chelsea-Liverpool",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "14:30",
+      "title": "Inter U23-Bari",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "15:00",
+      "title": "Cesena-Carrarese",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "15:00",
+      "title": "Mantova-Ascoli",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "15:00",
+      "title": "Modena-Arezzo",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "15:00",
+      "title": "Monza-Como",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "15:30",
+      "title": "Bayer Leverkusen-Borussia Moenchengladbach",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "16:00",
+      "title": "Aston Villa-Crystal Palace",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "16:00",
+      "title": "Bournemouth-Hull City",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "16:00",
+      "title": "Manchester United-Coventry City",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "17:15",
+      "title": "Padova-Vicenza",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "17:30",
+      "title": "Casertana-Potenza",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "17:30",
+      "title": "Forli-Spezia",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "17:30",
+      "title": "Slalom Gigante F (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "18:00",
+      "title": "Frosinone-Inter",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "18:30",
+      "title": "Eintracht Francoforte-Werder Brema",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "18:30",
+      "title": "Nottingham Forest-Brighton",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "19:00",
+      "title": "Beaver Creek. Super G M",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "19:30",
+      "title": "Juve Stabia-Benevento",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "19:30",
+      "title": "Reyer Venezia-Derthona Tortona",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "20:30",
+      "title": "Slalom Gigante F (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "20:45",
+      "title": "Glasgow Warriors-Benetton Treviso",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "20:45",
+      "title": "Napoli-Lecce",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "20:45",
+      "title": "Zebre-Munster",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "21:00",
+      "title": "Brentford-Manchester City",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "21:15",
+      "title": "Italia-Finlandia",
+      "broadcasters": [
+        "Rai 2"
       ]
     }
   ]
