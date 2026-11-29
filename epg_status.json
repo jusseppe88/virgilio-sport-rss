@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:07:18.436916+00:00",
+  "generated_at": "2026-11-29T19:07:18.431088+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -358,6 +358,14 @@
       "date": "2026-12-04",
       "time": "16:00",
       "title": "Roma-Bologna",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "18:30",
+      "title": "Al Nassr-Al Qadsiah",
       "broadcasters": [
         "Sportitalia"
       ]
