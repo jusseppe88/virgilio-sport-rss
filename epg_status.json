@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:07:18.505741+00:00",
+  "generated_at": "2026-11-30T18:07:12.053282+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -13,7 +13,8 @@
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "Okko Спорт (RU) · 1201: nessun programma futuro importato"
+    "Okko Спорт (RU) · 1201: nessun programma futuro importato",
+    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Dazn",
