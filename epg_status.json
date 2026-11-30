@@ -16,12 +16,10 @@
     "Okko Спорт (RU) · 1201: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
-    "Amazon Prime Video Italy",
     "Dazn",
     "Eurosport",
     "Mediaset Infinity",
-    "Sky",
-    "Sky Sport"
+    "Sky"
   ],
   "unmatched_events": [
     {
@@ -494,6 +492,225 @@
       "title": "Italia-Finlandia",
       "broadcasters": [
         "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "08:00",
+      "title": ".",
+      "broadcasters": [
+        "Eurosport 2",
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "12:30",
+      "title": "Catania-Cavese",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "12:30",
+      "title": "Genoa-Torino",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "12:30",
+      "title": "Pianese-Reggiana",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "12:30",
+      "title": "Treviso-Arzignano V.",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "13:30",
+      "title": "Wolfsburg-Magdegburg",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "14:00",
+      "title": "GP Abu Dhabi",
+      "broadcasters": [
+        "Sky Sport F1"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "14:30",
+      "title": "Union Brescia-Juventus Next Gen",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "15:00",
+      "title": "Avellino-Sudtirol",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "15:00",
+      "title": "Civitanova-Trento",
+      "broadcasters": [
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "15:00",
+      "title": "Cremonese-Catanzaro",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "15:00",
+      "title": "Lazio-Atalanta",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "15:00",
+      "title": "Newcastle-Sunderland",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "15:30",
+      "title": "Schalke-Borussia Dortmund",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "16:00",
+      "title": "CantÃ¹-Varese",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "17:00",
+      "title": "Slalom Gigante F (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "17:15",
+      "title": "Hellas Verona-Palermo",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "17:30",
+      "title": "Grosseto-Atalanta U23",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "17:30",
+      "title": "SV 07 Elversberg-VfB Stoccarda",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "17:30",
+      "title": "Scafatese-Casarano",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "17:30",
+      "title": "Tottenham-Arsenal",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "18:00",
+      "title": "Juventus-Udinese",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "18:00",
+      "title": "Slalom Gigante M (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "19:30",
+      "title": "Virtus Entella-Empoli",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "20:00",
+      "title": "Slalom Gigante F (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "20:45",
+      "title": "Milan-Parma",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "21:00",
+      "title": "Slalom Gigante M (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport"
       ]
     }
   ]
