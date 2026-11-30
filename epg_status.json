@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-11-30T18:07:12.053282+00:00",
+  "generated_at": "2026-11-30T19:07:18.476515+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "ACI Sport TV (IT) · 228: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 253 · 253: nessun programma futuro importato",
-    "Sky Sport 254 · 254: nessun programma futuro importato",
-    "Sky Sport 255 · 255: nessun programma futuro importato",
-    "Sky Sport 256 · 256: nessun programma futuro importato",
-    "Sky Sport 257 · 257: nessun programma futuro importato",
+    "Sky Sport 253 · 253: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 254 · 254: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 255 · 255: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 256 · 256: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "Okko Спорт (RU) · 1201: nessun programma futuro importato",
@@ -94,14 +93,6 @@
       "title": "Dresdner SC-Conegliano",
       "broadcasters": [
         "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "time": "20:30",
-      "title": "Manchester City-Leeds United",
-      "broadcasters": [
-        "Sky Sport Calcio"
       ]
     },
     {
@@ -198,14 +189,6 @@
       "date": "2026-12-04",
       "time": "16:00",
       "title": "Roma-Bologna",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "18:30",
-      "title": "Al Nassr-Al Qadsiah",
       "broadcasters": [
         "Sportitalia"
       ]
