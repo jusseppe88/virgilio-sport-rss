@@ -32,6 +32,14 @@
     {
       "date": "2026-12-02",
       "time": "20:30",
+      "title": "Cisterna-Civitanova",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "time": "20:30",
       "title": "Novara-Rzeszow",
       "broadcasters": [
         "Sky Sport Max"
@@ -576,6 +584,154 @@
       "title": "Slalom Gigante M (2a manche): 2a manche",
       "broadcasters": [
         "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "12:30",
+      "title": "Benevento-Padova",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "14:00",
+      "title": "Napoli-Bruges",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:00",
+      "title": "Carrarese-Pisa",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:00",
+      "title": "Vicenza-Mantova",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "16:00",
+      "title": "Campobasso-Spezia",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "16:30",
+      "title": "Altamura-Desenzano",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "17:15",
+      "title": "Ascoli-Juve Stabia",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "18:45",
+      "title": "Viking-Feyenoord",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "18:45",
+      "title": "Villarreal-Sabah",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "19:30",
+      "title": "Sampdoria-Modena",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "20:30",
+      "title": "Civitanova-Trento",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "title": "AEK Atene-Galatasaray",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "title": "Aston Villa-PSG",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "title": "Barcellona-Manchester City",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "title": "Bayern Monaco-Slavia Praga",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "title": "Manchester United-Lipsia",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "title": "Napoli-Bruges",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:00",
+      "title": "Roma-Sporting",
+      "broadcasters": [
+        "Sky"
       ]
     }
   ]
