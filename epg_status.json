@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:07:18.491517+00:00",
+  "generated_at": "2026-12-01T07:07:18.721847+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -13,6 +13,7 @@
     "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "Okko Спорт (RU) · 1201: nessun programma futuro importato",
+    "Setanta Sports 2 (Baltic, RU audio) · 1203: soltanto voci generiche o finestre troppo lunghe",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
