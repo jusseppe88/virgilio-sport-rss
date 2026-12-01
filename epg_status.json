@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:07:18.721847+00:00",
+  "generated_at": "2026-12-01T08:07:18.506860+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -128,22 +128,6 @@
       "broadcasters": [
         "Mediaset Infinity",
         "Italia 1"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time": "21:00",
-      "title": "Virtus Bologna-Partizan",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time": "21:45",
-      "title": "Virtus Bologna-Partizan Belgrado",
-      "broadcasters": [
-        "Sky Sport 1"
       ]
     },
     {
