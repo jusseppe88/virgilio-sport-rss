@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:07:18.443034+00:00",
+  "generated_at": "2026-12-01T23:07:18.423739+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -21,39 +21,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-01",
-      "time": "01:30",
-      "title": "Houston-L.A. Lakers",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "time": "02:00",
-      "title": "Chicago Bulls-New York Knicks",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "time": "17:30",
-      "title": "Finlandia-Italia",
-      "broadcasters": [
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "time": "18:30",
-      "title": "Budapest-Milano",
-      "broadcasters": [
-        "Sky Sport 1",
-        "Sky Sport Arena"
-      ]
-    },
     {
       "date": "2026-12-02",
       "time": "19:00",
@@ -569,16 +536,6 @@
       "title": "Tottenham-Arsenal",
       "broadcasters": [
         "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "18:00",
-      "title": "Juventus-Udinese",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport Calcio"
       ]
     },
     {
