@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-12-02T18:07:27.451598+00:00",
+  "generated_at": "2026-12-02T19:07:27.915300+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 253 · 253: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 254 · 254: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 254 · 254: nessun programma futuro importato",
     "Sky Sport 255 · 255: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 256 · 256: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 258 · 258: nessun programma futuro importato",
-    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
+    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
+    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Dazn",
