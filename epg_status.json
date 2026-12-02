@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:07:18.444023+00:00",
+  "generated_at": "2026-12-02T08:07:18.409098+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -27,14 +27,6 @@
       "title": "Dresdner SC-Conegliano",
       "broadcasters": [
         "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "time": "20:30",
-      "title": "Cisterna-Civitanova",
-      "broadcasters": [
-        "Rai Sport"
       ]
     },
     {
@@ -113,14 +105,6 @@
     },
     {
       "date": "2026-12-04",
-      "time": "16:00",
-      "title": "Roma-Bologna",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-04",
       "time": "19:00",
       "title": "Beaver Creek. Discesa Libera M",
       "broadcasters": [
@@ -130,49 +114,8 @@
     },
     {
       "date": "2026-12-04",
-      "time": "19:00",
-      "title": "Zalgiris-Dubai Basketball",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:30",
-      "title": "Audace Cerignola-Sorrento",
-      "broadcasters": [
-        "Sky Sport Max",
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:30",
-      "title": "Bayern Monaco-Paderborn",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:30",
-      "title": "Livorno-Vis Pesaro",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-04",
       "time": "20:30",
       "title": "Pisa-Sampdoria",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:45",
-      "title": "Bologna-Roma",
       "broadcasters": [
         "Dazn"
       ]
