@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:07:27.421490+00:00",
+  "generated_at": "2026-12-02T23:07:08.725927+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -21,22 +21,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-02",
-      "time": "19:00",
-      "title": "Dresdner SC-Conegliano",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "time": "20:30",
-      "title": "Novara-Rzeszow",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
     {
       "date": "2026-12-03",
       "time": "02:00",
@@ -574,15 +558,6 @@
       "title": "Ascoli-Juve Stabia",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "18:45",
-      "title": "Viking-Feyenoord",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport Arena"
       ]
     },
     {
