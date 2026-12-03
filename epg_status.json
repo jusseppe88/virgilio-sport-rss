@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:07:27.515349+00:00",
+  "generated_at": "2026-12-03T23:07:27.500364+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -16,55 +16,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-03",
-      "time": "02:00",
-      "title": "Chicago-New York",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time": "05:00",
-      "title": "Golden State Warriors-Utah Jazz",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time": "18:30",
-      "title": "Al Hilal-Al Diriyah",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time": "19:00",
-      "title": "Beaver Creek. Discesa Libera M",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time": "19:00",
-      "title": "Tent Obrenovac-Scandicci",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "time": "19:45",
-      "title": "Hapoel Tel Aviv-Olimpia Milano",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
     {
       "date": "2026-12-04",
       "time": "13:55",
