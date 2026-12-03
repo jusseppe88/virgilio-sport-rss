@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:07:27.637178+00:00",
+  "generated_at": "2026-12-03T14:07:27.888975+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -12,8 +12,7 @@
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "Setanta Sports 2 (Baltic, RU audio) · 1203: nessun programma futuro importato",
-    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
+    "Setanta Sports 2 (Baltic, RU audio) · 1203: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Dazn",
@@ -122,14 +121,6 @@
     },
     {
       "date": "2026-12-05",
-      "time": "13:30",
-      "title": "Chelsea-Liverpool",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-05",
       "time": "14:30",
       "title": "Inter U23-Bari",
       "broadcasters": [
@@ -222,14 +213,6 @@
       "title": "Slalom Gigante F (1a manche): 1a manche",
       "broadcasters": [
         "Eurosport"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "18:00",
-      "title": "Frosinone-Inter",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
