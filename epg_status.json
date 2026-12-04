@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-04T13:07:27.845095+00:00",
+  "generated_at": "2026-12-04T14:07:27.500581+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport24 (IT) · 200: nessun programma futuro importato",
-    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
+    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
     "Amazon Prime Video",
@@ -215,14 +214,6 @@
       "title": "Hellas Verona-Palermo",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "17:30",
-      "title": "SV 07 Elversberg-VfB Stoccarda",
-      "broadcasters": [
-        "Sky Sport Max"
       ]
     },
     {
