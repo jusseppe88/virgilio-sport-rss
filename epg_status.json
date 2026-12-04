@@ -8,9 +8,9 @@
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
+    "Amazon Prime Video",
     "Dazn",
     "Eurosport",
-    "Mediaset Infinity",
     "Sky"
   ],
   "unmatched_events": [
@@ -33,10 +33,26 @@
     },
     {
       "date": "2026-12-04",
+      "time": "19:00",
+      "title": "Roma-Ortigia",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-04",
       "time": "20:30",
       "title": "Pisa-Sampdoria",
       "broadcasters": [
         "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "time": "20:50",
+      "title": "Cuneo-Brescia",
+      "broadcasters": [
+        "Rai Sport"
       ]
     },
     {
@@ -73,18 +89,11 @@
     },
     {
       "date": "2026-12-05",
-      "time": "17:30",
-      "title": "Slalom Gigante F (1a manche): 1a manche",
-      "broadcasters": [
-        "Eurosport"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "19:00",
+      "time": "18:30",
       "title": "Beaver Creek. Super G M",
       "broadcasters": [
-        "Eurosport"
+        "Eurosport",
+        "Rai Sport"
       ]
     },
     {
@@ -97,18 +106,18 @@
     },
     {
       "date": "2026-12-05",
-      "time": "20:30",
-      "title": "Slalom Gigante F (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport"
-      ]
-    },
-    {
-      "date": "2026-12-05",
       "time": "20:45",
       "title": "Glasgow Warriors-Benetton Treviso",
       "broadcasters": [
         "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "time": "21:00",
+      "title": "San Giovanni in Marignano-Talmassons",
+      "broadcasters": [
+        "Rai Sport"
       ]
     },
     {
@@ -150,6 +159,14 @@
       "title": "GP Abu Dhabi",
       "broadcasters": [
         "Sky Sport F1"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "time": "14:00",
+      "title": "Viadana-Valorugby",
+      "broadcasters": [
+        "Rai Sport"
       ]
     },
     {
@@ -213,7 +230,8 @@
       "time": "18:00",
       "title": "Slalom Gigante M (1a manche): 1a manche",
       "broadcasters": [
-        "Eurosport"
+        "Eurosport",
+        "Rai Sport"
       ]
     },
     {
@@ -237,7 +255,40 @@
       "time": "21:00",
       "title": "Slalom Gigante M (2a manche): 2a manche",
       "broadcasters": [
-        "Eurosport"
+        "Eurosport",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "time": "02:00",
+      "title": "Rosario Central-Boca Juniors",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "time": "15:00",
+      "title": "Cesena-Juventus",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "time": "17:30",
+      "title": "Schio-Venezia",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "time": "20:45",
+      "title": "Monopoli-Giugliano",
+      "broadcasters": [
+        "Rai Sport"
       ]
     },
     {
@@ -375,6 +426,298 @@
       "date": "2026-12-08",
       "time": "21:00",
       "title": "Roma-Sporting",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "18:45",
+      "title": "Real Betis-Como",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "18:45",
+      "title": "Slovan-Shakhtar Donetsk",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "19:00",
+      "title": "Hellas Verona-Avellino",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "title": "Arezzo-Cesena",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "title": "Catanzaro-Virtus Entella",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "title": "Empoli-Sudtirol",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:00",
+      "title": "Palermo-Cremonese",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:30",
+      "title": "Perugia-Bucarest",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "20:30",
+      "title": "Verona-Tours Vb",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "Arsenal-Real Madrid",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport Calcio",
+        "TV8"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "Borussia Dortmund-Inter",
+      "broadcasters": [
+        "Amazon Prime Video"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "LASK-Fenerbahce",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "Lens-Bodo Glimt",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "Liverpool-Porto",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "Psv-Atletico Madrid",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "Stoccarda-Lille",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "AZ Alkmaar-Sturm Graz",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "Anderlecht-Hoffenheim",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "Ararat Armenia-NEC",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "Hapoel Beer Sheva-Juventus",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "Jagiellonia Bialystok-Crystal Palace",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "Marsiglia-Celta Vigo",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "Omonia Nicosia-Celtic",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "Rennes-Dinamo Zagabria",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "18:45",
+      "title": "Riga-Atalanta",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Bayer Leverkusen-Besiktas",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Benfica-OFI",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Bournemouth-Viktoria Plzen",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Celje-Olympiacos",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Diretta Gol",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Lech Poznan-Ferencvaros",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Levski Sofia-Lillestrom",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Lione-Union Saint Gilloise",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Milan-Sunderland",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Real Sociedad-Torreense",
+      "broadcasters": [
+        "Sky"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:00",
+      "title": "Salisburgo-Sparta Praga",
       "broadcasters": [
         "Sky"
       ]
