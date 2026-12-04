@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:07:27.500581+00:00",
+  "generated_at": "2026-12-04T15:07:27.785478+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -417,14 +417,6 @@
       "date": "2026-12-08",
       "time": "21:00",
       "title": "Roma-Sporting",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "18:45",
-      "title": "Real Betis-Como",
       "broadcasters": [
         "Sky"
       ]
