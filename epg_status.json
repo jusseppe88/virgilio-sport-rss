@@ -1,11 +1,9 @@
 {
-  "generated_at": "2026-12-04T07:07:27.832299+00:00",
+  "generated_at": "2026-12-04T08:07:27.547155+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport 256 · 256: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 258 · 258: nessun programma futuro importato",
+    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
@@ -133,22 +131,6 @@
     {
       "date": "2026-12-06",
       "time": "12:30",
-      "title": "Catania-Cavese",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "12:30",
-      "title": "Pianese-Reggiana",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "12:30",
       "title": "Treviso-Arzignano V.",
       "broadcasters": [
         "Sky Sport Mix"
@@ -168,14 +150,6 @@
       "title": "GP Abu Dhabi",
       "broadcasters": [
         "Sky Sport F1"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "14:30",
-      "title": "Union Brescia-Juventus Next Gen",
-      "broadcasters": [
-        "Sky Sport Calcio"
       ]
     },
     {
@@ -200,30 +174,6 @@
       "title": "Cremonese-Catanzaro",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "15:00",
-      "title": "Lazio-Atalanta",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "15:00",
-      "title": "Newcastle-Sunderland",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "15:30",
-      "title": "Schalke-Borussia Dortmund",
-      "broadcasters": [
-        "Sky Sport Mix"
       ]
     },
     {
@@ -253,33 +203,9 @@
     {
       "date": "2026-12-06",
       "time": "17:30",
-      "title": "Grosseto-Atalanta U23",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "17:30",
       "title": "SV 07 Elversberg-VfB Stoccarda",
       "broadcasters": [
         "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "17:30",
-      "title": "Scafatese-Casarano",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "17:30",
-      "title": "Tottenham-Arsenal",
-      "broadcasters": [
-        "Sky Sport 1"
       ]
     },
     {
@@ -304,14 +230,6 @@
       "title": "Slalom Gigante F (2a manche): 2a manche",
       "broadcasters": [
         "Eurosport"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "20:45",
-      "title": "Milan-Parma",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
