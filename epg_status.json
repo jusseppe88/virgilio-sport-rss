@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-04T18:07:27.734864+00:00",
+  "generated_at": "2026-12-04T19:07:27.505526+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport24 (IT) · 200: nessun programma futuro importato",
-    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
+    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
+    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Amazon Prime Video",
@@ -382,15 +383,6 @@
     {
       "date": "2026-12-08",
       "time": "21:00",
-      "title": "Barcellona-Manchester City",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "21:00",
       "title": "Bayern Monaco-Slavia Praga",
       "broadcasters": [
         "Sky"
@@ -484,16 +476,6 @@
       "title": "Verona-Tours Vb",
       "broadcasters": [
         "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "21:00",
-      "title": "Arsenal-Real Madrid",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport Calcio",
-        "TV8"
       ]
     },
     {
