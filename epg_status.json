@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:07:27.496104+00:00",
+  "generated_at": "2026-12-04T23:07:27.463457+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -14,47 +14,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-04",
-      "time": "13:55",
-      "title": "Al Khaleej-Al Ittihad",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "19:00",
-      "title": "Beaver Creek. Discesa Libera M",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "19:00",
-      "title": "Roma-Ortigia",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:30",
-      "title": "Pisa-Sampdoria",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "time": "20:50",
-      "title": "Cuneo-Brescia",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
     {
       "date": "2026-12-05",
       "time": "15:00",
@@ -476,14 +435,6 @@
       "title": "Verona-Tours Vb",
       "broadcasters": [
         "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "21:00",
-      "title": "Borussia Dortmund-Inter",
-      "broadcasters": [
-        "Amazon Prime Video"
       ]
     },
     {
