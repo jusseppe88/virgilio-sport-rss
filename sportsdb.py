@@ -3,6 +3,7 @@ import concurrent.futures
 import datetime as dt
 import json
 import re
+import time
 import urllib.request
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -11,6 +12,11 @@ from bs4 import BeautifulSoup
 from dispatcharr_match import ROME, canonical
 
 URL = 'https://www.thesportsdb.com/browse_tv/?c=italy'
+STATUS = Path('sportsdb_status.json')
+EMPTY_DAY = 'No TV events found for today'
+DETAILS_BUDGET = 180  # seconds for all event pages, well inside the job timeout
+FETCH_DEADLINE = 60  # wall-clock seconds per page, so a slow drip cannot hold a worker
+PAGE_LIMIT = 4 * 1024 * 1024
 MONTHS = 'january february march april may june july august september october november december'.split()
 SPORTS = {'Soccer': 'Calcio', 'Basketball': 'Basket', 'Rugby': 'Rugby',
           'Tennis': 'Tennis', 'Volleyball': 'Pallavolo', 'Handball': 'Pallamano',
@@ -20,11 +26,17 @@ SPORTS = {'Soccer': 'Calcio', 'Basketball': 'Basket', 'Rugby': 'Rugby',
 
 def fetch_html(url):
     request = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; SportsGuide/1.0)'})
+    deadline = time.monotonic() + FETCH_DEADLINE
+    chunks, size = [], 0
     with urllib.request.urlopen(request, timeout=25) as response:
-        raw = response.read(4 * 1024 * 1024 + 1)
-    if len(raw) > 4 * 1024 * 1024:
-        raise ValueError('TheSportsDB page exceeds size limit')
-    return raw.decode('utf-8')
+        while chunk := response.read1(65536):
+            size += len(chunk)
+            if size > PAGE_LIMIT:
+                raise ValueError('TheSportsDB page exceeds size limit')
+            if time.monotonic() > deadline:
+                raise TimeoutError(f'TheSportsDB page took over {FETCH_DEADLINE}s')
+            chunks.append(chunk)
+    return b''.join(chunks).decode('utf-8')
 
 
 def channel_label(anchor):
@@ -51,10 +63,18 @@ def parse_listings(raw, now=None):
         raise ValueError('TheSportsDB broadcast date is missing')
     if (int(match[1]), MONTHS.index(match[2].lower()) + 1) != (today.day, today.month):
         raise ValueError('TheSportsDB returned a stale broadcast day')
-    if not re.search(r'Timezone:\s*UTC\b', soup.get_text(' ', strip=True), re.I):
+    # The zone must be exactly UTC: no other zone and no offset such as "UTC+01:00".
+    zone = re.search(r'Timezone:\s*(\S+)\s*(\S?)', soup.get_text(' ', strip=True))
+    if not zone or zone[1].casefold() != 'utc' or re.match(r'[+\-−\d]', zone[2]):
         raise ValueError('TheSportsDB timezone is not UTC')
+    cards = soup.select('.tv-event-card')
+    # An empty day is valid only when the listings table says so and no event link exists.
+    grid = soup.select_one('table.tv-events-grid')
+    if (not cards and grid and EMPTY_DAY in grid.get_text(' ', strip=True)
+            and not soup.select('a[href^="/event/"]')):
+        return []
     rows = []
-    for card in soup.select('.tv-event-card'):
+    for card in cards:
         event = card.select_one('a[href^="/event/"]')
         time = re.search(r'\b(\d{2}:\d{2})\s+UTC\b', card.get_text(' ', strip=True))
         channels = [channel_label(a) for a in card.select('a[href^="/channel/"]')]
@@ -96,21 +116,44 @@ def parse_event(raw):
             'title': title, 'sources': ['TheSportsDB']}
 
 
-def load_events():
+def write_status(status, events, error=None):
+    data = {'checked_at': dt.datetime.now(dt.timezone.utc).isoformat(),
+            'source': URL, 'events': events, 'status': status}
+    if error:
+        data['error'] = error
+    STATUS.write_text(json.dumps(data, indent=2) + '\n', encoding='utf-8')
+
+
+def fetch_events():
     rows = parse_listings(fetch_html(URL))
     urls = list(dict.fromkeys(row['url'] for row in rows))
     if len(urls) > 200:
         raise ValueError('Unexpected TheSportsDB event count')
-    def details(url):
-        return url, parse_event(fetch_html(url))
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        metadata = dict(pool.map(details, urls))
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=4)
+    futures = {pool.submit(lambda u: parse_event(fetch_html(u)), url): url for url in urls}
+    metadata = {}
+    try:
+        for future in concurrent.futures.as_completed(futures, timeout=DETAILS_BUDGET):
+            metadata[futures[future]] = future.result()
+    finally:
+        # Do not wait for queued pages after a failure or once the budget is spent.
+        pool.shutdown(wait=False, cancel_futures=True)
     for row in rows:
         row.update(metadata[row.pop('url')])
-    Path('sportsdb_status.json').write_text(json.dumps({
-        'checked_at': dt.datetime.now(dt.timezone.utc).isoformat(),
-        'source': URL, 'events': len(rows), 'status': 'ok'
-    }, indent=2) + '\n', encoding='utf-8')
+    return rows
+
+
+def load_events():
+    # TheSportsDB only supplements Virgilio, so its failure must not block the guide.
+    # Only the fetch and parse are guarded; a status-file failure still fails the build.
+    try:
+        rows = fetch_events()
+    except Exception as exc:
+        message = ' '.join(f'{type(exc).__name__}: {exc}'.split()) or type(exc).__name__
+        write_status('error', 0, message)
+        print('::warning title=TheSportsDB skipped::' + message.replace('%', '%25'), flush=True)
+        return []
+    write_status('ok' if rows else 'empty', len(rows))
     return rows
 
 
