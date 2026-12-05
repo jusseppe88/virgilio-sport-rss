@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:07:28.238465+00:00",
+  "generated_at": "2026-12-05T19:07:28.593997+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -227,14 +227,6 @@
       "broadcasters": [
         "Eurosport",
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "time": "02:00",
-      "title": "Rosario Central-Boca Juniors",
-      "broadcasters": [
-        "Sportitalia"
       ]
     },
     {
@@ -567,6 +559,16 @@
       "title": "Verona-Tours Vb",
       "broadcasters": [
         "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "title": "Arsenal-Real Madrid",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport Calcio",
+        "TV8"
       ]
     },
     {
