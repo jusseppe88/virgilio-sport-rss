@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-05T13:07:28.231688+00:00",
+  "generated_at": "2026-12-05T14:07:28.547026+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport24 (IT) · 200: nessun programma futuro importato",
-    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
+    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
     "Amazon Prime Video",
