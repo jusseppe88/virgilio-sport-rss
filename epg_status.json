@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-05T20:07:28.274061+00:00",
+  "generated_at": "2026-12-05T21:07:28.239813+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
@@ -243,30 +242,6 @@
       "title": "Schio-Venezia",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "time": "20:30",
-      "title": "Monopoli-Giugliano",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "time": "20:45",
-      "title": "Monopoli-Giugliano",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "01:00",
-      "title": "Indiana Pacers-Miami Heat",
-      "broadcasters": [
-        "Sky Sport Basket"
       ]
     },
     {
