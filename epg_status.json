@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:07:28.239953+00:00",
+  "generated_at": "2026-12-05T23:07:28.213753+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -14,95 +14,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-05",
-      "time": "15:00",
-      "title": "Cesena-Carrarese",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "15:00",
-      "title": "Mantova-Ascoli",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "15:00",
-      "title": "Modena-Arezzo",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "17:15",
-      "title": "Padova-Vicenza",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "18:00",
-      "title": "Conah Walker-Alexis Rocha",
-      "broadcasters": [
-        "DAZN Italy"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "18:30",
-      "title": "Beaver Creek. Super G M",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "19:30",
-      "title": "Juve Stabia-Benevento",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "20:45",
-      "title": "Glasgow Warriors-Benetton Treviso",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "21:00",
-      "title": "Brentord-Manchester City",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "21:00",
-      "title": "San Giovanni in Marignano-Talmassons",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "time": "21:15",
-      "title": "Italia-Finlandia",
-      "broadcasters": [
-        "Rai 2"
-      ]
-    },
     {
       "date": "2026-12-06",
       "time": "08:00",
@@ -638,15 +549,6 @@
     {
       "date": "2026-12-10",
       "time": "18:45",
-      "title": "Jagiellonia Bialystok-Crystal Palace",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
       "title": "Marsiglia-Celta Vigo",
       "broadcasters": [
         "Sky"
@@ -708,14 +610,6 @@
       "broadcasters": [
         "Sky",
         "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Benfica-OFI",
-      "broadcasters": [
-        "Sky"
       ]
     },
     {
