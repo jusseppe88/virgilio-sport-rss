@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:07:28.590450+00:00",
+  "generated_at": "2026-12-06T21:07:28.543212+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -12,7 +12,17 @@
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport F1 (DE) · 503: nessun programma futuro importato",
+    "Ziggo Sport 3 (NL) · 802: nessun programma futuro importato",
+    "Eleven Sports 3 (PL) · 904: nessun programma futuro importato",
+    "Eleven Sports 4 (PL) · 908: nessun programma futuro importato",
+    "Canal+ Sport (PL) · 913: nessun programma futuro importato",
     "Старт (RU) · 1208: soltanto voci generiche o finestre troppo lunghe",
+    "МАТЧ! Арена (RU) · 1210: nessun programma futuro importato",
+    "Sky Sports Premier League (GB) · 1308: nessun programma futuro importato",
+    "Sky Sports Cricket (GB) · 1309: nessun programma futuro importato",
+    "NBA TV (US) · 1401: nessun programma futuro importato",
+    "beIN SPORTS XTRA (US) · 1403: nessun programma futuro importato",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
