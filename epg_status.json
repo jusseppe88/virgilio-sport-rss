@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:07:28.286162+00:00",
+  "generated_at": "2026-12-06T20:07:28.590450+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -12,6 +12,7 @@
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
+    "Старт (RU) · 1208: soltanto voci generiche o finestre troppo lunghe",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
