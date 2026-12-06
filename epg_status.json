@@ -1,29 +1,62 @@
 {
-  "generated_at": "2026-12-06T21:07:28.543212+00:00",
+  "generated_at": "2026-12-06T22:07:28.239061+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 253 · 253: nessun programma futuro importato",
-    "Sky Sport 254 · 254: nessun programma futuro importato",
-    "Sky Sport 255 · 255: nessun programma futuro importato",
-    "Sky Sport 256 · 256: nessun programma futuro importato",
-    "Sky Sport 257 · 257: nessun programma futuro importato",
-    "Sky Sport 258 · 258: nessun programma futuro importato",
+    "Sky Sport 256 · 256: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 258 · 258: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
+    "DAZN 2 (DE) · 501: nessun programma futuro importato",
     "Sky Sport F1 (DE) · 503: nessun programma futuro importato",
+    "Sportdigital 1+ (DE) · 512: nessun programma futuro importato",
+    "DAZN 1 (ES) · 600: nessun programma futuro importato",
+    "DAZN LaLiga (ES) · 601: nessun programma futuro importato",
+    "Deportes por M+ (ES) · 602: nessun programma futuro importato",
+    "Vamos por M+ (ES) · 603: nessun programma futuro importato",
+    "Ziggo Sport 1 (NL) · 800: nessun programma futuro importato",
+    "Ziggo Sport 2 (NL) · 801: nessun programma futuro importato",
     "Ziggo Sport 3 (NL) · 802: nessun programma futuro importato",
+    "Ziggo Sport 6 (NL) · 803: nessun programma futuro importato",
+    "ESPN 1 (NL) · 805: nessun programma futuro importato",
+    "Eleven Sports 1 (PL) · 900: nessun programma futuro importato",
+    "Eleven Sports 2 (PL) · 901: nessun programma futuro importato",
+    "Canal+ Sport 3 (PL) · 902: nessun programma futuro importato",
+    "Polsat Sport 1 (PL) · 903: nessun programma futuro importato",
     "Eleven Sports 3 (PL) · 904: nessun programma futuro importato",
+    "TVP Sport (PL) · 905: nessun programma futuro importato",
+    "Polsat Sport Premium 2 (PL) · 906: nessun programma futuro importato",
+    "Polsat Sport 2 (PL) · 907: nessun programma futuro importato",
     "Eleven Sports 4 (PL) · 908: nessun programma futuro importato",
+    "Polsat Sport Fight (PL) · 909: nessun programma futuro importato",
+    "Polsat Sport Premium 1 (PL) · 910: nessun programma futuro importato",
+    "Canal+ Sport 2 (PL) · 911: nessun programma futuro importato",
+    "Canal+ Sport 5 (PL) · 912: nessun programma futuro importato",
     "Canal+ Sport (PL) · 913: nessun programma futuro importato",
+    "Digi Sport 1 (RO) · 1100: nessun programma futuro importato",
+    "Match Premier (RU) · 1200: nessun programma futuro importato",
+    "Setanta Sports 1 (RU) · 1202: nessun programma futuro importato",
+    "Setanta Sports 2 (Eurasia, RU audio) · 1204: nessun programma futuro importato",
+    "МАТЧ! Футбол 1 (RU) · 1205: nessun programma futuro importato",
+    "МАТЧ! Футбол 2 (RU) · 1206: nessun programma futuro importato",
+    "МАТЧ! Футбол 3 (RU) · 1207: nessun programma futuro importato",
     "Старт (RU) · 1208: soltanto voci generiche o finestre troppo lunghe",
+    "МАТЧ! ТВ (RU) · 1209: nessun programma futuro importato",
     "МАТЧ! Арена (RU) · 1210: nessun programma futuro importato",
+    "Belarus 5 (BY) · 1211: nessun programma futuro importato",
+    "МАТЧ! Игра (RU) · 1217: nessun programma futuro importato",
+    "Premier Sports 1 (UK) · 1300: nessun programma futuro importato",
+    "Premier Sports 2 (UK) · 1301: nessun programma futuro importato",
+    "Sky Sports Football (UK) · 1302: nessun programma futuro importato",
+    "Sky Sports Main Event (UK) · 1303: nessun programma futuro importato",
     "Sky Sports Premier League (GB) · 1308: nessun programma futuro importato",
     "Sky Sports Cricket (GB) · 1309: nessun programma futuro importato",
     "NBA TV (US) · 1401: nessun programma futuro importato",
+    "NFL Network (US) · 1402: nessun programma futuro importato",
     "beIN SPORTS XTRA (US) · 1403: nessun programma futuro importato",
-    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
+    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato",
+    "ORF Sport + (AT) · 1600: nessun programma futuro importato",
+    "Nova Sport 6 (CZ) · 1700: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Amazon Prime Video",
@@ -159,14 +192,6 @@
     },
     {
       "date": "2026-12-07",
-      "time": "15:00",
-      "title": "Cesena-Juventus",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-07",
       "time": "17:30",
       "title": "Schio-Venezia",
       "broadcasters": [
@@ -192,25 +217,9 @@
     {
       "date": "2026-12-08",
       "time": "15:00",
-      "title": "Carpi-Cittadella",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "15:00",
       "title": "Carrarese-Pisa",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "15:00",
-      "title": "Potenza-Savoia",
-      "broadcasters": [
-        "Sky Sport 1"
       ]
     },
     {
@@ -223,26 +232,10 @@
     },
     {
       "date": "2026-12-08",
-      "time": "16:00",
-      "title": "Campobasso-Spezia",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-08",
       "time": "16:15",
       "title": "Pro Recco-Brescia",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "16:30",
-      "title": "Altamura-Desenzano",
-      "broadcasters": [
-        "Sky Sport Max"
       ]
     },
     {
@@ -271,27 +264,10 @@
     },
     {
       "date": "2026-12-08",
-      "time": "18:45",
-      "title": "Villarreal-Sabah",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-08",
       "time": "19:30",
       "title": "Sampdoria-Modena",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "20:00",
-      "title": "Le Mans-Derthona Tortona",
-      "broadcasters": [
-        "Sky Sport Basket"
       ]
     },
     {
@@ -341,31 +317,6 @@
       "title": "Manchester United-Lipsia",
       "broadcasters": [
         "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "21:00",
-      "title": "Napoli-Bruges",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "21:00",
-      "title": "Roma-Sporting",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "time": "21:00",
-      "title": "Roma-Sporting Lisbona",
-      "broadcasters": [
-        "Sky Sport 1"
       ]
     },
     {
