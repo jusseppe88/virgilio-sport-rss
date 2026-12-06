@@ -1,9 +1,15 @@
 {
-  "generated_at": "2026-12-06T16:07:13.203669+00:00",
+  "generated_at": "2026-12-06T17:07:28.235370+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 253 · 253: nessun programma futuro importato",
+    "Sky Sport 254 · 254: nessun programma futuro importato",
+    "Sky Sport 255 · 255: nessun programma futuro importato",
+    "Sky Sport 256 · 256: nessun programma futuro importato",
+    "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
   ],
