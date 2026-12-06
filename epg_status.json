@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:07:28.239061+00:00",
+  "generated_at": "2026-12-06T23:07:28.236061+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -7,6 +7,7 @@
     "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 258 · 258: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
+    "DAZN 1 (DE) · 500: nessun programma futuro importato",
     "DAZN 2 (DE) · 501: nessun programma futuro importato",
     "Sky Sport F1 (DE) · 503: nessun programma futuro importato",
     "Sportdigital 1+ (DE) · 512: nessun programma futuro importato",
@@ -18,6 +19,7 @@
     "Ziggo Sport 2 (NL) · 801: nessun programma futuro importato",
     "Ziggo Sport 3 (NL) · 802: nessun programma futuro importato",
     "Ziggo Sport 6 (NL) · 803: nessun programma futuro importato",
+    "ESPN 2 (NL) · 804: nessun programma futuro importato",
     "ESPN 1 (NL) · 805: nessun programma futuro importato",
     "Eleven Sports 1 (PL) · 900: nessun programma futuro importato",
     "Eleven Sports 2 (PL) · 901: nessun programma futuro importato",
@@ -33,6 +35,7 @@
     "Canal+ Sport 2 (PL) · 911: nessun programma futuro importato",
     "Canal+ Sport 5 (PL) · 912: nessun programma futuro importato",
     "Canal+ Sport (PL) · 913: nessun programma futuro importato",
+    "SportKlub (PL) · 914: nessun programma futuro importato",
     "Digi Sport 1 (RO) · 1100: nessun programma futuro importato",
     "Match Premier (RU) · 1200: nessun programma futuro importato",
     "Setanta Sports 1 (RU) · 1202: nessun programma futuro importato",
@@ -44,6 +47,8 @@
     "МАТЧ! ТВ (RU) · 1209: nessun programma futuro importato",
     "МАТЧ! Арена (RU) · 1210: nessun programma futuro importato",
     "Belarus 5 (BY) · 1211: nessun programma futuro importato",
+    "МАТЧ! Боец (RU) · 1214: nessun programma futuro importato",
+    "Футбол (RU) · 1216: nessun programma futuro importato",
     "МАТЧ! Игра (RU) · 1217: nessun programma futuro importato",
     "Premier Sports 1 (UK) · 1300: nessun programma futuro importato",
     "Premier Sports 2 (UK) · 1301: nessun programma futuro importato",
@@ -65,131 +70,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-06",
-      "time": "08:00",
-      "title": ".",
-      "broadcasters": [
-        "Eurosport 2",
-        "Sky Sport 1",
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "12:30",
-      "title": "Treviso-Arzignano V.",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "13:30",
-      "title": "Wolfsburg-Magdegburg",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "14:00",
-      "title": "GP Abu Dhabi",
-      "broadcasters": [
-        "Sky Sport F1",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "14:00",
-      "title": "Viadana-Valorugby",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "15:00",
-      "title": "Avellino-Sudtirol",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "15:00",
-      "title": "Civitanova-Trento",
-      "broadcasters": [
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "15:00",
-      "title": "Cremonese-Catanzaro",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "16:00",
-      "title": "CantÃ¹-Varese",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "17:00",
-      "title": "Slalom Gigante F (1a manche): 1a manche",
-      "broadcasters": [
-        "Eurosport"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "17:15",
-      "title": "Hellas Verona-Palermo",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "18:00",
-      "title": "Slalom Gigante M (1a manche): 1a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "19:30",
-      "title": "Virtus Entella-Empoli",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "20:00",
-      "title": "Slalom Gigante F (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "time": "21:00",
-      "title": "Slalom Gigante M (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
     {
       "date": "2026-12-07",
       "time": "17:30",
