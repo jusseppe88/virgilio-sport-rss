@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:07:28.239533+00:00",
+  "generated_at": "2026-12-06T19:07:28.286162+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -452,16 +452,6 @@
       "title": "Verona-Tours Vb",
       "broadcasters": [
         "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "21:00",
-      "title": "Arsenal-Real Madrid",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport Calcio",
-        "TV8"
       ]
     },
     {
