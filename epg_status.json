@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:07:14.365028+00:00",
+  "generated_at": "2026-12-07T05:07:28.219516+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -11,6 +11,7 @@
     "DAZN 1 (DE) · 500: soltanto voci generiche o finestre troppo lunghe",
     "DAZN 2 (DE) · 501: soltanto voci generiche o finestre troppo lunghe",
     "Ziggo Sport 6 (NL) · 803: nessun programma futuro importato",
+    "ESPN 2 (NL) · 804: nessun programma futuro importato",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato",
     "Nova Sport 6 (CZ) · 1700: soltanto voci generiche o finestre troppo lunghe"
   ],
