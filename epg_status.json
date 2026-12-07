@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:07:28.271446+00:00",
+  "generated_at": "2026-12-07T21:07:28.257526+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -149,23 +149,6 @@
     },
     {
       "date": "2026-12-09",
-      "time": "18:00",
-      "title": "Lietkabelis-BC Roma",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "18:45",
-      "title": "Slovan-Shakhtar Donetsk",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-09",
       "time": "19:00",
       "title": "Hellas Verona-Avellino",
       "broadcasters": [
@@ -199,14 +182,6 @@
     {
       "date": "2026-12-09",
       "time": "20:00",
-      "title": "Napoli-Buducnost",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
       "title": "Palermo-Cremonese",
       "broadcasters": [
         "Dazn"
@@ -223,25 +198,9 @@
     {
       "date": "2026-12-09",
       "time": "20:30",
-      "title": "Maxima Roma-Ankara",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:30",
       "title": "Perugia-Bucarest",
       "broadcasters": [
         "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:30",
-      "title": "Verona-Tours Vb",
-      "broadcasters": [
-        "Sky Sport Max"
       ]
     },
     {
