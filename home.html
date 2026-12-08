@@ -27,7 +27,12 @@
     header,footer{background:var(--card);border-bottom:1px solid var(--border)}
     header{position:sticky;top:0;z-index:10;padding:10px 14px;padding-top:max(10px, env(safe-area-inset-top));display:flex;gap:10px;align-items:center;flex-wrap:wrap}
     h1{font-size:18px;margin:0 8px 0 0;white-space:nowrap}
-    .spacer{flex:1 1 auto}
+    /* Title and the theme/install buttons share the first row; dates sit below on narrow screens. */
+    #rightRow{margin-left:auto;order:1}
+    #navRow{order:2;flex-basis:100%}
+    .filters{order:3}
+    @media (min-width:900px){ #navRow{order:1;flex-basis:auto} #rightRow{order:2} }
+    .btn.icon{padding:6px 9px;font-size:18px;line-height:1}
     .btn{border:1px solid var(--border);background:transparent;color:var(--fg);padding:8px 11px;border-radius:10px;cursor:pointer;font-weight:600}
     .btn:hover{border-color:#64748b}
     .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -50,18 +55,16 @@
 <body>
   <header>
     <h1>Guida TV Sport</h1>
-    <div class="row">
+    <div class="row" id="navRow">
       <button class="btn" id="prevBtn">◀︎</button>
       <input type="date" id="datePick" />
       <button class="btn" id="todayBtn">Oggi</button>
       <button class="btn" id="nextBtn">▶︎</button>
       <button class="btn" id="refreshBtn">↻</button>
     </div>
-    <div class="spacer"></div>
-    <div class="row">
-      <label><input type="checkbox" id="tomorrowToggle"/> Domani</label>
-      <label><input type="checkbox" id="themeToggle"/> Tema chiaro</label>
+    <div class="row" id="rightRow">
       <button class="btn" id="installBtn" hidden>Installa app</button>
+      <button class="btn icon" id="themeBtn" type="button"></button>
     </div>
     <div class="row filters">
       <input type="search" id="searchBox" placeholder="Cerca squadra, competizione, canale…" aria-label="Cerca" autocomplete="off" />
@@ -92,10 +95,9 @@
     const nextBtn=document.getElementById('nextBtn');
     const todayBtn=document.getElementById('todayBtn');
     const refreshBtn=document.getElementById('refreshBtn');
-    const tomorrowToggle=document.getElementById('tomorrowToggle');
     const content=document.getElementById('content');
     const mirrorLink=document.getElementById('mirrorLink');
-    const themeToggle=document.getElementById('themeToggle');
+    const themeBtn=document.getElementById('themeBtn');
     const searchBox=document.getElementById('searchBox');
     const sportFilter=document.getElementById('sportFilter');
     const filterCount=document.getElementById('filterCount');
@@ -103,11 +105,18 @@
 
     const savedTheme = localStorage.getItem('sportsHomeTheme')||'dark';
     document.documentElement.setAttribute('data-theme', savedTheme);
-    themeToggle.checked = savedTheme==='light';
-    themeToggle.addEventListener('change',()=> {
-      const t=themeToggle.checked?'light':'dark';
+    // The icon shows the theme a tap switches to.
+    function paintThemeBtn(t){
+      const next = t==='light' ? 'scuro' : 'chiaro';
+      themeBtn.textContent = t==='light' ? '🌙' : '☀️';
+      themeBtn.title = 'Tema '+next; themeBtn.setAttribute('aria-label','Passa al tema '+next);
+    }
+    paintThemeBtn(savedTheme);
+    themeBtn.addEventListener('click',()=> {
+      const t=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';
       document.documentElement.setAttribute('data-theme',t);
       localStorage.setItem('sportsHomeTheme',t);
+      paintThemeBtn(t);
       syncShadowThemes();
     });
 
@@ -351,9 +360,10 @@
       return wrap.innerHTML;
     }
 
-    function renderIntoShadow(container, sectionEl){
+    function renderIntoShadow(container, sectionEl, ymd){
       const host = document.createElement('div');
       host.className = 'shadow-host';
+      host.dataset.ymd = ymd;
       host.setAttribute('data-theme', document.documentElement.getAttribute('data-theme')||'dark');
       content.appendChild(host);
       shadowHosts.add(host);
@@ -419,6 +429,12 @@
         .channel:last-child{margin-bottom:0}
         .channel-flag{flex:0 0 auto;font-size:1.15em;line-height:1}
         .frame.no-match table{display:none}
+        .fold{display:block;width:100%;text-align:left;background:var(--thead-bg);color:var(--link);border:0;border-bottom:1px solid var(--border);padding:9px 10px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+        .fold[hidden]{display:none}
+        tbody tr[data-state="past"] td{opacity:.6}
+        tbody tr[data-state="live"] td:first-child::after{content:"LIVE";display:block;width:max-content;margin:3px auto 0;padding:0 4px;border-radius:4px;background:#dc2626;color:#fff;font-size:10px;font-weight:700;letter-spacing:.04em}
+        tbody tr.now-marker td{background:transparent !important;box-shadow:none !important;border-left:0;border-right:0;padding:3px 8px;color:var(--link);font-size:12px;font-weight:700;text-align:left}
+        tbody tr.now-marker[hidden]{display:none}
         .empty{color:var(--muted);font-size:13px;padding:10px 12px}
         .empty[hidden]{display:none}
         section.day > h2 { display:none }
@@ -448,12 +464,18 @@
           const td2=document.createElement('td'); td2.innerHTML=eventoHTML;
           const td3=document.createElement('td'); td3.appendChild(buildChannels(tds[4]));
           ntr.append(td1,td2,td3);
+          const start=toMinutes(td1.textContent);
+          if(start!==null){ ntr.dataset.start=start; ntr.dataset.end=start+sportMinutes(sport); }
           ntr.dataset.sport=sport.trim();
           rowIndex.set(ntr, indexTokens([td1.textContent,td2.textContent,td3.textContent].join(' ')));
           tr.replaceWith(ntr);
         });
       }
       inner.appendChild(clean);
+      const fold = document.createElement('button');
+      fold.type='button'; fold.className='fold'; fold.hidden=true;
+      fold.addEventListener('click', togglePast);
+      inner.insertBefore(fold, inner.firstChild);
       const empty = document.createElement('div');
       empty.className='empty'; empty.hidden=true;
       empty.textContent='Nessun evento corrisponde ai filtri.';
@@ -464,6 +486,78 @@
       const theme=document.documentElement.getAttribute('data-theme')||'dark';
       shadowHosts.forEach(h=>h.setAttribute('data-theme',theme));
     }
+
+    // ---- Past events: fold finished ones on today's guide ----
+    // Typical event length in minutes; an event counts as finished after it.
+    const SPORT_MINUTES = [
+      [/football americano|american football|nfl/i, 210],
+      [/tennistavolo|table tennis/i, 120],
+      [/calcio|soccer|football/i, 120],
+      [/basket/i, 150],
+      [/tennis/i, 180],
+      [/pallavolo|volley/i, 150],
+      [/pallamano|handball/i, 90],
+      [/motociclismo|motogp|automobilismo|formula/i, 150],
+      [/ciclismo/i, 300],
+      [/hockey/i, 180],
+      [/baseball/i, 210],
+      [/golf/i, 360],
+      [/cricket/i, 480],
+      [/snooker|biliardo|freccette/i, 240],
+      [/boxe|boxing|arti marziali|mma/i, 240],
+      [/sci|ski|atletica|nuoto|pattinaggio|vela/i, 180],
+    ];
+    const sportMinutes = s => (SPORT_MINUTES.find(([p])=>p.test(s)) || [null,120])[1];
+    const toMinutes = t => { const m=(t||'').match(/(\d{1,2}):(\d{2})/); return m ? Number(m[1])*60+Number(m[2]) : null; };
+    const nowMinutes = () => toMinutes(new Intl.DateTimeFormat('en-GB',{timeZone:TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()));
+    const PAST_KEY='sportsHomeShowPast';
+    let showPast = localStorage.getItem(PAST_KEY)==='1';
+    let lastAutoScroll = 0;
+    function togglePast(){
+      showPast=!showPast;
+      localStorage.setItem(PAST_KEY, showPast?'1':'0');
+      applyFilters();
+    }
+    // Marks today's rows past/live/next and puts the "ora" line before the first upcoming event.
+    function updateTimeStates(){
+      const today=fmtYMD(new Date()), now=nowMinutes();
+      const hhmm=String(Math.floor(now/60)).padStart(2,'0')+':'+String(now%60).padStart(2,'0');
+      shadowHosts.forEach(h=>{
+        const root=h.shadowRoot; if(!root) return;
+        const isToday=h.dataset.ymd===today;
+        root.querySelector('tr.now-marker')?.remove();
+        let firstNext=null;
+        root.querySelectorAll('tbody tr[data-sport]').forEach(r=>{
+          let state='';
+          if(isToday && 'start' in r.dataset){
+            state = now >= Number(r.dataset.end) ? 'past' : now >= Number(r.dataset.start) ? 'live' : 'next';
+          }
+          if(state) r.dataset.state=state; else delete r.dataset.state;
+          if(state==='next' && !firstNext) firstNext=r;
+        });
+        if(firstNext){
+          const tr=document.createElement('tr'); tr.className='now-marker';
+          const td=document.createElement('td'); td.colSpan=3; td.textContent='▼ ora '+hhmm;
+          tr.appendChild(td); firstNext.before(tr);
+        }
+      });
+    }
+    // Puts the fold bar (or the first live/upcoming event) just under the sticky header.
+    function scrollToNow(){
+      const today=fmtYMD(new Date());
+      for(const h of shadowHosts){
+        if(h.dataset.ymd!==today || !h.shadowRoot) continue;
+        const root=h.shadowRoot, fold=root.querySelector('.fold');
+        const target=(fold && !fold.hidden) ? fold
+          : root.querySelector('tbody tr[data-state="live"]:not([hidden]), tbody tr.now-marker:not([hidden])');
+        if(!target) return;
+        const y=target.getBoundingClientRect().top+window.scrollY-document.querySelector('header').offsetHeight-8;
+        window.scrollTo({top:Math.max(0,y)});
+        lastAutoScroll=Date.now();
+        return;
+      }
+    }
+    setInterval(()=>{ updateTimeStates(); applyFilters(); }, 5*60*1000);
 
     // ---- Search and sport filter ----
     const SPORT_KEY='sportsHomeSportFilter';
@@ -489,14 +583,31 @@
       let total=0, shown=0;
       shadowHosts.forEach(h=>{
         const root=h.shadowRoot; if(!root) return;
-        let visible=0;
+        const searching=terms.length>0;
+        let visible=0, past=0;
         root.querySelectorAll('tbody tr[data-sport]').forEach(r=>{
           const ok=(!sport || r.dataset.sport===sport) && terms.every(t=>tokenMatches(t, rowIndex.get(r)));
-          r.hidden=!ok; total++; if(ok){visible++; shown++;}
+          const isPast=ok && !searching && r.dataset.state==='past';
+          const folded=isPast && !showPast;
+          r.hidden=!ok || folded; total++;
+          if(ok) shown++;
+          if(isPast) past++;
+          if(ok && !folded) visible++;
         });
+        const marker=root.querySelector('tr.now-marker'); if(marker) marker.hidden=searching;
+        const fold=root.querySelector('.fold');
+        if(fold){
+          fold.hidden=past===0;
+          const label=past===1 ? 'evento già terminato' : 'eventi già terminati';
+          fold.textContent=showPast ? '▾ Nascondi '+past+' '+label : '▸ Mostra '+past+' '+label;
+        }
         const frame=root.querySelector('.frame');
         frame?.classList.toggle('no-match', visible===0);
-        const empty=root.querySelector('.empty'); if(empty) empty.hidden=visible!==0;
+        const empty=root.querySelector('.empty');
+        if(empty){
+          empty.hidden=visible!==0;
+          empty.textContent=past>0 ? 'Nessun altro evento in programma oggi.' : 'Nessun evento corrisponde ai filtri.';
+        }
       });
       const active=terms.length>0 || !!sport;
       filterCount.textContent = active ? `${shown} di ${total} eventi` : (total ? `${total} eventi` : '');
@@ -514,7 +625,7 @@
       }
     });
 
-    async function render(ymd,alsoTomorrow){
+    async function render(ymd){
       content.innerHTML='<div class="note">Caricamento…</div>';
       shadowHosts.clear();
       try{
@@ -535,22 +646,26 @@
           const box=document.createElement('div'); box.className='day';
           const h=document.createElement('h2'); h.textContent=labelIT(dstr); h.style.margin='4px 0 8px';
           box.appendChild(h);
-          if(sec)renderIntoShadow(box,sec); else box.innerHTML+='<div class="note">Nessun dato disponibile.</div>';
+          if(sec)renderIntoShadow(box,sec,dstr); else box.innerHTML+='<div class="note">Nessun dato disponibile.</div>';
           frag.appendChild(box);
         };
-        addBox(ymd); if(alsoTomorrow)addBox(addDays(ymd,1));
+        addBox(ymd);
         content.innerHTML=''; content.appendChild(frag);
         syncShadowThemes();
+        updateTimeStates();
         rebuildSportOptions();
         applyFilters();
+        if(ymd===fmtYMD(new Date())) requestAnimationFrame(scrollToNow);
       }catch(err){
         content.innerHTML=`<div class="day"><div class="note">Errore: ${String(err)}</div><div class="note">Apri: <a class="link" href="${BASE}" target="_blank" rel="noopener">${BASE}</a></div></div>`;
         filterCount.textContent='';
       }
     }
+    let shownToday=null;  // set when the guide on screen is today's
     function setDate(ymd){
+      shownToday = ymd===fmtYMD(new Date()) ? ymd : null;
       datePick.value=ymd; mirrorLink.href=`${BASE}#${ymd}`;
-      render(ymd,tomorrowToggle.checked);
+      render(ymd);
     }
 
     const todayYMD=fmtYMD(new Date());
@@ -558,12 +673,14 @@
     window.addEventListener('pageshow', event=>{
       if(event.persisted)setDate(fmtYMD(new Date()));
     });
-    // An installed app stays open for days: jump to today when it returns to the foreground.
+    // A page left open (or the installed app) follows the clock when it comes back to the front.
     document.addEventListener('visibilitychange', ()=>{
-      if(document.visibilityState==='visible' && datePick.value!==fmtYMD(new Date())
-         && window.matchMedia('(display-mode: standalone)').matches){
-        setDate(fmtYMD(new Date()));
-      }
+      if(document.visibilityState!=='visible') return;
+      const today=fmtYMD(new Date());
+      if(shownToday && shownToday!==today){ setDate(today); return; }
+      if(datePick.value!==today) return;
+      updateTimeStates(); applyFilters();
+      if(Date.now()-lastAutoScroll > 10*60*1000) scrollToNow();
     });
 
     prevBtn.addEventListener('click',()=>setDate(addDays(datePick.value,-1)));
@@ -571,7 +688,6 @@
     todayBtn.addEventListener('click',()=>setDate(fmtYMD(new Date())));
     refreshBtn.addEventListener('click',()=>setDate(datePick.value));
     datePick.addEventListener('change',()=>setDate(datePick.value));
-    tomorrowToggle.addEventListener('change',()=>setDate(datePick.value));
 
     // ---- PWA ----
     if('serviceWorker' in navigator){
