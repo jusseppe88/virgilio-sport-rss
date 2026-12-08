@@ -125,8 +125,116 @@
       clean.querySelectorAll('[style]').forEach(el => el.removeAttribute('style'));
       return clean;
     }
-    // Lowercase and strip accents so "citta" matches "Città".
-    const normalize = s => (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
+    // ---- Cross-script search: transliterate, fold spelling variants, alias exonyms ----
+    const TRANSLIT = {
+      'а':'a','б':'b','в':'v','г':'g','ґ':'g','д':'d','ђ':'dj','е':'e','ё':'e','є':'e','ж':'zh','з':'z',
+      'и':'i','і':'i','ї':'i','й':'i','ј':'j','к':'k','л':'l','љ':'lj','м':'m','н':'n','њ':'nj','о':'o',
+      'п':'p','р':'r','с':'s','т':'t','ћ':'c','у':'u','ф':'f','х':'kh','ц':'ts','ч':'ch','џ':'dz','ш':'sh',
+      'щ':'shch','ъ':'','ы':'y','ь':'','э':'e','ю':'yu','я':'ya',
+      'α':'a','β':'v','γ':'g','δ':'d','ε':'e','ζ':'z','η':'i','θ':'th','ι':'i','κ':'k','λ':'l','μ':'m',
+      'ν':'n','ξ':'x','ο':'o','π':'p','ρ':'r','σ':'s','ς':'s','τ':'t','υ':'y','φ':'f','χ':'ch','ψ':'ps','ω':'o',
+      'ß':'ss','æ':'ae','ø':'o','œ':'oe','ł':'l','đ':'d','ð':'d','þ':'th','ı':'i',
+    };
+    // Names that other languages translate rather than respell. Both sides are folded at load.
+    const ALIASES = [
+      ['гавр','havre'], ['бавария','bayern'], ['ньюкасл','newcastle'], ['мюнхен','munchen munich monaco'],
+      ['псж','psg paris'], ['лига чемпионов','champions'], ['лиги чемпионов','champions'],
+      ['лига европы','europa'], ['лиги европы','europa'], ['лига конференций','conference'], ['лиги конференций','conference'],
+      ['испания','spain spagna espana'], ['англия','england inghilterra'], ['франция','france francia'],
+      ['германия','germany germania deutschland'], ['нидерланды','netherlands olanda'], ['голландия','netherlands olanda'],
+      ['турция','turkey turchia'], ['шотландия','scotland scozia'], ['бельгия','belgium belgio'],
+      ['португалия','portugal portogallo'], ['италия','italy italia'], ['россия','russia'],
+      ['футбол','calcio football soccer'], ['баскетбол','basket basketball'], ['хоккей','hockey'],
+      ['теннис','tennis'], ['снукер','snooker'], ['автоспорт','motorsport automobilismo'],
+      ['волейбол','volley pallavolo'], ['гандбол','handball pallamano'],
+      ['чемпионат','championship campionato'], ['сборная','national nazionale'],
+    ];
+    // Same word in several languages, folded to one form.
+    const CANON = {liga:'liga', lige:'liga', ligue:'liga', league:'liga', lega:'liga', lig:'liga',
+      kup:'kup', kopa:'kup', kupa:'kup', kubok:'kup', pokal:'kup', puchar:'kup', kopas:'kup'};
+    function foldWord(w){
+      w = w
+        .replace(/shch/g,'sh').replace(/sch/g,'sh')
+        .replace(/kh/g,'h').replace(/ph/g,'f').replace(/th/g,'t')
+        .replace(/ts|tz|tc/g,'z')
+        .replace(/c(?=[eiy])/g,'s').replace(/c(?!h)/g,'k')
+        .replace(/q/g,'k').replace(/x/g,'ks').replace(/w/g,'v')
+        .replace(/[jy]/g,'i').replace(/ou/g,'u')
+        .replace(/(.)\1+/g,'$1');
+      return CANON[w] || w;
+    }
+    // Folded words of a text; tr marks words written in another alphabet.
+    function words(s){
+      const out = [];
+      const parts = (s||'').toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').split(/[^\p{L}\p{N}]+/u);
+      for (const part of parts){
+        if (!part) continue;
+        let latin = '', tr = false;
+        for (const ch of part){
+          if (ch in TRANSLIT){ latin += TRANSLIT[ch]; if (ch.codePointAt(0) > 0x24f) tr = true; }
+          else latin += ch;
+        }
+        const w = foldWord(latin);
+        if (w) out.push({w, tr});
+      }
+      return out;
+    }
+    const foldTokens = s => words(s).map(x=>x.w);
+    const ALIAS_MAP = ALIASES.map(([k,v])=>[foldTokens(k), foldTokens(v)]);
+    function indexTokens(text){
+      const ws = words(text);
+      const all = ws.map(x=>x.w);
+      const tr = new Set(ws.filter(x=>x.tr).map(x=>x.w));
+      for (const [key, add] of ALIAS_MAP){
+        for (let i=0; i+key.length<=all.length; i++){
+          if (key.every((k,j)=>all[i+j]===k)) { add.forEach(a=>all.push(a)); break; }
+        }
+      }
+      return {all:[...new Set(all)], tr};
+    }
+    // Edit distance <= max, with an early exit.
+    function within(a, b, max){
+      if (Math.abs(a.length-b.length) > max) return false;
+      let prev = Array.from({length:b.length+1}, (_,j)=>j);
+      for (let i=1; i<=a.length; i++){
+        const cur = [i]; let rowMin = i;
+        for (let j=1; j<=b.length; j++){
+          cur[j] = Math.min(prev[j]+1, cur[j-1]+1, prev[j-1]+(a[i-1]===b[j-1]?0:1));
+          if (cur[j] < rowMin) rowMin = cur[j];
+        }
+        if (rowMin > max) return false;
+        prev = cur;
+      }
+      return prev[b.length] <= max;
+    }
+    const skel = w => w.replace(/[aeiou]/g,'');
+    function tokenMatches(q, row){
+      const qs = skel(q);
+      for (const t of row.all){
+        if (t.startsWith(q)) return true;
+        if (row.tr.has(t)){
+          // Transliterated words: Russian respells vowels and drops letters (Lens/Ланс, Lorient/Лорьян).
+          const max = q.length >= 8 ? 2 : q.length >= 5 ? 1 : 0;
+          if (max && within(q, t, max)) return true;
+          if (q.length >= 6 && t.length > q.length && within(q, t.slice(0, q.length), 1)) return true;
+          if (qs.length >= 3 && Math.abs(q.length - t.length) <= 2){
+            const ts = skel(t);
+            if (ts === qs || (ts.length >= 3 && qs.length === ts.length + 1 && qs.startsWith(ts))) return true;
+          }
+        } else if (q.length >= 7 && within(q, t, 1)) {
+          return true; // one typo in a longer Latin word
+        }
+      }
+      return false;
+    }
+    // Filler words in team names; ignored unless the query has nothing else.
+    const STOP = new Set(['le','la','les','l','de','del','di','da','do','fc','ac','sc','cf','cd','ud','as','ss','us','rc','sl','sk','fk','pfk','bk','the','vs','v','x','and','e']);
+    function queryTokens(q){
+      const t = foldTokens(q);
+      const kept = t.filter(w=>!STOP.has(w));
+      return kept.length ? kept : t;
+    }
+    const rowIndex = new WeakMap();
     // Presentation only: the imported names and event grouping stay unchanged.
     const SPORT_VISUALS = [
       [/football americano|american football|nfl/i, '🏈', 25],
@@ -341,7 +449,7 @@
           const td3=document.createElement('td'); td3.appendChild(buildChannels(tds[4]));
           ntr.append(td1,td2,td3);
           ntr.dataset.sport=sport.trim();
-          ntr.dataset.search=normalize([td1.textContent,td2.textContent,td3.textContent].join(' '));
+          rowIndex.set(ntr, indexTokens([td1.textContent,td2.textContent,td3.textContent].join(' ')));
           tr.replaceWith(ntr);
         });
       }
@@ -376,14 +484,14 @@
       sportFilter.value=wanted;
     }
     function applyFilters(){
-      const terms=normalize(searchBox.value).split(' ').filter(Boolean);
+      const terms=queryTokens(searchBox.value);
       const sport=sportFilter.value;
       let total=0, shown=0;
       shadowHosts.forEach(h=>{
         const root=h.shadowRoot; if(!root) return;
         let visible=0;
         root.querySelectorAll('tbody tr[data-sport]').forEach(r=>{
-          const ok=(!sport || r.dataset.sport===sport) && terms.every(t=>r.dataset.search.includes(t));
+          const ok=(!sport || r.dataset.sport===sport) && terms.every(t=>tokenMatches(t, rowIndex.get(r)));
           r.hidden=!ok; total++; if(ok){visible++; shown++;}
         });
         const frame=root.querySelector('.frame');
