@@ -10,6 +10,9 @@ on:
       - test_sportsdb.py
       - dispatcharr_channels.json
       - home.html
+      - manifest.webmanifest
+      - sw.js
+      - make_icons.py
       - test_dispatcharr_match.py
       - .github/workflows/build.yml
   schedule:
@@ -41,7 +44,7 @@ jobs:
       - name: Install Python deps
         run: |
           python -m pip install --upgrade pip
-          pip install beautifulsoup4 playwright tzdata lxml
+          pip install beautifulsoup4 playwright tzdata lxml pillow
 
       - name: Install Playwright system deps (Chromium)
         run: |
@@ -68,6 +71,10 @@ jobs:
         run: |
           set -euxo pipefail
           python build_rss.py
+
+      # PWA icons live only in the Pages artifact, not in the repo
+      - name: Draw PWA icons
+        run: python make_icons.py && ls -l icons
 
       # Always print first lines of debug files to the log, even if the previous step failed
       - name: Print debug to logs
