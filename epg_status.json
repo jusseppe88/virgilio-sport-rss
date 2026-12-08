@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:07:28.253863+00:00",
+  "generated_at": "2026-12-08T08:07:12.592256+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -8,8 +8,7 @@
     "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 258 · 258: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "S Sport 2 (TR) · 1501: nessun programma futuro importato",
-    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
+    "S Sport 2 (TR) · 1501: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Amazon Prime Video",
@@ -206,23 +205,7 @@
     {
       "date": "2026-12-09",
       "time": "21:00",
-      "title": "LASK-Fenerbahce",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "21:00",
       "title": "Lens-Bodo Glimt",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "21:00",
-      "title": "Psv-Atletico Madrid",
       "broadcasters": [
         "Sky"
       ]
