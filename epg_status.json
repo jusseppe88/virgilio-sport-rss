@@ -806,6 +806,32 @@
       "broadcasters": [
         "Dazn"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "time": "01:00",
+      "title": "Orlando Magic-Philadelphia 76ers",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "time": "18:30",
+      "title": "Atalanta-Genoa",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "time": "20:45",
+      "title": "Juventus-Monza",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport 1"
+      ]
     }
   ]
 }

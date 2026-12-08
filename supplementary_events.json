@@ -1,82 +1,5 @@
 [
   {
-    "time": "02:00",
-    "sport": "Calcio",
-    "competition": "Liga Profesional",
-    "title": "Rosario Central-Boca Juniors",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-07"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Cesena-Juventus",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-07"
-  },
-  {
-    "time": "17:30",
-    "sport": "Basket femminile",
-    "competition": "Serie A1",
-    "title": "Schio-Venezia",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-07"
-  },
-  {
-    "time": "18:30",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Venezia-Sassuolo",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-07"
-  },
-  {
-    "time": "20:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Monopoli-Giugliano",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-07"
-  },
-  {
-    "time": "20:45",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Fiorentina-Cagliari",
-    "channels": "Sky, Dazn, Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-07"
-  },
-  {
-    "time": "20:45",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Monopoli-Giugliano",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-07"
-  },
-  {
     "time": "01:00",
     "sport": "Basket",
     "competition": "NBA",
@@ -521,7 +444,7 @@
     "sport": "Calcio",
     "competition": "UEFA Champions League",
     "title": "Arsenal-Real Madrid",
-    "channels": "Sky, Sky Sport Calcio, TV8",
+    "channels": "TV8, Sky, Sky Sport Calcio",
     "sources": [
       "Virgilio"
     ],
@@ -1538,5 +1461,38 @@
       "Virgilio"
     ],
     "date": "2026-12-13"
+  },
+  {
+    "time": "01:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Orlando Magic-Philadelphia 76ers",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "time": "18:30",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Atalanta-Genoa",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "time": "20:45",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Juventus-Monza",
+    "channels": "Sky, Dazn, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-14"
   }
 ]
