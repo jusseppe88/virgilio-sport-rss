@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:07:29.313032+00:00",
+  "generated_at": "2026-12-08T15:07:28.292519+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -220,14 +220,6 @@
       "date": "2026-12-10",
       "time": "18:45",
       "title": "AZ Alkmaar-Sturm Graz",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "title": "Anderlecht-Hoffenheim",
       "broadcasters": [
         "Sky"
       ]
