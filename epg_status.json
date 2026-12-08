@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:07:28.498954+00:00",
+  "generated_at": "2026-12-08T01:07:28.672970+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -222,14 +222,6 @@
     {
       "date": "2026-12-09",
       "time": "21:00",
-      "title": "Liverpool-Porto",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "time": "21:00",
       "title": "Psv-Atletico Madrid",
       "broadcasters": [
         "Sky"
@@ -353,15 +345,6 @@
     {
       "date": "2026-12-10",
       "time": "21:00",
-      "title": "Bournemouth-Viktoria Plzen",
-      "broadcasters": [
-        "Sky Sport Mix",
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
       "title": "Celje-Olympiacos",
       "broadcasters": [
         "Sky"
@@ -396,15 +379,6 @@
       "time": "21:00",
       "title": "Lione-Union Saint Gilloise",
       "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Milan-Sunderland",
-      "broadcasters": [
-        "Sky Sport 1",
         "Sky"
       ]
     },
