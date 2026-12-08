@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark light" />
   <meta name="darkreader-lock" />
+  <meta name="theme-color" content="#0d1117" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Sport TV" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <title>Guida TV Sport — Homepage</title>
   <style>
     :root{
@@ -17,13 +25,17 @@
     html,body{height:100%}
     body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
     header,footer{background:var(--card);border-bottom:1px solid var(--border)}
-    header{position:sticky;top:0;z-index:10;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:10;padding:10px 14px;padding-top:max(10px, env(safe-area-inset-top));display:flex;gap:10px;align-items:center;flex-wrap:wrap}
     h1{font-size:18px;margin:0 8px 0 0;white-space:nowrap}
     .spacer{flex:1 1 auto}
     .btn{border:1px solid var(--border);background:transparent;color:var(--fg);padding:8px 11px;border-radius:10px;cursor:pointer;font-weight:600}
     .btn:hover{border-color:#64748b}
     .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-    input[type="date"]{background:var(--card);color:var(--fg);border:1px solid var(--border);padding:8px 10px;border-radius:10px}
+    input[type="date"],input[type="search"],select{background:var(--card);color:var(--fg);border:1px solid var(--border);padding:8px 10px;border-radius:10px;font:inherit;font-size:15px}
+    .filters{flex:1 1 100%}
+    #searchBox{flex:1 1 220px;min-width:0}
+    #sportFilter{flex:0 1 220px;min-width:0}
+    #filterCount{color:var(--muted);font-size:13px;white-space:nowrap}
     label{color:var(--muted)}
     main{padding:16px}
     #content > .day{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px;margin:0 auto 16px;max-width:1100px}
@@ -49,6 +61,12 @@
     <div class="row">
       <label><input type="checkbox" id="tomorrowToggle"/> Domani</label>
       <label><input type="checkbox" id="themeToggle"/> Tema chiaro</label>
+      <button class="btn" id="installBtn" hidden>Installa app</button>
+    </div>
+    <div class="row filters">
+      <input type="search" id="searchBox" placeholder="Cerca squadra, competizione, canale…" aria-label="Cerca" autocomplete="off" />
+      <select id="sportFilter" aria-label="Filtra per sport"><option value="">Tutti gli sport</option></select>
+      <span id="filterCount" aria-live="polite"></span>
     </div>
   </header>
 
@@ -60,7 +78,7 @@
     <div id="guide-gaps" class="note"></div>
   </main>
 
-  <footer>Consiglio: aggiungi questa pagina ai preferiti o impostala come pagina iniziale.</footer>
+  <footer>Installabile come app: menu del browser → Installa / Aggiungi a schermata Home.</footer>
 
   <script>
     const BASE = "./tables.html";
@@ -78,6 +96,10 @@
     const content=document.getElementById('content');
     const mirrorLink=document.getElementById('mirrorLink');
     const themeToggle=document.getElementById('themeToggle');
+    const searchBox=document.getElementById('searchBox');
+    const sportFilter=document.getElementById('sportFilter');
+    const filterCount=document.getElementById('filterCount');
+    const installBtn=document.getElementById('installBtn');
 
     const savedTheme = localStorage.getItem('sportsHomeTheme')||'dark';
     document.documentElement.setAttribute('data-theme', savedTheme);
@@ -103,6 +125,8 @@
       clean.querySelectorAll('[style]').forEach(el => el.removeAttribute('style'));
       return clean;
     }
+    // Lowercase and strip accents so "citta" matches "Città".
+    const normalize = s => (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
     // Presentation only: the imported names and event grouping stay unchanged.
     const SPORT_VISUALS = [
       [/football americano|american football|nfl/i, '🏈', 25],
@@ -231,11 +255,11 @@
       const style = document.createElement('style');
       style.textContent = `
         :host{
-          --bg:#0d1117; --text:#f9fafb; --thead-bg:#0b1220; --thead-fg:#e5e7eb; --border:#334155; --link:#60a5fa;
+          --bg:#0d1117; --text:#f9fafb; --thead-bg:#0b1220; --thead-fg:#e5e7eb; --border:#334155; --link:#60a5fa; --muted:#9ca3af;
           display:block;
         }
         :host([data-theme="light"]){
-          --bg:#ffffff; --text:#0b0c0f; --thead-bg:#f3f4f6; --thead-fg:#0b0c0f; --border:#d1d5db; --link:#2563eb;
+          --bg:#ffffff; --text:#0b0c0f; --thead-bg:#f3f4f6; --thead-fg:#0b0c0f; --border:#d1d5db; --link:#2563eb; --muted:#4b5563;
         }
         .frame{
           border:1px solid var(--border);
@@ -275,6 +299,7 @@
           th:nth-child(3), td:nth-child(3){width:26ch}
         }
         tbody tr{--sport-hue:240}
+        tbody tr[hidden]{display:none}
         tbody td{background:hsl(var(--sport-hue) 30% 14%)}
         tbody tr:hover td{background:hsl(var(--sport-hue) 34% 19%)}
         tbody td:first-child{box-shadow:inset 4px 0 hsl(var(--sport-hue) 65% 61%)}
@@ -285,6 +310,9 @@
         .channel{display:flex;align-items:baseline;gap:5px;margin-bottom:4px}
         .channel:last-child{margin-bottom:0}
         .channel-flag{flex:0 0 auto;font-size:1.15em;line-height:1}
+        .frame.no-match table{display:none}
+        .empty{color:var(--muted);font-size:13px;padding:10px 12px}
+        .empty[hidden]{display:none}
         section.day > h2 { display:none }
       `;
       root.appendChild(style);
@@ -311,16 +339,72 @@
           const td1=document.createElement('td'); td1.innerHTML=ora;
           const td2=document.createElement('td'); td2.innerHTML=eventoHTML;
           const td3=document.createElement('td'); td3.appendChild(buildChannels(tds[4]));
-          ntr.append(td1,td2,td3); tr.replaceWith(ntr);
+          ntr.append(td1,td2,td3);
+          ntr.dataset.sport=sport.trim();
+          ntr.dataset.search=normalize([td1.textContent,td2.textContent,td3.textContent].join(' '));
+          tr.replaceWith(ntr);
         });
       }
       inner.appendChild(clean);
+      const empty = document.createElement('div');
+      empty.className='empty'; empty.hidden=true;
+      empty.textContent='Nessun evento corrisponde ai filtri.';
+      frame.appendChild(empty);
     }
 
     function syncShadowThemes(){
       const theme=document.documentElement.getAttribute('data-theme')||'dark';
       shadowHosts.forEach(h=>h.setAttribute('data-theme',theme));
     }
+
+    // ---- Search and sport filter ----
+    const SPORT_KEY='sportsHomeSportFilter';
+    function allRows(){
+      const rows=[];
+      shadowHosts.forEach(h=>h.shadowRoot?.querySelectorAll('tbody tr[data-sport]').forEach(r=>rows.push(r)));
+      return rows;
+    }
+    function rebuildSportOptions(){
+      const counts=new Map();
+      allRows().forEach(r=>counts.set(r.dataset.sport,(counts.get(r.dataset.sport)||0)+1));
+      const wanted=localStorage.getItem(SPORT_KEY)||'';
+      if(wanted && !counts.has(wanted)) counts.set(wanted,0);
+      const sports=[...counts.keys()].filter(Boolean).sort((a,b)=>a.localeCompare(b,'it'));
+      const opts=[new Option('Tutti gli sport','')];
+      sports.forEach(s=>opts.push(new Option(`${sportVisual(s).icon} ${s} (${counts.get(s)})`, s)));
+      sportFilter.replaceChildren(...opts);
+      sportFilter.value=wanted;
+    }
+    function applyFilters(){
+      const terms=normalize(searchBox.value).split(' ').filter(Boolean);
+      const sport=sportFilter.value;
+      let total=0, shown=0;
+      shadowHosts.forEach(h=>{
+        const root=h.shadowRoot; if(!root) return;
+        let visible=0;
+        root.querySelectorAll('tbody tr[data-sport]').forEach(r=>{
+          const ok=(!sport || r.dataset.sport===sport) && terms.every(t=>r.dataset.search.includes(t));
+          r.hidden=!ok; total++; if(ok){visible++; shown++;}
+        });
+        const frame=root.querySelector('.frame');
+        frame?.classList.toggle('no-match', visible===0);
+        const empty=root.querySelector('.empty'); if(empty) empty.hidden=visible!==0;
+      });
+      const active=terms.length>0 || !!sport;
+      filterCount.textContent = active ? `${shown} di ${total} eventi` : (total ? `${total} eventi` : '');
+    }
+    let searchTimer;
+    searchBox.addEventListener('input',()=>{ clearTimeout(searchTimer); searchTimer=setTimeout(applyFilters,120); });
+    searchBox.addEventListener('keydown',e=>{ if(e.key==='Escape'){ searchBox.value=''; applyFilters(); } });
+    sportFilter.addEventListener('change',()=>{
+      if(sportFilter.value) localStorage.setItem(SPORT_KEY,sportFilter.value); else localStorage.removeItem(SPORT_KEY);
+      applyFilters();
+    });
+    document.addEventListener('keydown',e=>{
+      if(e.key==='/' && document.activeElement!==searchBox && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||'')){
+        e.preventDefault(); searchBox.focus();
+      }
+    });
 
     async function render(ymd,alsoTomorrow){
       content.innerHTML='<div class="note">Caricamento…</div>';
@@ -349,8 +433,11 @@
         addBox(ymd); if(alsoTomorrow)addBox(addDays(ymd,1));
         content.innerHTML=''; content.appendChild(frag);
         syncShadowThemes();
+        rebuildSportOptions();
+        applyFilters();
       }catch(err){
         content.innerHTML=`<div class="day"><div class="note">Errore: ${String(err)}</div><div class="note">Apri: <a class="link" href="${BASE}" target="_blank" rel="noopener">${BASE}</a></div></div>`;
+        filterCount.textContent='';
       }
     }
     function setDate(ymd){
@@ -363,6 +450,13 @@
     window.addEventListener('pageshow', event=>{
       if(event.persisted)setDate(fmtYMD(new Date()));
     });
+    // An installed app stays open for days: jump to today when it returns to the foreground.
+    document.addEventListener('visibilitychange', ()=>{
+      if(document.visibilityState==='visible' && datePick.value!==fmtYMD(new Date())
+         && window.matchMedia('(display-mode: standalone)').matches){
+        setDate(fmtYMD(new Date()));
+      }
+    });
 
     prevBtn.addEventListener('click',()=>setDate(addDays(datePick.value,-1)));
     nextBtn.addEventListener('click',()=>setDate(addDays(datePick.value,1)));
@@ -370,6 +464,20 @@
     refreshBtn.addEventListener('click',()=>setDate(datePick.value));
     datePick.addEventListener('change',()=>setDate(datePick.value));
     tomorrowToggle.addEventListener('change',()=>setDate(datePick.value));
+
+    // ---- PWA ----
+    if('serviceWorker' in navigator){
+      window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+    }
+    let installPrompt=null;
+    window.addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); installPrompt=e; installBtn.hidden=false; });
+    installBtn.addEventListener('click',async()=>{
+      if(!installPrompt) return;
+      installPrompt.prompt();
+      await installPrompt.userChoice.catch(()=>{});
+      installPrompt=null; installBtn.hidden=true;
+    });
+    window.addEventListener('appinstalled',()=>{ installBtn.hidden=true; });
   </script>
 </body>
 </html>
