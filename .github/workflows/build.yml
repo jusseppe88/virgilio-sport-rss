@@ -35,6 +35,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main   # build from the current tip, also on queued runs and re-runs
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -95,8 +97,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html tables.html rss.xml rss_tables.xml epg_status.json sportsdb_status.json supplementary_events.json
           git commit -m "update site & feeds" || echo "No changes"
-          git pull --rebase origin main
-          git push
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          echo "::error::push to main failed after 3 attempts"
+          exit 1
 
       - name: Upload artifact for Pages
         if: ${{ success() }}
