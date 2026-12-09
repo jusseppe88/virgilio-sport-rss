@@ -12,8 +12,10 @@
   ],
   "unresolved_broadcasters": [
     "Amazon Prime Video",
+    "Amazon Prime Video Italy",
     "Dazn",
     "Eurosport",
+    "Mediaset Infinity",
     "Sky"
   ],
   "unmatched_events": [
@@ -712,6 +714,49 @@
         "Sky",
         "Dazn",
         "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "01:00",
+      "title": "Orlando Magic-Philadelphia 76ers",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "18:00",
+      "title": "Balkan-BC Roma",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "19:30",
+      "title": "Derthona Tortona-Aris",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "20:30",
+      "title": "Virtus Bologna-Asvel",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "21:00",
+      "title": "Bologna-Palermo",
+      "broadcasters": [
+        "Mediaset Infinity",
+        "Italia 1"
       ]
     }
   ]

@@ -1,302 +1,5 @@
 [
   {
-    "time": "01:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Indiana Pacers-Miami Heat",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "12:30",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Benevento-Padova",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "14:00",
-    "sport": "Calcio",
-    "competition": "UEFA Youth League",
-    "title": "Napoli-Bruges",
-    "channels": "Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Coppa Italia Serie C",
-    "title": "Carpi-Cittadella",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Carrarese-Pisa",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Potenza-Savoia",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Vicenza-Mantova",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "16:00",
-    "sport": "Calcio",
-    "competition": "Coppa Italia Serie C",
-    "title": "Campobasso-Spezia",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "16:15",
-    "sport": "Pallanuoto maschile",
-    "competition": "Serie A1",
-    "title": "Pro Recco-Brescia",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "16:30",
-    "sport": "Calcio",
-    "competition": "Coppa Italia Serie C",
-    "title": "Altamura-Desenzano",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "17:15",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Ascoli-Juve Stabia",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "18:00",
-    "sport": "Pallavolo maschile",
-    "competition": "SuperLega",
-    "title": "Monza-Cisterna",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "Diretta Gol Champions League",
-    "title": "Diretta Gol Ucl",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Viking-Feyenoord",
-    "channels": "Sky, Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Villarreal-Sabah",
-    "channels": "Sky, Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "19:30",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Sampdoria-Modena",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "20:00",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Le Mans-Derthona Tortona",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "20:30",
-    "sport": "Pallavolo maschile",
-    "competition": "CEV Champions League",
-    "title": "Civitanova-Trento",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "20:45",
-    "sport": "Calcio",
-    "competition": "Coppa Italia Serie C",
-    "title": "Campobasso-Spezia",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "AEK Atene-Galatasaray",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Aston Villa-PSG",
-    "channels": "Sky Sport Mix, Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Barcellona-Manchester City",
-    "channels": "Sky, Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Bayern Monaco-Slavia Praga",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Manchester United-Lipsia",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Napoli-Bruges",
-    "channels": "Sky, Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Roma-Sporting",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Champions League",
-    "title": "Roma-Sporting Lisbona",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-08"
-  },
-  {
     "time": "18:00",
     "sport": "Basket",
     "competition": "Eurocup",
@@ -455,9 +158,10 @@
     "sport": "Calcio",
     "competition": "UEFA Champions League",
     "title": "Borussia Dortmund-Inter",
-    "channels": "Amazon Prime Video",
+    "channels": "Amazon Prime Video, Amazon Prime Video Italy",
     "sources": [
-      "Virgilio"
+      "Virgilio",
+      "TheSportsDB"
     ],
     "date": "2026-12-09"
   },
@@ -1494,5 +1198,60 @@
       "Virgilio"
     ],
     "date": "2026-12-14"
+  },
+  {
+    "time": "01:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Orlando Magic-Philadelphia 76ers",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "time": "18:00",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "Balkan-BC Roma",
+    "channels": "Sky Sport Basket, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "time": "19:30",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "Derthona Tortona-Aris",
+    "channels": "Sky Sport Mix",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "time": "20:30",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Virtus Bologna-Asvel",
+    "channels": "Sky Sport Basket, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "time": "21:00",
+    "sport": "Calcio",
+    "competition": "Coppa Italia",
+    "title": "Bologna-Palermo",
+    "channels": "Mediaset Infinity, Italia 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-15"
   }
 ]
