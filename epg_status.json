@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-09T09:07:28.557718+00:00",
+  "generated_at": "2026-12-09T10:07:12.704371+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
     "Sky Sport 253 · 253: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 258 · 258: soltanto voci generiche o finestre troppo lunghe",
@@ -234,46 +233,6 @@
       "title": "Lazio-Palermo",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "20:15",
-      "title": "Panathinaikos-Olympiacos",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "20:30",
-      "title": "Amburgo-Schalke",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "20:30",
-      "title": "Salernitana-Audace Cerignola",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "20:30",
-      "title": "Virtus Bologna-Maccabi Tel Aviv",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "20:45",
-      "title": "Udinese-Frosinone",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
