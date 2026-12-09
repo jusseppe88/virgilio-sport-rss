@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:07:28.286933+00:00",
+  "generated_at": "2026-12-09T15:07:28.285225+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -206,14 +206,6 @@
       "date": "2026-12-11",
       "time": "14:00",
       "title": "Albinoleffe-Monza",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "18:30",
-      "title": "Al Ittihad-Al Ahli",
       "broadcasters": [
         "Sportitalia"
       ]
