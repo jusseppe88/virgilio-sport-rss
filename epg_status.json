@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:07:28.277616+00:00",
+  "generated_at": "2026-12-10T15:07:12.682655+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -218,14 +218,6 @@
     {
       "date": "2026-12-12",
       "time": "15:00",
-      "title": "Cagliari-Venezia",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "15:00",
       "title": "Juve Stabia-Padova",
       "broadcasters": [
         "Dazn"
@@ -297,14 +289,6 @@
     },
     {
       "date": "2026-12-12",
-      "time": "18:00",
-      "title": "Lecce-Sassuolo",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-12",
       "time": "18:30",
       "title": "Borussia Monchengladbach-Eintracht Francoforte",
       "broadcasters": [
@@ -342,17 +326,6 @@
       "title": "Chieri-Scandicci",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "20:45",
-      "title": "Como-Bologna",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport 1",
-        "Sky Sport Calcio"
       ]
     },
     {
@@ -396,14 +369,6 @@
       "title": "Juventus Next Gen-Folgore Caratese",
       "broadcasters": [
         "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "12:30",
-      "title": "Lazio-Roma",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
@@ -504,16 +469,6 @@
     },
     {
       "date": "2026-12-13",
-      "time": "18:00",
-      "title": "Parma-Fiorentina",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-13",
       "time": "18:15",
       "title": "Virtus Bologna-Udine",
       "broadcasters": [
@@ -569,24 +524,6 @@
       "title": "Orlando Magic-Philadelphia 76ers",
       "broadcasters": [
         "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "time": "18:30",
-      "title": "Atalanta-Genoa",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "time": "20:45",
-      "title": "Juventus-Monza",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport 1"
       ]
     },
     {
