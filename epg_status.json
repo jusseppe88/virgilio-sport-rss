@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-10T18:07:28.349796+00:00",
+  "generated_at": "2026-12-10T19:07:28.288887+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport24 (IT) · 200: nessun programma futuro importato",
+    "Sky Sport 252 · 252: nessun programma futuro importato",
     "Sky Sport 253 · 253: nessun programma futuro importato",
     "Sky Sport 254 · 254: nessun programma futuro importato",
-    "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 258 · 258: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 257 · 257: nessun programma futuro importato",
+    "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato"
   ],
