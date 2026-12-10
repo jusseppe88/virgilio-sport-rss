@@ -1,15 +1,8 @@
 {
-  "generated_at": "2026-12-10T21:07:28.241743+00:00",
+  "generated_at": "2026-12-10T22:07:28.876889+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
-    "Sky Sport 251 · 251: nessun programma futuro importato",
-    "Sky Sport 252 · 252: nessun programma futuro importato",
-    "Sky Sport 253 · 253: nessun programma futuro importato",
-    "Sky Sport 254 · 254: nessun programma futuro importato",
-    "Sky Sport 255 · 255: nessun programma futuro importato",
-    "Sky Sport 256 · 256: nessun programma futuro importato",
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
@@ -179,51 +172,11 @@
     },
     {
       "date": "2026-12-12",
-      "time": "11:00",
-      "title": "Sassuolo-Milan",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "13:00",
-      "title": "Hertha BSC-SV Darmstadt 98",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "13:00",
-      "title": "Juventus-Roma",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-12",
       "time": "13:00",
       "title": "Slalom Gigante M (2a manche): 2a manche",
       "broadcasters": [
         "Eurosport",
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "14:30",
-      "title": "Cavese-Inter U23",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "15:00",
-      "title": "Bologna-Genoa",
-      "broadcasters": [
-        "Sportitalia"
       ]
     },
     {
@@ -260,38 +213,6 @@
     },
     {
       "date": "2026-12-12",
-      "time": "15:30",
-      "title": "Borussia Dortmund-Augsburg",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "16:00",
-      "title": "Fulham-Brentford",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "16:00",
-      "title": "Ipswich Town-Newcastle",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "16:00",
-      "title": "Liverpool-Leeds United",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-12",
       "time": "17:15",
       "title": "Cesena-Palermo",
       "broadcasters": [
@@ -300,26 +221,10 @@
     },
     {
       "date": "2026-12-12",
-      "time": "17:30",
-      "title": "Foggia-Altamura",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-12",
       "time": "18:30",
       "title": "Borussia Monchengladbach-Eintracht Francoforte",
       "broadcasters": [
         "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "18:30",
-      "title": "Manchester City-Chelsea",
-      "broadcasters": [
-        "Sky Sport 1"
       ]
     },
     {
@@ -345,15 +250,6 @@
       "title": "Chieri-Scandicci",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "02:30",
-      "title": "Miami Heat-New York Knicks",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
       ]
     },
     {
