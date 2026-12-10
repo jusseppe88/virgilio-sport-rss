@@ -17,8 +17,6 @@
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
-    "Amazon Prime Video",
-    "Amazon Prime Video Italy",
     "Dazn",
     "Eurosport",
     "Mediaset Infinity",
@@ -164,6 +162,14 @@
     },
     {
       "date": "2026-12-12",
+      "time": "02:30",
+      "title": "Miami Heat-New York Knicks",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-12",
       "time": "10:00",
       "title": "Slalom Gigante M (1a manche): 1a manche",
       "broadcasters": [
@@ -200,8 +206,8 @@
       "time": "13:00",
       "title": "Slalom Gigante M (2a manche): 2a manche",
       "broadcasters": [
-        "Rai Sport",
-        "Eurosport"
+        "Eurosport",
+        "Rai Sport"
       ]
     },
     {
@@ -266,6 +272,14 @@
       "title": "Fulham-Brentford",
       "broadcasters": [
         "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "time": "16:00",
+      "title": "Ipswich Town-Newcastle",
+      "broadcasters": [
+        "Sky Sport Max"
       ]
     },
     {
@@ -349,6 +363,14 @@
       "broadcasters": [
         "Eurosport",
         "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "time": "10:45",
+      "title": "Inter-Hellas Verona",
+      "broadcasters": [
+        "Sportitalia"
       ]
     },
     {
@@ -442,6 +464,14 @@
     },
     {
       "date": "2026-12-13",
+      "time": "15:00",
+      "title": "West Ham-Aston Villa",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "time": "15:30",
       "title": "Mainz-Friburgo",
       "broadcasters": [
@@ -462,6 +492,14 @@
       "title": "Bari-Monopoli",
       "broadcasters": [
         "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "time": "17:30",
+      "title": "Coventry City-Aston Villa",
+      "broadcasters": [
+        "Sky Sport Max"
       ]
     },
     {
@@ -528,7 +566,32 @@
       "time": "01:00",
       "title": "Orlando Magic-Philadelphia 76ers",
       "broadcasters": [
-        "Sky Sport Basket"
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "time": "20:30",
+      "title": "Latina-Livorno",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "time": "20:45",
+      "title": "Latina-Livorno",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "time": "21:00",
+      "title": "Hull City-Tottenham",
+      "broadcasters": [
+        "Sky Sport Arena"
       ]
     },
     {
@@ -537,6 +600,30 @@
       "title": "Orlando Magic-Philadelphia 76ers",
       "broadcasters": [
         "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "02:00",
+      "title": "Cleveland-San Antonio",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "12:00",
+      "title": "Genoa-Cagliari",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "14:00",
+      "title": "Monza-Empoli",
+      "broadcasters": [
+        "Sportitalia"
       ]
     },
     {
@@ -558,6 +645,22 @@
     },
     {
       "date": "2026-12-15",
+      "time": "19:45",
+      "title": "Fenerbahce-Hapoel Tel Aviv",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "time": "20:00",
+      "title": "Napoli Basketball-WKS Slask Wroclaw",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-15",
       "time": "20:30",
       "title": "Virtus Bologna-Asvel",
       "broadcasters": [
@@ -569,6 +672,113 @@
       "date": "2026-12-15",
       "time": "21:00",
       "title": "Bologna-Palermo",
+      "broadcasters": [
+        "Mediaset Infinity",
+        "Italia 1"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "02:00",
+      "title": "Cleveland-San Antonio",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "05:00",
+      "title": "Portland-Denver",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "11:00",
+      "title": "Lecce-Como",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:00",
+      "title": "Cesena-Inter",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "16:00",
+      "title": "Atalanta-Juventus",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "17:30",
+      "title": "Ankara-Umana Reyer Venezia",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Besiktas-Olimpia Milano",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Milan-Parma",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "Rzeszow-Conegliano",
+      "broadcasters": [
+        "Sky Sport Max",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "20:30",
+      "title": "Maxima Roma-Tenerife",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "20:30",
+      "title": "Novara-Dresdner",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "20:30",
+      "title": "Novara-Dresdner Sc",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "time": "21:00",
+      "title": "Napoli-Fiorentina",
       "broadcasters": [
         "Mediaset Infinity",
         "Italia 1"
