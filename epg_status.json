@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:07:28.876889+00:00",
+  "generated_at": "2026-12-10T23:07:28.289215+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -16,102 +16,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "title": "AZ Alkmaar-Sturm Graz",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "title": "Ararat Armenia-NEC",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "title": "Omonia Nicosia-Celtic",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "18:45",
-      "title": "Rennes-Dinamo Zagabria",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "20:15",
-      "title": "Italia-USA",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Celje-Olympiacos",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Diretta Gol",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Lech Poznan-Ferencvaros",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Levski Sofia-Lillestrom",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Lione-Union Saint Gilloise",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Real Sociedad-Torreense",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "time": "21:00",
-      "title": "Salisburgo-Sparta Praga",
-      "broadcasters": [
-        "Sky"
-      ]
-    },
     {
       "date": "2026-12-11",
       "time": "12:00",
