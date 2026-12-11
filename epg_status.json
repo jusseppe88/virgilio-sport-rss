@@ -1,11 +1,9 @@
 {
-  "generated_at": "2026-12-11T09:07:28.293661+00:00",
+  "generated_at": "2026-12-11T10:07:28.589322+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
-    "Sky Sport 257 · 257: nessun programma futuro importato",
-    "Sky Sport 258 · 258: nessun programma futuro importato",
+    "Sky Sport 258 · 258: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
@@ -168,31 +166,6 @@
     },
     {
       "date": "2026-12-13",
-      "time": "10:45",
-      "title": "Inter-Hellas Verona",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "12:00",
-      "title": "Olimpia Milano-Reggio Emilia",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "12:30",
-      "title": "Carpi-Trento",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-13",
       "time": "12:30",
       "title": "Juventus Next Gen-Folgore Caratese",
       "broadcasters": [
@@ -209,40 +182,8 @@
     },
     {
       "date": "2026-12-13",
-      "time": "14:30",
-      "title": "Novara-Union Brescia",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "15:00",
-      "title": "Arsenal-Bournemouth",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "15:00",
-      "title": "Brighton-Everton",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-13",
       "time": "15:00",
       "title": "Cremonese-Carrarese",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "15:00",
-      "title": "Inter-Torino",
       "broadcasters": [
         "Dazn"
       ]
@@ -273,51 +214,10 @@
     },
     {
       "date": "2026-12-13",
-      "time": "15:30",
-      "title": "Mainz-Friburgo",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-13",
       "time": "17:15",
       "title": "Avellino-Empoli",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "17:30",
-      "title": "Bari-Monopoli",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "17:30",
-      "title": "Coventry City-Aston Villa",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "17:30",
-      "title": "Hoffenheim-Bayern Monaco",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "18:15",
-      "title": "Virtus Bologna-Udine",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Cielo"
       ]
     },
     {
@@ -339,27 +239,10 @@
     },
     {
       "date": "2026-12-13",
-      "time": "19:30",
-      "title": "Werder Brema-Bayer Leverkusen",
-      "broadcasters": [
-        "Sky Sport Mix",
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-13",
       "time": "20:00",
       "title": "Crystal Palace-Manchester Utd",
       "broadcasters": [
         "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "20:45",
-      "title": "Napoli-Milan",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
