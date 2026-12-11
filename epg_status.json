@@ -50,6 +50,14 @@
     },
     {
       "date": "2026-12-11",
+      "time": "20:30",
+      "title": "Virtus Pallacanestro Bologna-Maccabi Tel Aviv BC",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-11",
       "time": "21:00",
       "title": "Caserta-Urania Milano",
       "broadcasters": [
@@ -466,6 +474,80 @@
       "broadcasters": [
         "Mediaset Infinity",
         "Italia 1"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "03:30",
+      "title": "Minnesota Timberwolves-Los Angeles Lakers",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "12:00",
+      "title": "Roma-Albinoleffe",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "16:00",
+      "title": "Hellas Verona-Sassuolo",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "18:00",
+      "title": "Istanbul-Scandicci",
+      "broadcasters": [
+        "Sky Sport Max",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "18:30",
+      "title": "Al Hilal-Abha",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "18:45",
+      "title": "Fenerbahce-Maccabi Tel Aviv",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "20:30",
+      "title": "Milano-Istanbul",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "21:00",
+      "title": "Atalanta-Mjallby",
+      "broadcasters": [
+        "Sky",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "21:00",
+      "title": "Panathinaikos-Brighton",
+      "broadcasters": [
+        "Sky Sport Calcio"
       ]
     }
   ]

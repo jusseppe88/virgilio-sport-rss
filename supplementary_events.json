@@ -1,291 +1,5 @@
 [
   {
-    "time": "16:00",
-    "sport": "Calcio",
-    "competition": "Mondiali U17 Qatar 2026",
-    "title": "Francia-Italia",
-    "channels": "Rai 2",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "16:30",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Kairat Almaty-Univ Craiova",
-    "channels": "Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "AZ Alkmaar-Sturm Graz",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Anderlecht-Hoffenheim",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Ararat Armenia-NEC",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Fenerbahce-Efes",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Hapoel Beer Sheva-Juventus",
-    "channels": "Sky Sport 1, Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Jagiellonia Bialystok-Crystal Palace",
-    "channels": "Sky, Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Marsiglia-Celta Vigo",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Olympique Marsiglia-Celta Vigo",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Omonia Nicosia-Celtic",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Rennes-Dinamo Zagabria",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "18:45",
-    "sport": "Calcio",
-    "competition": "UEFA Conference League",
-    "title": "Riga-Atalanta",
-    "channels": "Sky Sport Arena, Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "20:15",
-    "sport": "Pallanuoto femminile",
-    "competition": "Amichevole",
-    "title": "Italia-USA",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Olimpia Milano-Bayern Monaco",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Bayer Leverkusen-Besiktas",
-    "channels": "TV8, Sky, Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Benfica-OFI",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Bournemouth-Viktoria Plzen",
-    "channels": "Sky Sport Mix, Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Celje-Olympiacos",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "Diretta Gol Europa e Conference League",
-    "title": "Diretta Gol",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Lech Poznan-Ferencvaros",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Levski Sofia-Lillestrom",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Lione-Union Saint Gilloise",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Milan-Sunderland",
-    "channels": "Sky Sport 1, Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Real Sociedad-Torreense",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "UEFA Europa League",
-    "title": "Salisburgo-Sparta Praga",
-    "channels": "Sky",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-10"
-  },
-  {
     "time": "12:00",
     "sport": "Calcio",
     "competition": "Primavera 1",
@@ -414,6 +128,17 @@
     "channels": "Sky Sport Basket",
     "sources": [
       "Virgilio"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "time": "20:30",
+    "channels": "Sky Sport Basket",
+    "sport": "Basket",
+    "competition": "EuroLeague Basketball",
+    "title": "Virtus Pallacanestro Bologna-Maccabi Tel Aviv BC",
+    "sources": [
+      "TheSportsDB"
     ],
     "date": "2026-12-11"
   },
@@ -1362,5 +1087,115 @@
       "Virgilio"
     ],
     "date": "2026-12-16"
+  },
+  {
+    "time": "03:30",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Minnesota Timberwolves-Los Angeles Lakers",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "12:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Roma-Albinoleffe",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "16:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Hellas Verona-Sassuolo",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "18:00",
+    "sport": "Pallavolo femminile",
+    "competition": "CEV Champions League",
+    "title": "Istanbul-Scandicci",
+    "channels": "Sky Sport Max, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "18:30",
+    "sport": "Calcio",
+    "competition": "Saudi League",
+    "title": "Al Hilal-Abha",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "18:45",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Fenerbahce-Maccabi Tel Aviv",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "20:30",
+    "sport": "Pallavolo femminile",
+    "competition": "CEV Champions League",
+    "title": "Milano-Istanbul",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "20:45",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Real Madrid-Valencia",
+    "channels": "Sky Sport Mix, Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "21:00",
+    "sport": "Calcio",
+    "competition": "UEFA Conference League",
+    "title": "Atalanta-Mjallby",
+    "channels": "Sky, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "time": "21:00",
+    "sport": "Calcio",
+    "competition": "UEFA Conference League",
+    "title": "Panathinaikos-Brighton",
+    "channels": "Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
   }
 ]
