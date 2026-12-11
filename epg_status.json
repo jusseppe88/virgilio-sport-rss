@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:07:28.513220+00:00",
+  "generated_at": "2026-12-11T23:07:28.225322+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -15,55 +15,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-11",
-      "time": "12:00",
-      "title": "Cagliari-Atalanta",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "14:00",
-      "title": "Albinoleffe-Monza",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "19:00",
-      "title": "Beaver Creek. Discesa Libera F",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "19:00",
-      "title": "Lazio-Palermo",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "20:30",
-      "title": "Virtus Pallacanestro Bologna-Maccabi Tel Aviv BC",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "time": "21:00",
-      "title": "Caserta-Urania Milano",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
     {
       "date": "2026-12-12",
       "time": "02:30",
@@ -474,14 +425,6 @@
       "broadcasters": [
         "Mediaset Infinity",
         "Italia 1"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "time": "03:30",
-      "title": "Minnesota Timberwolves-Los Angeles Lakers",
-      "broadcasters": [
-        "Sky Sport Basket"
       ]
     },
     {
