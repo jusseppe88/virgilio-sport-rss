@@ -10,6 +10,7 @@
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
+    "DAZN Italy",
     "Dazn",
     "Eurosport",
     "Mediaset Infinity",
@@ -31,6 +32,14 @@
       "broadcasters": [
         "Eurosport",
         "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "time": "13:00",
+      "title": "Dmitry Bivol-Callum Smith",
+      "broadcasters": [
+        "DAZN Italy"
       ]
     },
     {
@@ -174,10 +183,26 @@
     },
     {
       "date": "2026-12-13",
+      "time": "17:00",
+      "title": "Spagna-Italia",
+      "broadcasters": [
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-13",
       "time": "17:15",
       "title": "Avellino-Empoli",
       "broadcasters": [
         "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "time": "18:00",
+      "title": "Allianz Milano-Gas Sales Bluenergy Piacenza",
+      "broadcasters": [
+        "Rai Sport"
       ]
     },
     {
@@ -195,6 +220,14 @@
       "title": "Modena-Catanzaro",
       "broadcasters": [
         "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "time": "20:45",
+      "title": "La Molisana Magnolia Campobasso-Umana Reyer Venezia",
+      "broadcasters": [
+        "Rai Sport"
       ]
     },
     {
@@ -484,6 +517,115 @@
       "title": "Panathinaikos-Brighton",
       "broadcasters": [
         "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "10:30",
+      "title": "Saint Moritz. Super G F",
+      "broadcasters": [
+        "Eurosport",
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "12:00",
+      "title": "Val Gardena. Super G M",
+      "broadcasters": [
+        "Eurosport",
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "17:45",
+      "title": "Pallamano Qualificazioni Europei 2026 Femminile Semifinali 1",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "18:30",
+      "title": "Anadolu Efes-Olimpia Milano",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "18:30",
+      "title": "Efes-Olimpia Milano",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "18:30",
+      "title": "Frosinone-Lazio",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "18:30",
+      "title": "Norimberga-Osnabruck",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "title": "Altamura-Salernitana",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "title": "FC Bayern Monaco-Werder Brema",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "title": "Hellas Verona-Cremonese",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "title": "Pallamano Qualificazioni Europei 2026 Femminile Semifinali 2",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:45",
+      "title": "Barcellona-Virtus Bologna",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:45",
+      "title": "Lecce-Inter",
+      "broadcasters": [
+        "Dazn"
       ]
     }
   ]
