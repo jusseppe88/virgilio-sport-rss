@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:07:07.348458+00:00",
+  "generated_at": "2026-12-12T23:07:07.289418+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -16,97 +16,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-12",
-      "time": "02:30",
-      "title": "Miami Heat-New York Knicks",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "10:00",
-      "title": "Slalom Gigante M (1a manche): 1a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "13:00",
-      "title": "Dmitry Bivol-Callum Smith",
-      "broadcasters": [
-        "DAZN Italy"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "13:00",
-      "title": "Slalom Gigante M (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "15:00",
-      "title": "Juve Stabia-Padova",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "15:00",
-      "title": "Mantova-Benevento",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "15:00",
-      "title": "Pisa-Ascoli",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "17:15",
-      "title": "Cesena-Palermo",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "18:30",
-      "title": "Borussia Monchengladbach-Eintracht Francoforte",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "19:00",
-      "title": "Beaver Creek. Discesa Libera F",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "19:30",
-      "title": "Sampdoria-Vicenza",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
     {
       "date": "2026-12-13",
       "time": "10:00",
