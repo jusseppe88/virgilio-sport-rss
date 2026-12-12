@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-12T21:07:07.303109+00:00",
+  "generated_at": "2026-12-12T22:07:07.348458+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
     "Sky Sport 258 · 258: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato",
@@ -77,14 +76,6 @@
     },
     {
       "date": "2026-12-12",
-      "time": "15:00",
-      "title": "Roma-Inter",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-12",
       "time": "17:15",
       "title": "Cesena-Palermo",
       "broadcasters": [
@@ -114,14 +105,6 @@
       "title": "Sampdoria-Vicenza",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "time": "20:45",
-      "title": "Chieri-Scandicci",
-      "broadcasters": [
-        "Rai Sport"
       ]
     },
     {
@@ -236,38 +219,6 @@
       "title": "Orlando Magic-Philadelphia 76ers",
       "broadcasters": [
         "Sky Sport Basket",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "time": "20:30",
-      "title": "Latina-Livorno",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "time": "20:45",
-      "title": "Latina-Livorno",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "time": "21:00",
-      "title": "Hull City-Tottenham",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "time": "01:00",
-      "title": "Orlando Magic-Philadelphia 76ers",
-      "broadcasters": [
         "Sky Sport 1"
       ]
     },
