@@ -17,7 +17,7 @@
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
-    "DAZN Italy",
+    "Amazon Prime Video Italy",
     "Dazn",
     "Eurosport",
     "Mediaset Infinity",
@@ -103,6 +103,14 @@
       "title": "Allianz Milano-Gas Sales Bluenergy Piacenza",
       "broadcasters": [
         "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "time": "18:15",
+      "title": "Virtus Costa Bologna-APU Old Wild West Udine",
+      "broadcasters": [
+        "Cielo"
       ]
     },
     {
@@ -494,6 +502,211 @@
       "title": "Lecce-Inter",
       "broadcasters": [
         "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "10:30",
+      "title": "Saint Moritz. Super G F",
+      "broadcasters": [
+        "Eurosport",
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "11:00",
+      "title": "Empoli-Genoa",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "12:00",
+      "title": "Val Gardena. Discesa Libera M",
+      "broadcasters": [
+        "Eurosport",
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "13:00",
+      "title": "Inter-Milan",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "13:00",
+      "title": "St. Pauli-Hertha",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "13:30",
+      "title": "Brentford-Newcastle",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "14:30",
+      "title": "Sorrento-Potenza",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "14:30",
+      "title": "Zebre-Benetton Rugby",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Benevento-Pisa",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Bologna-Cesena",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Carrarese-Avellino",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Juve Stabia-Mantova",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Padova-Cesena",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Sassuolo-Parma",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "15:00",
+      "title": "Vicenza-Sudtirol",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "15:30",
+      "title": "Bayer Leverkusen-Eintracht",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "16:00",
+      "title": "Bournemouth-Coventry City",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "16:00",
+      "title": "Manchester City-Hull City",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "17:15",
+      "title": "Empoli-Sampdoria",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "17:30",
+      "title": "Audace Cerignola-Bari",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "18:00",
+      "title": "Milan-Como",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "18:30",
+      "title": "Liverpool-Tottenham",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "18:30",
+      "title": "RB Lipsia-Borussia Dortmund",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "19:30",
+      "title": "Ascoli-Modena",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "20:45",
+      "title": "Roma-Juventus",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio",
+        "Sky Sport 1"
       ]
     }
   ]
