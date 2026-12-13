@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:07:07.275852+00:00",
+  "generated_at": "2026-12-13T23:07:07.308434+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -24,120 +24,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-13",
-      "time": "10:00",
-      "title": "Slalom M (1a manche): 1a manche",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "12:30",
-      "title": "Juventus Next Gen-Folgore Caratese",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "13:00",
-      "title": "Slalom M (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "15:00",
-      "title": "Cremonese-Carrarese",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "15:00",
-      "title": "Sudtirol-Hellas Verona",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "15:00",
-      "title": "Virtus Entella-Arezzo",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "15:00",
-      "title": "West Ham-Aston Villa",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "17:00",
-      "title": "Spagna-Italia",
-      "broadcasters": [
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "17:15",
-      "title": "Avellino-Empoli",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "18:00",
-      "title": "Allianz Milano-Gas Sales Bluenergy Piacenza",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "18:15",
-      "title": "Virtus Costa Bologna-APU Old Wild West Udine",
-      "broadcasters": [
-        "Cielo"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "19:00",
-      "title": "Beaver Creek. Super G F",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "19:30",
-      "title": "Modena-Catanzaro",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "time": "20:45",
-      "title": "La Molisana Magnolia Campobasso-Umana Reyer Venezia",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
     {
       "date": "2026-12-14",
       "time": "01:00",
@@ -393,16 +279,6 @@
       "title": "Efes-Olimpia Milano",
       "broadcasters": [
         "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "18:30",
-      "title": "Frosinone-Lazio",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport Calcio"
       ]
     },
     {
