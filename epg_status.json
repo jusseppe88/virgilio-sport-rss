@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T21:07:07.326677+00:00",
+  "generated_at": "2026-12-14T22:07:07.253896+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport24 (IT) · 200: nessun programma futuro importato",
-    "Sky Sport 251 · 251: nessun programma futuro importato",
-    "Sky Sport 252 · 252: nessun programma futuro importato",
+    "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 253 · 253: nessun programma futuro importato",
     "Sky Sport 254 · 254: nessun programma futuro importato",
     "Sky Sport 255 · 255: nessun programma futuro importato",
@@ -66,62 +66,6 @@
     },
     {
       "date": "2026-12-16",
-      "time": "05:00",
-      "title": "Portland-Denver",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "11:00",
-      "title": "Lecce-Como",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "14:00",
-      "title": "Cesena-Inter",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "16:00",
-      "title": "Atalanta-Juventus",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "17:30",
-      "title": "Ankara-Umana Reyer Venezia",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "18:00",
-      "title": "Besiktas-Olimpia Milano",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "18:00",
-      "title": "Milan-Parma",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-16",
       "time": "18:00",
       "title": "Rzeszow-Conegliano",
       "broadcasters": [
@@ -135,14 +79,6 @@
       "title": "Fortitudo Bologna-Pesaro",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "20:30",
-      "title": "Maxima Roma-Tenerife",
-      "broadcasters": [
-        "Sky Sport Basket"
       ]
     },
     {
