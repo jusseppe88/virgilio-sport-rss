@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:07:07.332153+00:00",
+  "generated_at": "2026-12-14T05:07:07.265155+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -14,6 +14,8 @@
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "DAZN 1 (DE) · 500: soltanto voci generiche o finestre troppo lunghe",
     "DAZN 2 (DE) · 501: soltanto voci generiche o finestre troppo lunghe",
+    "SportKlub (PL) · 914: soltanto voci generiche o finestre troppo lunghe",
+    "NBA TV (US) · 1401: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato",
     "Nova Sport 6 (CZ) · 1700: soltanto voci generiche o finestre troppo lunghe"
