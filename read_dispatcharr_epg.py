@@ -30,7 +30,7 @@ def snapshot():
         with connection.cursor() as cursor:
             cursor.execute('SET TRANSACTION READ ONLY')
             cursor.execute("SET LOCAL statement_timeout = '20000ms'")
-        channels = list(Channel.objects.order_by('channel_number').values('name', 'channel_number', 'epg_data_id'))
+        channels = list(Channel.objects.filter(hidden_from_output=False, streams__isnull=False).distinct().order_by('channel_number').values('name', 'channel_number', 'epg_data_id'))
         if not 1 <= len(channels) <= 1000:
             raise ValueError('Unexpected channel count')
         ids = {c['epg_data_id'] for c in channels if c['epg_data_id']}

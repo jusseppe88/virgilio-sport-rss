@@ -1,5 +1,5 @@
 // Network-first for the app page and guide data; cached copies serve offline use.
-const CACHE = 'sport-tv-v1';
+const CACHE = 'sport-tv-v2';
 const SHELL = [
   './home.html',
   './manifest.webmanifest',
@@ -50,6 +50,16 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  if (url.pathname.includes('/logos/') && file.endsWith('.png')) {
+    event.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
+      if (res.ok) {
+        const copy = res.clone();
+        caches.open(CACHE).then(cache => cache.put(req, copy));
+      }
+      return res;
+    })));
+    return;
+  }
   if (SHELL.some(path => url.pathname.endsWith(path.slice(1)))) {
     event.respondWith(caches.match(req).then(hit => hit || fetch(req)));
   }

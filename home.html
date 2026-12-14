@@ -78,7 +78,6 @@
     <div class="note">Sport: icona e colore. Bandiere: paese/lingua indicati dal canale; audio non verificato.</div>
     <div id="content"></div>
     <div id="guide-status" class="note"></div>
-    <div id="guide-gaps" class="note"></div>
   </main>
 
   <footer>Installabile come app: menu del browser → Installa / Aggiungi a schermata Home.</footer>
@@ -327,11 +326,10 @@
     }
     function buildChannels(cell){
       const wrap = document.createElement('div');
-      // Split on the renderer's BR separators while decoding text through DOM.
-      const parts = (cell?.innerHTML || '').split(/<br\s*\/?\s*>/i);
-      for (const part of parts){
-        const decoded = document.createElement('span'); decoded.innerHTML=part;
-        const original = decoded.textContent.trim();
+      for (const entry of cell.childNodes){
+        if (entry.nodeName === 'BR') continue;
+        const logo = entry.querySelector?.('img');
+        const original = logo ? entry.title : entry.textContent.trim();
         if (!original) continue;
         const visual = channelVisual(original);
         const line = document.createElement('div'); line.className='channel';
@@ -342,7 +340,16 @@
           line.appendChild(flag);
         }
         const name = document.createElement('span'); name.textContent=visual.text;
-        line.appendChild(name); wrap.appendChild(line);
+        line.title = original;
+        if (logo){
+          const img = logo.cloneNode();
+          img.addEventListener('error', () => img.replaceWith(name), {once:true});
+          const number = document.createElement('span');
+          number.textContent = entry.textContent.trim();
+          name.textContent = logo.alt;
+          line.append(img,number);
+        } else line.appendChild(name);
+        wrap.appendChild(line);
       }
       return wrap;
     }
@@ -425,7 +432,12 @@
         :host([data-theme="light"]) tbody tr:hover td{background:hsl(var(--sport-hue) 65% 90%)}
         :host([data-theme="light"]) tbody td:first-child{box-shadow:inset 4px 0 hsl(var(--sport-hue) 65% 38%)}
         .sport-icon{font-size:1.15em}
-        .channel{display:flex;align-items:baseline;gap:5px;margin-bottom:4px}
+        .channel{display:flex;align-items:center;gap:4px;margin-bottom:5px;font-size:12px;font-variant-numeric:tabular-nums}
+        .channel img{object-fit:contain;background:#64748b;padding:3px;border-radius:5px;max-width:65px;min-width:0;height:32px}
+        @media(max-width:899px){
+          .channel{display:grid;grid-template-columns:auto auto;justify-content:center;gap:2px 4px}
+          .channel img{grid-row:1;grid-column:1/-1;width:58px;height:29px}
+        }
         .channel:last-child{margin-bottom:0}
         .channel-flag{flex:0 0 auto;font-size:1.15em;line-height:1}
         .frame.no-match table{display:none}
@@ -467,7 +479,7 @@
           const start=toMinutes(td1.textContent);
           if(start!==null){ ntr.dataset.start=start; ntr.dataset.end=start+sportMinutes(sport); }
           ntr.dataset.sport=sport.trim();
-          rowIndex.set(ntr, indexTokens([td1.textContent,td2.textContent,td3.textContent].join(' ')));
+          rowIndex.set(ntr, indexTokens([td1.textContent,td2.textContent,Array.from(td3.querySelectorAll('.channel'), el=>el.title).join(' ')].join(' ')));
           tr.replaceWith(ntr);
         });
       }
@@ -638,8 +650,6 @@
           statusText+=' ATTENZIONE: esportazione EPG non aggiornata da oltre 3 ore.';
         }
         document.getElementById('guide-status').textContent=statusText;
-        const guideGaps=dom.getElementById('guide-gaps');
-        document.getElementById('guide-gaps').replaceChildren(...(guideGaps ? [sanitizeSection(guideGaps)] : []));
         const frag=document.createDocumentFragment();
         const addBox=dstr=>{
           const sec=pickDay(dom,dstr);

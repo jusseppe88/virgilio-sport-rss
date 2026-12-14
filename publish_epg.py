@@ -1,4 +1,4 @@
-"""Mini-only hourly publisher. Uses a repository-scoped SSH deploy key."""
+"""Host-only hourly publisher. Uses a repository-scoped SSH deploy key."""
 import datetime as dt
 import fcntl
 import json
@@ -21,6 +21,18 @@ def run(args, **kwargs):
     return result.stdout
 
 
+def filter_lineup(data, logos):
+    selected = []
+    for channel in data['channels']:
+        key = f"{channel['number']:g}"
+        if key in logos:
+            channel['logo_png'] = logos[key]
+            selected.append(channel)
+    if not selected:
+        raise ValueError('No available channels')
+    data['channels'] = selected
+
+
 def main():
     STATE.mkdir(parents=True, exist_ok=True)
     with (STATE / 'export.lock').open('w') as lock:
@@ -32,10 +44,16 @@ def main():
         reader = Path(__file__).with_name('read_dispatcharr_epg.py').read_text(encoding='utf-8')
         raw = run(['docker', 'exec', '-i', 'dispatcharr', 'python', '-'], input=reader)
         data = json.loads(raw)
+        identities = [(c['number'], c['name']) for c in data['channels']]
+        helper = Path.home() / '.homelab/secrets/meld_secret.py'
+        logos = run([sys.executable, str(helper), 'exec', '--env', 'PLEX_TOKEN=plex.token',
+                     '--', sys.executable, str(Path(__file__).with_name('plex_lineup.py'))],
+                    input=json.dumps(identities))
+        filter_lineup(data, json.loads(logos))
         # Validate using the locally installed, reviewed module, not fetched code.
         from epg_schedule import validate_snapshot
         validate_snapshot(data)
-        if len(raw.encode()) > 12 * 1024 * 1024:
+        if len(json.dumps(data).encode()) > 12 * 1024 * 1024:
             raise ValueError('Snapshot exceeds publication size limit')
         target = STATE / 'dispatcharr_epg.json'
         target.with_suffix('.tmp').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')

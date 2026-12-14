@@ -1,4 +1,5 @@
 """Build the public guide from imported Dispatcharr programmes (stdlib only)."""
+import base64
 import datetime as dt
 import functools
 import hashlib
@@ -283,21 +284,33 @@ def esc(value):
 
 def render_outputs(snapshot, supplemental=None, now=None):
     rows, report = build_rows(snapshot, supplemental, now)
-    status = ('Fonte principale: EPG importata in Dispatcharr. Aggiornamento: ' + snapshot['generated_at'] +
+    status = ('EPG Dispatcharr · Solo canali con stream assegnato e abilitati in Plex. Aggiornamento: ' + snapshot['generated_at'] +
               '. Orari Europe/Rome. Le fonti esterne servono al confronto; la guida non verifica la riproduzione.')
     if report['stale']:
         status += ' ATTENZIONE: esportazione EPG non aggiornata da oltre 3 ore.'
-    def items(values):
-        return '<ul>' + ''.join('<li>' + esc(v) + '</li>' for v in values) + '</ul>' if values else '<p>Nessuno.</p>'
-    gaps = '<section id="guide-gaps"><h2>Canali da aggiungere</h2>'
-    gaps += items([c['name'] + ' — ' + ', '.join(c['events']) for c in report['missing_channels']])
-    gaps += '<h2>Canali presenti con EPG mancante o generica</h2>' + items(report['epg_gaps'])
-    gaps += '<details><summary>Emittenti non identificabili come canale specifico</summary>' + items(report['unresolved_broadcasters']) + '</details>'
-    gaps += '<details><summary>Eventi esterni non trovati nella EPG importata</summary>'
-    gaps += items([f'{e["date"]} {e["time"]} {e["title"]} — ' + ', '.join(e['broadcasters']) for e in report['unmatched_events']]) + '</details></section>'
+    logos = {}
+    for c in snapshot['channels']:
+        if not c.get('logo_png'):
+            continue
+        png = base64.b64decode(c['logo_png'], validate=True)
+        if not png.startswith(b'\x89PNG\r\n\x1a\n') or len(png) > 100000:
+            raise ValueError('Invalid channel artwork')
+        path = Path('logos') / (hashlib.sha256(png).hexdigest()[:24] + '.png')
+        path.parent.mkdir(exist_ok=True)
+        path.write_bytes(png)
+        logos[c['number']] = path.as_posix()
+
+    def badge(c):
+        name, number = esc(c['name']), f"{c['number']:g}"
+        src = logos.get(c['number'])
+        if not src:
+            return f'{name} · {number}'
+        return (f'<span class="station" title="{name} · {number}">'
+                f'<img src="{src}" alt="{name}" width="72" height="36"> {number}</span>')
+
     days = {}
     for row in rows:
-        channels = '<br>'.join(esc(c['name']) + f' · {c["number"]:g}'
+        channels = '<br>'.join(badge(c)
                                for c in sorted(row['channels'].values(), key=lambda c: c['number']))
         label = '<br><small>Replica / già trasmesso</small>' if row['repeat'] else ''
         cells = [row['time'], row['sport'], row['competition'], row['title']]
@@ -306,11 +319,11 @@ def render_outputs(snapshot, supplemental=None, now=None):
         days.setdefault(row['date'], []).append(tr)
     tables = {date: '<h2>' + esc(date) + '</h2><table><thead><tr><th>Ora</th><th>Sport</th><th>Competizione</th><th>Evento</th><th>Canali</th></tr></thead><tbody>' + ''.join(trs) + '</tbody></table>' for date, trs in days.items()}
     sections = ''.join('<section class="day" id="' + date + '">' + table + '</section>' for date, table in tables.items())
-    page = '<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sport — Dispatcharr EPG</title><style>body{background:#0b0c0f;color:#f3f4f6;font:15px/1.5 system-ui;margin:16px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #64748b;padding:8px;text-align:left}#guide-gaps{margin:18px 0}small{color:#cbd5e1}</style><body><p id="guide-status" data-exported-at="' + esc(snapshot['generated_at']) + '">' + esc(status) + '</p>' + gaps + sections + '</body></html>'
+    page = '<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sport — Dispatcharr EPG</title><style>body{background:#0b0c0f;color:#f3f4f6;font:15px/1.5 system-ui;margin:16px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #64748b;padding:8px;text-align:left}.station{display:inline-flex;align-items:center;gap:6px;margin:2px}.station img{object-fit:contain;background:#64748b;border-radius:4px;padding:3px}small{color:#cbd5e1}</style><body><p id="guide-status" data-exported-at="' + esc(snapshot['generated_at']) + '">' + esc(status) + '</p>' + sections + '</body></html>'
     rss = ['<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Sport — Dispatcharr EPG</title><link>https://jusseppe88.github.io/virgilio-sport-rss/home.html</link><description>Eventi dalla EPG importata in Dispatcharr</description>']
     for date, table in tables.items():
         digest = hashlib.sha256(table.encode()).hexdigest()
-        rss.append('<item><title>' + esc(date) + '</title><guid isPermaLink="false">' + digest + '</guid><description>' + esc(table) + '</description></item>')
+        rss.append('<item><title>' + esc(date) + '</title><guid isPermaLink="false">' + digest + '</guid><description>' + esc(table.replace('src="logos/', 'src="https://jusseppe88.github.io/virgilio-sport-rss/logos/')) + '</description></item>')
     rss.append('</channel></rss>')
     for path in ['tables.html', 'index.html']:
         Path(path).write_text(page, encoding='utf-8')

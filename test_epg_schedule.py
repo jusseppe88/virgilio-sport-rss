@@ -158,6 +158,43 @@ class EPGScheduleTests(unittest.TestCase):
         self.assertEqual(public_text('https://private.example/path?token=abc'),'[testo omesso]')
         self.assertEqual(public_text('Roma-Sassuolo'),'Roma-Sassuolo')
 
+    def test_only_enabled_exact_plex_matches_survive(self):
+        from plex_lineup import matching
+        from publish_epg import filter_lineup
+        dvrs = ET.fromstring("""<MediaContainer><Dvr key="39"><Device key="10">
+          <ChannelMapping enabled="1" deviceIdentifier="202" lineupIdentifier="42"/>
+          <ChannelMapping enabled="0" deviceIdentifier="203" lineupIdentifier="43"/>
+          <ChannelMapping enabled="1" deviceIdentifier="204" lineupIdentifier="44"/>
+        </Device></Dvr></MediaContainer>""")
+        lineup = ET.fromstring("""<MediaContainer>
+          <Channel vcn="202" id="42" title="Sky Sport Calcio" thumb="local"/>
+          <Channel vcn="203" id="43" title="Disabled"/>
+          <Channel vcn="204" id="44" title="Reassigned"/>
+        </MediaContainer>""")
+        data = snapshot([channel(), channel('Disabled',203), channel('Old',204)])
+        matches = matching([(c['number'],c['name']) for c in data['channels']],dvrs,lineup)
+        self.assertEqual(matches, {'202':'local'})
+        filter_lineup(data, {'202':None})
+        rows,_ = build_rows(data,[],NOW)
+        self.assertEqual(list(rows[0]['channels']), ['Sky Sport Calcio'])
+        with self.assertRaises(ValueError):
+            filter_lineup(data,{})
+
+    def test_logos_and_diagnostics(self):
+        import contextlib
+        logo = next(iter(json.loads(Path('svg_fallbacks.json').read_text()).values()))
+        data = snapshot([channel(logo_png=logo)])
+        extra = [{'date':'2026-11-07','time':'12:00','title':'Missing fixture',
+                  'sport':'Calcio','channels':'Unknown','sources':['Virgilio']}]
+        with tempfile.TemporaryDirectory() as folder, contextlib.chdir(folder):
+            render_outputs(data, extra, NOW)
+            page = Path('tables.html').read_text()
+            self.assertIn('alt="Sky Sport Calcio"',page)
+            self.assertEqual(len(list(Path('logos').glob('*.png'))),1)
+            self.assertNotIn('Missing fixture',page)
+            self.assertIn('Missing fixture',Path('epg_status.json').read_text())
+            self.assertIn('https://jusseppe88.github.io/virgilio-sport-rss/logos/',Path('rss.xml').read_text())
+
     def test_html_and_rss_are_escaped(self):
         previous=Path.cwd()
         with tempfile.TemporaryDirectory() as folder:
