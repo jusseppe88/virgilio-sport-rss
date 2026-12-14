@@ -1,23 +1,21 @@
 {
-  "generated_at": "2026-12-14T19:07:07.297603+00:00",
+  "generated_at": "2026-12-14T19:23:59.304286+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport24 (IT) · 200: nessun programma futuro importato",
     "Sky Sport 251 · 251: nessun programma futuro importato",
-    "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 252 · 252: nessun programma futuro importato",
     "Sky Sport 253 · 253: nessun programma futuro importato",
     "Sky Sport 254 · 254: nessun programma futuro importato",
     "Sky Sport 255 · 255: nessun programma futuro importato",
     "Sky Sport 256 · 256: nessun programma futuro importato",
     "Sky Sport 257 · 257: nessun programma futuro importato",
-    "Sky Sport 258 · 258: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
-    "Amazon Prime Video Italy",
     "Dazn",
     "Eurosport",
     "Mediaset Infinity",
@@ -133,6 +131,14 @@
     },
     {
       "date": "2026-12-16",
+      "time": "20:00",
+      "title": "Fortitudo Bologna-Pesaro",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-16",
       "time": "20:30",
       "title": "Maxima Roma-Tenerife",
       "broadcasters": [
@@ -144,15 +150,8 @@
       "time": "20:30",
       "title": "Novara-Dresdner",
       "broadcasters": [
+        "Sky Sport Max",
         "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "20:30",
-      "title": "Novara-Dresdner Sc",
-      "broadcasters": [
-        "Sky Sport Max"
       ]
     },
     {
@@ -310,6 +309,14 @@
       "title": "Pallamano Qualificazioni Europei 2026 Femminile Semifinali 2",
       "broadcasters": [
         "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:30",
+      "title": "Scafatese-Savoia",
+      "broadcasters": [
+        "Rai Sport"
       ]
     },
     {
@@ -525,12 +532,265 @@
     },
     {
       "date": "2026-12-19",
+      "time": "20:30",
+      "title": "Brescia-Chieri",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-19",
       "time": "20:45",
       "title": "Roma-Juventus",
       "broadcasters": [
         "Sky",
         "Dazn",
         "Sky Sport Calcio",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "09:30",
+      "title": "Slalom Gigante F (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "10:30",
+      "title": "Slalom Gigante M (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "12:30",
+      "title": "Desenzano-Cittadella",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "12:30",
+      "title": "Dolomiti Bellunesi-Pergolettese",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "12:30",
+      "title": "Fiorentina-Bologna",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "12:30",
+      "title": "Inter U23-Casarano",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "12:30",
+      "title": "Slalom Gigante F (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "13:30",
+      "title": "Slalom Gigante M (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "14:30",
+      "title": "Catania-Foggia",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Brighton-Ipswich",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Catanzaro-Arezzo",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Nottingham F.-Everton",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Padova-Roma",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Torino-Cagliari",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:00",
+      "title": "Venezia-Monza",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "15:30",
+      "title": "Friburgo-Stoccarda",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "16:00",
+      "title": "Reyer Venezia-Olimpia Milano",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "16:00",
+      "title": "Umana Reyer Venezia-Armani Olimpia Milano",
+      "broadcasters": [
+        "Cielo"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "17:15",
+      "title": "Palermo-Virtus Entella",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "17:30",
+      "title": "Arsenal-Manchester United",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "17:30",
+      "title": "Guidonia Montecelio-Ravenna",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "17:30",
+      "title": "Lecco-Renate",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Genoa-Udinese",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Modena-Milano",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "18:00",
+      "title": "Pallamano Qualificazioni Europei 2026 Femminile Finale",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "19:30",
+      "title": "Reggio Emilia-Virtus Bologna",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "19:30",
+      "title": "Schalke-Borussia M.",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20:45",
+      "title": "Atalanta-Napoli",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20:45",
+      "title": "Avellino-Livorno",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "time": "21:30",
+      "title": "Toronto Raptors-Houston Rockets",
+      "broadcasters": [
+        "Sky Sport Basket",
         "Sky Sport 1"
       ]
     }
