@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:07:07.265155+00:00",
+  "generated_at": "2026-12-14T06:07:07.308926+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -14,10 +14,26 @@
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "DAZN 1 (DE) · 500: soltanto voci generiche o finestre troppo lunghe",
     "DAZN 2 (DE) · 501: soltanto voci generiche o finestre troppo lunghe",
+    "Ziggo Sport 1 (NL) · 800: nessun programma futuro importato",
+    "Ziggo Sport 2 (NL) · 801: nessun programma futuro importato",
+    "Ziggo Sport 3 (NL) · 802: nessun programma futuro importato",
+    "Ziggo Sport 6 (NL) · 803: nessun programma futuro importato",
+    "Eleven Sports 1 (PL) · 900: nessun programma futuro importato",
+    "Polsat Sport Premium 2 (PL) · 906: nessun programma futuro importato",
+    "Polsat Sport Fight (PL) · 909: nessun programma futuro importato",
+    "Polsat Sport Premium 1 (PL) · 910: nessun programma futuro importato",
     "SportKlub (PL) · 914: soltanto voci generiche o finestre troppo lunghe",
+    "Digi Sport 1 (RO) · 1100: nessun programma futuro importato",
+    "МАТЧ! Боец (RU) · 1214: nessun programma futuro importato",
+    "Premier Sports 1 (UK) · 1300: nessun programma futuro importato",
+    "Premier Sports 2 (UK) · 1301: nessun programma futuro importato",
+    "Sky Sports Football (UK) · 1302: nessun programma futuro importato",
+    "Sky Sports Premier League (GB) · 1308: nessun programma futuro importato",
+    "Sky Sports Cricket (GB) · 1309: nessun programma futuro importato",
     "NBA TV (US) · 1401: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato",
     "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato",
+    "ORF Sport + (AT) · 1600: nessun programma futuro importato",
     "Nova Sport 6 (CZ) · 1700: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
