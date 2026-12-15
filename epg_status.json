@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:07:07.346946+00:00",
+  "generated_at": "2026-12-15T23:07:07.284243+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -21,39 +21,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-15",
-      "time": "02:00",
-      "title": "Cleveland-San Antonio",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "time": "18:00",
-      "title": "Balkan-BC Roma",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "time": "19:30",
-      "title": "Derthona Tortona-Aris",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "time": "19:45",
-      "title": "Fenerbahce-Hapoel Tel Aviv",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
     {
       "date": "2026-12-16",
       "time": "18:00",
@@ -330,14 +297,6 @@
       "date": "2026-12-19",
       "time": "15:00",
       "title": "Padova-Cesena",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "title": "Sassuolo-Parma",
       "broadcasters": [
         "Dazn"
       ]
