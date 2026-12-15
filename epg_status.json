@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-12-15T11:07:07.279045+00:00",
+  "generated_at": "2026-12-15T12:07:07.317225+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
     "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 253 · 253: nessun programma futuro importato",
+    "Sky Sport 253 · 253: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 254 · 254: nessun programma futuro importato",
     "Sky Sport 255 · 255: nessun programma futuro importato",
     "Sky Sport 256 · 256: nessun programma futuro importato",
@@ -137,23 +136,6 @@
       "title": "Milano-Istanbul",
       "broadcasters": [
         "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "title": "Atalanta-Mjallby",
-      "broadcasters": [
-        "Sky",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "time": "21:00",
-      "title": "Panathinaikos-Brighton",
-      "broadcasters": [
-        "Sky Sport Calcio"
       ]
     },
     {
