@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:07:07.302694+00:00",
+  "generated_at": "2026-12-15T14:07:07.291739+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -78,15 +78,6 @@
       "broadcasters": [
         "Sky Sport Max",
         "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "21:00",
-      "title": "Napoli-Fiorentina",
-      "broadcasters": [
-        "Mediaset Infinity",
-        "Italia 1"
       ]
     },
     {
