@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:07:07.278412+00:00",
+  "generated_at": "2026-12-16T23:07:07.301597+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -22,32 +22,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-16",
-      "time": "18:00",
-      "title": "Rzeszow-Conegliano",
-      "broadcasters": [
-        "Sky Sport Max",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "20:00",
-      "title": "Fortitudo Bologna-Pesaro",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "time": "20:30",
-      "title": "Novara-Dresdner",
-      "broadcasters": [
-        "Sky Sport Max",
-        "Sky Sport 1"
-      ]
-    },
     {
       "date": "2026-12-17",
       "time": "12:00",
