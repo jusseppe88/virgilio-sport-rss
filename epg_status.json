@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-12-16T12:07:07.297862+00:00",
+  "generated_at": "2026-12-16T13:07:07.313440+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
     "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 253 · 253: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 254 · 254: nessun programma futuro importato",
-    "Sky Sport 255 · 255: nessun programma futuro importato",
-    "Sky Sport 256 · 256: nessun programma futuro importato",
+    "Sky Sport 254 · 254: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 255 · 255: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport 256 · 256: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato",
@@ -118,46 +117,6 @@
     },
     {
       "date": "2026-12-18",
-      "time": "18:30",
-      "title": "Anadolu Efes-Olimpia Milano",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "18:30",
-      "title": "Efes-Olimpia Milano",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "18:30",
-      "title": "Norimberga-Osnabruck",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:30",
-      "title": "Altamura-Salernitana",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:30",
-      "title": "FC Bayern Monaco-Werder Brema",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-18",
       "time": "20:30",
       "title": "Hellas Verona-Cremonese",
       "broadcasters": [
@@ -178,15 +137,6 @@
       "title": "Scafatese-Savoia",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:45",
-      "title": "Barcellona-Virtus Bologna",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
       ]
     },
     {
