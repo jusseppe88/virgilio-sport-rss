@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:07:07.284243+00:00",
+  "generated_at": "2026-12-16T01:07:07.291310+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -186,14 +186,6 @@
       "broadcasters": [
         "Sky Sport Basket",
         "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:45",
-      "title": "Lecce-Inter",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
