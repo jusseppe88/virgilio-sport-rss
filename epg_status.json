@@ -17,6 +17,7 @@
   "unresolved_broadcasters": [
     "Dazn",
     "Eurosport",
+    "HBO Max",
     "Mediaset Infinity",
     "Sky"
   ],
@@ -397,7 +398,8 @@
       "time": "09:30",
       "title": "Slalom Gigante F (1a manche): 1a manche",
       "broadcasters": [
-        "Eurosport"
+        "Eurosport",
+        "HBO Max"
       ]
     },
     {
@@ -405,7 +407,8 @@
       "time": "10:30",
       "title": "Slalom Gigante M (1a manche): 1a manche",
       "broadcasters": [
-        "Eurosport"
+        "Eurosport",
+        "HBO Max"
       ]
     },
     {
@@ -445,7 +448,8 @@
       "time": "12:30",
       "title": "Slalom Gigante F (2a manche): 2a manche",
       "broadcasters": [
-        "Eurosport"
+        "Eurosport",
+        "HBO Max"
       ]
     },
     {
@@ -454,6 +458,7 @@
       "title": "Slalom Gigante M (2a manche): 2a manche",
       "broadcasters": [
         "Eurosport",
+        "HBO Max",
         "Rai Sport"
       ]
     },
@@ -635,6 +640,54 @@
       "broadcasters": [
         "Sky Sport Basket",
         "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time": "17:45",
+      "title": "Slalom M (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time": "21:00",
+      "title": "Slalom M (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "17:30",
+      "title": "Slalom F (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "19:00",
+      "title": "Finale",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "20:30",
+      "title": "Slalom F (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
       ]
     }
   ]

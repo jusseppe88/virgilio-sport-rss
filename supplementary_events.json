@@ -1,170 +1,5 @@
 [
   {
-    "time": "01:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Orlando Magic-Philadelphia 76ers",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-14"
-  },
-  {
-    "time": "18:30",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Atalanta-Genoa",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-14"
-  },
-  {
-    "time": "20:45",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Juventus-Monza",
-    "channels": "Sky, Sky Sport Calcio, Dazn, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-14"
-  },
-  {
-    "time": "20:45",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Latina-Livorno",
-    "channels": "Rai Sport, Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-14"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Hull City-Tottenham",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-14"
-  },
-  {
-    "time": "01:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Orlando Magic-Philadelphia 76ers",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "02:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Cleveland-San Antonio",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "12:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Genoa-Cagliari",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "14:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Monza-Empoli",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "18:00",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Balkan-BC Roma",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "19:30",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Derthona Tortona-Aris",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "19:45",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Fenerbahce-Hapoel Tel Aviv",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "20:00",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Napoli Basketball-WKS Slask Wroclaw",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Virtus Bologna-Asvel",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "Coppa Italia",
-    "title": "Bologna-Palermo",
-    "channels": "Mediaset Infinity, Italia 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-15"
-  },
-  {
     "time": "02:00",
     "sport": "Basket",
     "competition": "NBA",
@@ -862,7 +697,7 @@
     "sport": "Sci alpino",
     "competition": "Coppa del Mondo – Saint Moritz",
     "title": "Slalom Gigante F (1a manche): 1a manche",
-    "channels": "Eurosport",
+    "channels": "Eurosport, HBO Max",
     "sources": [
       "Virgilio"
     ],
@@ -873,7 +708,7 @@
     "sport": "Sci alpino",
     "competition": "Coppa del Mondo – Alta Badia",
     "title": "Slalom Gigante M (1a manche): 1a manche",
-    "channels": "Eurosport",
+    "channels": "Eurosport, HBO Max",
     "sources": [
       "Virgilio"
     ],
@@ -928,7 +763,7 @@
     "sport": "Sci alpino",
     "competition": "Coppa del Mondo – Saint Moritz",
     "title": "Slalom Gigante F (2a manche): 2a manche",
-    "channels": "Eurosport",
+    "channels": "Eurosport, HBO Max",
     "sources": [
       "Virgilio"
     ],
@@ -939,7 +774,7 @@
     "sport": "Sci alpino",
     "competition": "Coppa del Mondo – Alta Badia",
     "title": "Slalom Gigante M (2a manche): 2a manche",
-    "channels": "Eurosport, Rai Sport",
+    "channels": "Eurosport, HBO Max, Rai Sport",
     "sources": [
       "Virgilio"
     ],
@@ -1186,5 +1021,60 @@
       "Virgilio"
     ],
     "date": "2026-12-20"
+  },
+  {
+    "time": "17:45",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Alta Badia",
+    "title": "Slalom M (1a manche): 1a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "time": "21:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Alta Badia",
+    "title": "Slalom M (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "time": "17:30",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Courchevel",
+    "title": "Slalom F (1a manche): 1a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "time": "19:00",
+    "sport": "Pallanuoto maschile",
+    "competition": "Coppa Italia",
+    "title": "Finale",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "time": "20:30",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Courchevel",
+    "title": "Slalom F (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-22"
   }
 ]
