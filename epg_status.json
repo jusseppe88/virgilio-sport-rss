@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:07:07.288965+00:00",
+  "generated_at": "2026-12-17T23:07:07.317430+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -14,57 +14,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-17",
-      "time": "12:00",
-      "title": "Roma-Albinoleffe",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "time": "12:00",
-      "title": "Val Gardena. Discesa Libera M",
-      "broadcasters": [
-        "Eurosport",
-        "HBO Max",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "time": "16:00",
-      "title": "Hellas Verona-Sassuolo",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "time": "18:00",
-      "title": "Istanbul-Scandicci",
-      "broadcasters": [
-        "Sky Sport Max",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "time": "18:45",
-      "title": "Fenerbahce-Maccabi Tel Aviv",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "time": "20:30",
-      "title": "Milano-Istanbul",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
     {
       "date": "2026-12-18",
       "time": "10:30",
