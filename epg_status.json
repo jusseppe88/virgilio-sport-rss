@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:07:07.285752+00:00",
+  "generated_at": "2026-12-17T15:07:07.300078+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -248,14 +248,6 @@
     {
       "date": "2026-12-19",
       "time": "16:00",
-      "title": "Bournemouth-Coventry City",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "16:00",
       "title": "Manchester City-Hull City",
       "broadcasters": [
         "Sky Sport 1"
@@ -307,17 +299,6 @@
       "title": "Brescia-Chieri",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "20:45",
-      "title": "Roma-Juventus",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport Calcio",
-        "Sky Sport 1"
       ]
     },
     {
@@ -512,16 +493,6 @@
     {
       "date": "2026-12-20",
       "time": "18:00",
-      "title": "Genoa-Udinese",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "18:00",
       "title": "Modena-Milano",
       "broadcasters": [
         "Rai Sport"
@@ -550,14 +521,6 @@
       "title": "Schalke-Borussia M.",
       "broadcasters": [
         "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "20:45",
-      "title": "Atalanta-Napoli",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
