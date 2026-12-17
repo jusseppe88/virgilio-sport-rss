@@ -19,7 +19,6 @@
     "Dazn",
     "Eurosport",
     "HBO Max",
-    "Mediaset Infinity",
     "Sky"
   ],
   "unmatched_events": [
@@ -29,6 +28,16 @@
       "title": "Roma-Albinoleffe",
       "broadcasters": [
         "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "time": "12:00",
+      "title": "Val Gardena. Discesa Libera M",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai 2"
       ]
     },
     {
@@ -309,6 +318,14 @@
         "Dazn",
         "Sky Sport Calcio",
         "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "23:30",
+      "title": "Belgrano-River Plate",
+      "broadcasters": [
+        "Sportitalia"
       ]
     },
     {
@@ -602,6 +619,26 @@
       "date": "2026-12-22",
       "time": "20:30",
       "title": "Slalom F (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "17:45",
+      "title": "Slalom M (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "21:00",
+      "title": "Slalom M (2a manche): 2a manche",
       "broadcasters": [
         "Eurosport",
         "HBO Max",

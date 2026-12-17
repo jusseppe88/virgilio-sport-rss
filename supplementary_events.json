@@ -1,148 +1,5 @@
 [
   {
-    "time": "02:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Cleveland-San Antonio",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "05:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Portland-Denver",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "11:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Lecce-Como",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "14:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Cesena-Inter",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "16:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Atalanta-Juventus",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "17:30",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Ankara-Umana Reyer Venezia",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "18:00",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Besiktas-Olimpia Milano",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "18:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Milan-Parma",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "18:00",
-    "sport": "Pallavolo femminile",
-    "competition": "CEV Champions League",
-    "title": "Rzeszow-Conegliano",
-    "channels": "Sky Sport Max, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "20:00",
-    "sport": "Basket",
-    "competition": "Serie A2",
-    "title": "Fortitudo Bologna-Pesaro",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Maxima Roma-Tenerife",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "20:30",
-    "sport": "Pallavolo femminile",
-    "competition": "CEV Champions League",
-    "title": "Novara-Dresdner",
-    "channels": "Sky Sport Max, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "Coppa Italia",
-    "title": "Napoli-Fiorentina",
-    "channels": "Mediaset Infinity, Italia 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-16"
-  },
-  {
     "time": "03:30",
     "sport": "Basket",
     "competition": "NBA",
@@ -165,6 +22,17 @@
     "date": "2026-12-17"
   },
   {
+    "time": "12:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo",
+    "title": "Val Gardena. Discesa Libera M",
+    "channels": "Eurosport, HBO Max, Rai 2",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-17"
+  },
+  {
     "time": "16:00",
     "sport": "Calcio",
     "competition": "Primavera 1",
@@ -181,17 +49,6 @@
     "competition": "CEV Champions League",
     "title": "Istanbul-Scandicci",
     "channels": "Sky Sport Max, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "time": "18:30",
-    "sport": "Calcio",
-    "competition": "Saudi League",
-    "title": "Al Hilal-Abha",
-    "channels": "Sportitalia",
     "sources": [
       "Virgilio"
     ],
@@ -693,6 +550,17 @@
     "date": "2026-12-19"
   },
   {
+    "time": "23:30",
+    "sport": "Calcio",
+    "competition": "Trofeo de Campeones de La Liga Profesional",
+    "title": "Belgrano-River Plate",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-19"
+  },
+  {
     "time": "09:30",
     "sport": "Sci alpino",
     "competition": "Coppa del Mondo – Saint Moritz",
@@ -1076,5 +944,27 @@
       "Virgilio"
     ],
     "date": "2026-12-22"
+  },
+  {
+    "time": "17:45",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Madonna di Campiglio",
+    "title": "Slalom M (1a manche): 1a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-23"
+  },
+  {
+    "time": "21:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Madonna di Campiglio",
+    "title": "Slalom M (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-23"
   }
 ]
