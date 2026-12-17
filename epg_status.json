@@ -1,16 +1,9 @@
 {
-  "generated_at": "2026-12-17T21:07:07.302331+00:00",
+  "generated_at": "2026-12-17T22:07:07.288965+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
-    "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 253 · 253: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 254 · 254: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 255 · 255: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 256 · 256: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 257 · 257: nessun programma futuro importato",
+    "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato"
   ],
@@ -133,14 +126,6 @@
     },
     {
       "date": "2026-12-19",
-      "time": "11:00",
-      "title": "Empoli-Genoa",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-19",
       "time": "12:00",
       "title": "Val Gardena. Discesa Libera M",
       "broadcasters": [
@@ -158,50 +143,10 @@
     },
     {
       "date": "2026-12-19",
-      "time": "13:00",
-      "title": "St. Pauli-Hertha",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "13:30",
-      "title": "Brentford-Newcastle",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "14:30",
-      "title": "Sorrento-Potenza",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "14:30",
-      "title": "Zebre-Benetton Rugby",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-19",
       "time": "15:00",
       "title": "Benevento-Pisa",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "title": "Bologna-Cesena",
-      "broadcasters": [
-        "Sportitalia"
       ]
     },
     {
@@ -238,50 +183,10 @@
     },
     {
       "date": "2026-12-19",
-      "time": "15:30",
-      "title": "Bayer Leverkusen-Eintracht",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "16:00",
-      "title": "Manchester City-Hull City",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-19",
       "time": "17:15",
       "title": "Empoli-Sampdoria",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "17:30",
-      "title": "Audace Cerignola-Bari",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "18:30",
-      "title": "Liverpool-Tottenham",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "18:30",
-      "title": "RB Lipsia-Borussia Dortmund",
-      "broadcasters": [
-        "Sky Sport Arena"
       ]
     },
     {
@@ -298,14 +203,6 @@
       "title": "Brescia-Chieri",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "23:30",
-      "title": "Belgrano-River Plate",
-      "broadcasters": [
-        "Sportitalia"
       ]
     },
     {
