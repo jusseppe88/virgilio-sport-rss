@@ -1,10 +1,8 @@
 {
-  "generated_at": "2026-12-18T13:07:07.263520+00:00",
+  "generated_at": "2026-12-18T14:07:07.298789+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Sky Sport24 (IT) · 200: nessun programma futuro importato",
-    "Sky Sport 257 · 257: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato"
   ],
@@ -175,42 +173,10 @@
     },
     {
       "date": "2026-12-20",
-      "time": "11:00",
-      "title": "Juventus-Fiorentina",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "12:30",
-      "title": "Desenzano-Cittadella",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "time": "12:30",
       "title": "Dolomiti Bellunesi-Pergolettese",
       "broadcasters": [
         "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "12:30",
-      "title": "Fiorentina-Bologna",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "12:30",
-      "title": "Inter U23-Casarano",
-      "broadcasters": [
-        "Sky Sport 1"
       ]
     },
     {
@@ -242,34 +208,10 @@
     },
     {
       "date": "2026-12-20",
-      "time": "14:30",
-      "title": "Catania-Foggia",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "15:00",
-      "title": "Brighton-Ipswich",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "time": "15:00",
       "title": "Catanzaro-Arezzo",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "15:00",
-      "title": "Nottingham Forest-Everton",
-      "broadcasters": [
-        "Sky Sport Arena"
       ]
     },
     {
@@ -282,74 +224,10 @@
     },
     {
       "date": "2026-12-20",
-      "time": "15:00",
-      "title": "Torino-Cagliari",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "15:00",
-      "title": "Venezia-Monza",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "15:30",
-      "title": "SC Friburgo-VfB Stoccarda",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "16:00",
-      "title": "Reyer Venezia-Olimpia Milano",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "16:00",
-      "title": "Umana Reyer Venezia-Armani Olimpia Milano",
-      "broadcasters": [
-        "Cielo"
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "time": "17:15",
       "title": "Palermo-Virtus Entella",
       "broadcasters": [
         "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "17:30",
-      "title": "Arsenal-Manchester United",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "17:30",
-      "title": "Guidonia Montecelio-Ravenna",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "17:30",
-      "title": "Lecco-Renate",
-      "broadcasters": [
-        "Sky Sport Mix"
       ]
     },
     {
@@ -370,36 +248,10 @@
     },
     {
       "date": "2026-12-20",
-      "time": "19:30",
-      "title": "Reggio Emilia-Virtus Bologna",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "19:30",
-      "title": "Schalke 04-Borussia Moenchengladbach",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-20",
       "time": "20:45",
       "title": "Avellino-Livorno",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "21:30",
-      "title": "Toronto Raptors-Houston Rockets",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
       ]
     },
     {
