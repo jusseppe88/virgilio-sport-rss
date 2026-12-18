@@ -175,6 +175,14 @@
     },
     {
       "date": "2026-12-20",
+      "time": "11:00",
+      "title": "Juventus-Fiorentina",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "time": "12:30",
       "title": "Desenzano-Cittadella",
       "broadcasters": [
@@ -216,6 +224,14 @@
     },
     {
       "date": "2026-12-20",
+      "time": "13:00",
+      "title": "Manchester City-Everton",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-20",
       "time": "13:30",
       "title": "Slalom Gigante M (2a manche): 2a manche",
       "broadcasters": [
@@ -251,7 +267,7 @@
     {
       "date": "2026-12-20",
       "time": "15:00",
-      "title": "Nottingham F.-Everton",
+      "title": "Nottingham Forest-Everton",
       "broadcasters": [
         "Sky Sport Arena"
       ]
@@ -283,7 +299,7 @@
     {
       "date": "2026-12-20",
       "time": "15:30",
-      "title": "Friburgo-Stoccarda",
+      "title": "SC Friburgo-VfB Stoccarda",
       "broadcasters": [
         "Sky Sport Mix"
       ]
@@ -364,7 +380,7 @@
     {
       "date": "2026-12-20",
       "time": "19:30",
-      "title": "Schalke-Borussia M.",
+      "title": "Schalke 04-Borussia Moenchengladbach",
       "broadcasters": [
         "Sky Sport Arena"
       ]
@@ -388,12 +404,61 @@
     },
     {
       "date": "2026-12-21",
+      "time": "01:00",
+      "title": "Cleveland Cavaliers-New York Knicks",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time": "11:00",
+      "title": "Lazio-Hellas Verona",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time": "13:00",
+      "title": "Sassuolo-Roma",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time": "15:00",
+      "title": "Albinoleffe-Torino",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-21",
       "time": "17:45",
       "title": "Slalom M (1a manche): 1a manche",
       "broadcasters": [
         "Eurosport",
         "HBO Max",
         "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time": "18:00",
+      "title": "All Ittihad-Al Shabab",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "time": "21:00",
+      "title": "Chelsea-Aston Villa",
+      "broadcasters": [
+        "Sky Sport 1",
+        "Sky Sport Calcio"
       ]
     },
     {
@@ -408,12 +473,44 @@
     },
     {
       "date": "2026-12-22",
+      "time": "01:00",
+      "title": "Cleveland Cavaliers-New York Knicks",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "02:00",
+      "title": "Oklahoma City Thunder-Detroit Pistons",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-22",
       "time": "17:30",
       "title": "Slalom F (1a manche): 1a manche",
       "broadcasters": [
         "Eurosport",
         "HBO Max",
         "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "18:00",
+      "title": "Besiktas-Fenerbahce",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "18:30",
+      "title": "Erice-Salerno",
+      "broadcasters": [
+        "Sky Sport Arena"
       ]
     },
     {
@@ -427,11 +524,60 @@
     {
       "date": "2026-12-22",
       "time": "20:30",
+      "title": "Cassano M.-Siracusa",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "20:30",
+      "title": "San Pablo Burgos-Derthona Tortona",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "20:30",
       "title": "Slalom F (2a manche): 2a manche",
       "broadcasters": [
         "Eurosport",
         "HBO Max",
         "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "time": "20:30",
+      "title": "Virtus Bologna-Real Madrid",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "02:00",
+      "title": "Oklahoma City Thunder-Detroit Pistons",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "04:30",
+      "title": "Golden State Warriors-Dallas Mavericks",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "17:00",
+      "title": "Dubai Basketball-Panathinaikos",
+      "broadcasters": [
+        "Sky Sport Arena"
       ]
     },
     {
@@ -442,6 +588,39 @@
         "Eurosport",
         "HBO Max",
         "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:00",
+      "title": "Tofas-Napoli",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:00",
+      "title": "Tofas-Napoli Basketball",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "20:00",
+      "title": "Reyer Venezia-Maxima Roma",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "time": "20:30",
+      "title": "Olimpia Milano-Paris",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
       ]
     },
     {
