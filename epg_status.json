@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:07:07.102117+00:00",
+  "generated_at": "2026-12-18T23:07:07.292020+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -13,56 +13,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-18",
-      "time": "10:30",
-      "title": "Saint Moritz. Super G F",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "12:00",
-      "title": "Val Gardena. Super G M",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "17:45",
-      "title": "Pallamano Qualificazioni Europei 2026 Femminile Semifinali 1",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:30",
-      "title": "Hellas Verona-Cremonese",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:30",
-      "title": "Pallamano Qualificazioni Europei 2026 Femminile Semifinali 2",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "20:30",
-      "title": "Scafatese-Savoia",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
     {
       "date": "2026-12-19",
       "time": "10:30",
