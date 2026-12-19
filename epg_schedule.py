@@ -14,7 +14,7 @@ ROME = ZoneInfo('Europe/Rome')
 SPORT = re.compile(r'\b(sport|sports|calcio|football|soccer|rugby|basket|basketball|tennis|volley|pallavolo|pallamano|handball|motogp|moto2|moto3|formula|f1|hockey|baseball|boxing|boxe|ufc|mma|ciclismo|cycling|футбол|теннис|баскетбол|регби|волейбол)\b', re.I)
 EDITORIAL = re.compile(r'\b(news|notiziario|telegiornale|meteo|highlights|highlights show|magazine|talk show|sport 24|sport24|обзор|новости)\b', re.I)
 REPLAY = re.compile(r'\b(replay|replica|reprise|повтор|differita|classics)\b', re.I)
-PLACEHOLDER = re.compile(r'^(?:sky sport|sky sport \d+|dazn \d*|aci sport tv|no event|nessun evento|programmazione|programmi|off air|to be announced|tba)\W*$', re.I)
+PLACEHOLDER = re.compile(r'^(?:non annunciato|no data|sky sport|sky sport \d+|dazn \d*|aci sport tv|no event|nessun evento|programmazione|programmi|off air|to be announced|tba)\W*$', re.I)
 NON_EVENT = re.compile(r'\b(studio|full court|calcio today|sports? non.event|sports? talk|dibattito|rassegna stampa|analysis|analisi|preview|previa|post.match|pre.match|post partita|pre partita|dopo partita|pregame|postgame|documentary|documentario|magazine|talk|highlights|sintesi|resumo|noticias|stirile|compact|champions league today)\b|\bdazn post\b', re.I)
 NON_EVENT = re.compile(NON_EVENT.pattern + r'|\b(hoogtepunten|avant.match|apres.match|travel|тревел|шоу|чеκ.лист|memory|amarcord|show|sekrety|miedzy legenda|między legendą|look back|kick .t met|sailing to the games)\b', re.I)
 SPORT_NAMES = [
@@ -42,7 +42,23 @@ SPORT_NAMES = [
 SESSION = re.compile(r'\b(gp|grand prix|gara|race|rennen|corsa|qualific\w*|practice|prove libere|fp[123]|sprint|final\w*|semifinal\w*|quarti|round|giornata|session\w*|singles|doubles|singolare|doppio|torneo|tournament|championship|campionato|diretta gol|redzone)\b', re.I)
 
 
+# Specific competition titles in Horse TV's EPG often lack a fixture or session.
+HORSE_COMPETITION = re.compile(
+    r'(?:Longines (?:FEI Jumping Nations Cup|Global Champions Tour)|'
+    r'Global Champions League|CHIO Aachen|Event Rider Masters|'
+    r'FEI (?:Eventing Nations Cup|Vaulting World Cup)|Jumping International La Baule|'
+    r'Rixforder High Goal Cup|Sunshine Tour|Warwickshire Cup)'
+    r'(?: \d{4}(?: FINAL)?| Madrid C| OMAHA \d{4} FINAL| \(Full\)?)?', re.I)
+
+
+def horse_event(c, p):
+    return (c['name'] == 'Horse TV'
+            and HORSE_COMPETITION.fullmatch(' '.join(p['title'].split())) is not None)
+
+
 def sport_name(c, p):
+    if horse_event(c, p):
+        return 'Equitazione'
     return _sport_name(' '.join(p.get('categories', [])), p['title'] + ' ' + p.get('subtitle', ''), c['name'])
 
 
@@ -131,6 +147,8 @@ def is_event(c, p):
         return False
     if parse_time(p['stop']) - parse_time(p['start']) > dt.timedelta(hours=6):
         return False
+    if horse_event(c, p):
+        return True
     # A channel name alone does not make a programme a sporting event.
     return sport_name(c, p) != 'Altri sport' and bool(fixture_identity(text)
         or re.search(r'\bsports event\b', categories, re.I) or SESSION.search(text))

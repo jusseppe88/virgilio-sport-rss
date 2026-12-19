@@ -27,6 +27,22 @@ def snapshot(channels=None):
 
 
 class EPGScheduleTests(unittest.TestCase):
+    def test_equine_competitions(self):
+        from epg_schedule import is_event, sport_name
+        c = channel('Horse TV', 230)
+        for title in ('Longines FEI Jumping Nations Cup (Full', 'Global Champions League 2021',
+                      'FEI Eventing Nations Cup 2021', 'CHIO Aachen 2019'):
+            p = programme(title, categories=['Sport', 'Equestri'])
+            self.assertTrue(is_event(c, p))
+            self.assertEqual(sport_name(c, p), 'Equitazione')
+            self.assertNotEqual(sport_name(channel(), p), 'Equitazione')
+            self.assertFalse(is_event(c, dict(p, subtitle='Highlights')))
+            self.assertFalse(is_event(c, dict(p, stop='2026-11-08T05:00:00+00:00')))
+        for title in ('Horse Academy Pro 1', 'FEI Ride Originals 2026', 'Non annunciato', 'No Data'):
+            self.assertFalse(is_event(c, programme(title, categories=['Sport', 'Equestri'])))
+        self.assertFalse(is_event(channel('Bike Channel HD', 229),
+                                  programme('Non annunciato', categories=['Sports Event', 'Cycling'])))
+
     def test_imported_events_do_not_need_external_listing(self):
         rows,report=build_rows(snapshot(),[],NOW)
         self.assertEqual(len(rows),1)
