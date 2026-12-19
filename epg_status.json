@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:07:07.337850+00:00",
+  "generated_at": "2026-12-19T23:07:07.299462+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -14,104 +14,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-19",
-      "time": "10:30",
-      "title": "Saint Moritz. Super G F",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "12:00",
-      "title": "Val Gardena. Discesa Libera M",
-      "broadcasters": [
-        "Eurosport",
-        "Rai 2"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "13:00",
-      "title": "Inter-Milan",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "title": "Benevento-Pisa",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "title": "Carrarese-Avellino",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "title": "Juve Stabia-Mantova",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "title": "Padova-Cesena",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "title": "Vicenza-Sudtirol",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "17:15",
-      "title": "Empoli-Sampdoria",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "18:00",
-      "title": "Anthony Cacace-Nick Ball",
-      "broadcasters": [
-        "DAZN Italy"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "19:30",
-      "title": "Ascoli-Modena",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "20:30",
-      "title": "Brescia-Chieri",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
     {
       "date": "2026-12-20",
       "time": "09:30",
