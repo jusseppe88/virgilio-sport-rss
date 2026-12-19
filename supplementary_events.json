@@ -8,160 +8,6 @@
     "sources": [
       "Virgilio"
     ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "12:00",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo",
-    "title": "Val Gardena. Super G M",
-    "channels": "Eurosport, Rai 2",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "17:45",
-    "sport": "Pallamano femminile",
-    "competition": "Qualificazioni Europei 2026",
-    "title": "Pallamano Qualificazioni Europei 2026 Femminile Semifinali 1",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "18:30",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Anadolu Efes-Olimpia Milano",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "18:30",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Frosinone-Lazio",
-    "channels": "Sky, Dazn, Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "18:30",
-    "sport": "Calcio",
-    "competition": "Bundesliga 2",
-    "title": "Norimberga-Osnabruck",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "20:30",
-    "sport": "Calcio",
-    "competition": "Bundesliga",
-    "title": "Bayern Monaco-Werder Brema",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "20:30",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Hellas Verona-Cremonese",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "20:30",
-    "sport": "Pallamano femminile",
-    "competition": "Qualificazioni Europei 2026",
-    "title": "Pallamano Qualificazioni Europei 2026 Femminile Semifinali 2",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "20:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Sambenedettese-Ostiamare",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "20:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Scafatese-Savoia",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "20:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Team Altamura-Salernitana",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "20:45",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Barcellona-Virtus Bologna",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "20:45",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Lecce-Inter",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "time": "10:30",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo",
-    "title": "Saint Moritz. Super G F",
-    "channels": "Eurosport, Rai 2",
-    "sources": [
-      "Virgilio"
-    ],
     "date": "2026-12-19"
   },
   {
@@ -381,6 +227,17 @@
     "channels": "Sky Sport Mix",
     "sources": [
       "Virgilio"
+    ],
+    "date": "2026-12-19"
+  },
+  {
+    "time": "18:00",
+    "channels": "DAZN Italy",
+    "sport": "Sport da combattimento",
+    "competition": "Boxing",
+    "title": "Anthony Cacace-Nick Ball",
+    "sources": [
+      "TheSportsDB"
     ],
     "date": "2026-12-19"
   },
@@ -664,18 +521,7 @@
     "sport": "Basket",
     "competition": "Serie A",
     "title": "Reyer Venezia-Olimpia Milano",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "16:00",
-    "sport": "Basket",
-    "competition": "Serie A",
-    "title": "Umana Reyer Venezia-Armani Olimpia Milano",
-    "channels": "Cielo",
+    "channels": "Sky Sport Basket, Cielo",
     "sources": [
       "Virgilio"
     ],
@@ -1012,6 +858,17 @@
     "date": "2026-12-22"
   },
   {
+    "time": "20:45",
+    "sport": "Calcio",
+    "competition": "Supercoppa Italiana",
+    "title": "Inter-Lazio",
+    "channels": "Canale 5",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-22"
+  },
+  {
     "time": "02:00",
     "sport": "Basket",
     "competition": "NBA",
@@ -1060,18 +917,7 @@
     "sport": "Basket",
     "competition": "Eurocup",
     "title": "Tofas-Napoli",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "time": "18:00",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Tofas-Napoli Basketball",
-    "channels": "Sky Sport Basket",
+    "channels": "Sky Sport Basket, Sky Sport 1",
     "sources": [
       "Virgilio"
     ],
@@ -1109,5 +955,93 @@
       "Virgilio"
     ],
     "date": "2026-12-23"
+  },
+  {
+    "time": "02:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Minnesota Timberwolves-Oklahoma City Thunder",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "time": "04:30",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Golden State Warriors-Denver Nuggets",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "time": "18:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "New York Knicks-San Antonio Spurs",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "time": "18:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "New York-San Antonio",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "time": "20:30",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Boston Celtics-Miami Heat",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "time": "20:30",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Boston-Miami",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "time": "23:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "L.A. Lakers-Philadelphia",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "time": "23:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "L.A. Lakers-Philadelphia 76ers",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-25"
   }
 ]

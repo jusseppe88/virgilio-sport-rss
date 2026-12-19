@@ -8,6 +8,7 @@
     "S Sport 2 (TR) · 1501: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
+    "DAZN Italy",
     "Dazn",
     "Eurosport",
     "HBO Max",
@@ -86,6 +87,14 @@
       "title": "Empoli-Sampdoria",
       "broadcasters": [
         "Dazn"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "time": "18:00",
+      "title": "Anthony Cacace-Nick Ball",
+      "broadcasters": [
+        "DAZN Italy"
       ]
     },
     {
@@ -343,6 +352,14 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "time": "20:45",
+      "title": "Inter-Lazio",
+      "broadcasters": [
+        "Canale 5"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "time": "02:00",
       "title": "Oklahoma City Thunder-Detroit Pistons",
@@ -381,15 +398,8 @@
       "time": "18:00",
       "title": "Tofas-Napoli",
       "broadcasters": [
+        "Sky Sport Basket",
         "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "time": "18:00",
-      "title": "Tofas-Napoli Basketball",
-      "broadcasters": [
-        "Sky Sport Basket"
       ]
     },
     {
@@ -417,6 +427,70 @@
         "Eurosport",
         "HBO Max",
         "Rai Sport"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "02:00",
+      "title": "Minnesota Timberwolves-Oklahoma City Thunder",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "04:30",
+      "title": "Golden State Warriors-Denver Nuggets",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "18:00",
+      "title": "New York Knicks-San Antonio Spurs",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "18:00",
+      "title": "New York-San Antonio",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:30",
+      "title": "Boston Celtics-Miami Heat",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "20:30",
+      "title": "Boston-Miami",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:00",
+      "title": "L.A. Lakers-Philadelphia",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "time": "23:00",
+      "title": "L.A. Lakers-Philadelphia 76ers",
+      "broadcasters": [
+        "Sky Sport 1"
       ]
     }
   ]
