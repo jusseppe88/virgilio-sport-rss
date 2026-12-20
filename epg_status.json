@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:07:07.335196+00:00",
+  "generated_at": "2026-12-20T04:07:07.270153+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -94,25 +94,9 @@
     {
       "date": "2026-12-20",
       "time": "18:00",
-      "title": "Modena-Milano",
-      "broadcasters": [
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "18:00",
       "title": "Pallamano Qualificazioni Europei 2026 Femminile Finale",
       "broadcasters": [
         "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "time": "20:45",
-      "title": "Avellino-Livorno",
-      "broadcasters": [
-        "Rai Sport"
       ]
     },
     {
@@ -195,14 +179,6 @@
     },
     {
       "date": "2026-12-22",
-      "time": "18:00",
-      "title": "Besiktas-Fenerbahce",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-22",
       "time": "18:30",
       "title": "Erice-Salerno",
       "broadcasters": [
@@ -220,22 +196,6 @@
     {
       "date": "2026-12-22",
       "time": "20:30",
-      "title": "Cassano M.-Siracusa",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "time": "20:30",
-      "title": "San Pablo Burgos-Derthona Tortona",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "time": "20:30",
       "title": "Slalom F (2a manche): 2a manche",
       "broadcasters": [
         "Eurosport",
@@ -245,27 +205,10 @@
     },
     {
       "date": "2026-12-22",
-      "time": "20:30",
-      "title": "Virtus Bologna-Real Madrid",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-22",
       "time": "20:45",
       "title": "Inter-Lazio",
       "broadcasters": [
         "Canale 5"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "time": "02:00",
-      "title": "Oklahoma City Thunder-Detroit Pistons",
-      "broadcasters": [
-        "Sky Sport Basket"
       ]
     },
     {
