@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:07:07.309425+00:00",
+  "generated_at": "2026-12-20T21:07:07.308812+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -11,7 +11,8 @@
     "Sky Sport 256 · 256: nessun programma futuro importato",
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "S Sport 2 (TR) · 1501: nessun programma futuro importato"
+    "S Sport 2 (TR) · 1501: nessun programma futuro importato",
+    "Nova Sport 6 (CZ) · 1700: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
     "DAZN Italy",
