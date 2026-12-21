@@ -1,357 +1,5 @@
 [
   {
-    "time": "09:30",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Saint Moritz",
-    "title": "Slalom Gigante F (1a manche): 1a manche",
-    "channels": "Eurosport, HBO Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "10:30",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Alta Badia",
-    "title": "Slalom Gigante M (1a manche): 1a manche",
-    "channels": "Eurosport, HBO Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "11:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Juventus-Fiorentina",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "12:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Desenzano-Cittadella",
-    "channels": "Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "12:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Dolomiti Bellunesi-Pergolettese",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "12:30",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Fiorentina-Bologna",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "12:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Inter U23-Casarano",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "12:30",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Saint Moritz",
-    "title": "Slalom Gigante F (2a manche): 2a manche",
-    "channels": "Eurosport, HBO Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "13:00",
-    "sport": "Calcio femminile",
-    "competition": "FA Women’s Super League",
-    "title": "Manchester City-Everton",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "13:30",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Alta Badia",
-    "title": "Slalom Gigante M (2a manche): 2a manche",
-    "channels": "Eurosport, HBO Max, Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "14:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Catania-Foggia",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Brighton-Ipswich",
-    "channels": "Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Catanzaro-Arezzo",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Nottingham Forest-Everton",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "15:00",
-    "sport": "Rugby",
-    "competition": "Serie A Elite",
-    "title": "Padova-Roma",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Torino-Cagliari",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Venezia-Monza",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "15:30",
-    "sport": "Calcio",
-    "competition": "Bundesliga",
-    "title": "SC Friburgo-VfB Stoccarda",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "16:00",
-    "channels": "DAZN Italy",
-    "sport": "Sport da combattimento",
-    "competition": "Boxing",
-    "title": "Jarrell Miller-Tony Yoka",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "16:00",
-    "sport": "Basket",
-    "competition": "Serie A",
-    "title": "Reyer Venezia-Olimpia Milano",
-    "channels": "Sky Sport Basket, Cielo",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "17:15",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Palermo-Virtus Entella",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "17:30",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Arsenal-Manchester United",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "17:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Guidonia Montecelio-Ravenna",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "17:30",
-    "sport": "Calcio",
-    "competition": "Serie C",
-    "title": "Lecco-Renate",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "18:00",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Genoa-Udinese",
-    "channels": "Sky, Dazn, Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "18:00",
-    "sport": "Pallavolo maschile",
-    "competition": "SuperLega",
-    "title": "Modena-Milano",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "18:00",
-    "sport": "Pallamano femminile",
-    "competition": "Qualificazioni Europei 2026",
-    "title": "Pallamano Qualificazioni Europei 2026 Femminile Finale",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "19:30",
-    "sport": "Basket",
-    "competition": "Serie A",
-    "title": "Reggio Emilia-Virtus Bologna",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "19:30",
-    "sport": "Calcio",
-    "competition": "Bundesliga",
-    "title": "Schalke 04-Borussia Moenchengladbach",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "20:45",
-    "sport": "Calcio",
-    "competition": "Serie A",
-    "title": "Atalanta-Napoli",
-    "channels": "Dazn",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "20:45",
-    "sport": "Basket",
-    "competition": "Serie A2",
-    "title": "Avellino-Livorno",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
-    "time": "21:30",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Toronto Raptors-Houston Rockets",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-20"
-  },
-  {
     "time": "01:00",
     "sport": "Basket",
     "competition": "NBA",
@@ -856,5 +504,181 @@
       "Virgilio"
     ],
     "date": "2026-12-26"
+  },
+  {
+    "time": "12:30",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Modena-Palermo",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "14:30",
+    "sport": "Rugby",
+    "competition": "United Rugby Championship",
+    "title": "Benetton Rugby-Zebre",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Arezzo-Vicenza",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Catanzaro-Empoli",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Coventry City-Chelsea",
+    "channels": "Sky Sport Calcio, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Cremonese-Ascoli",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Mantova-Padova",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Sudtirol-Carrarese",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Virtus Entella-Benevento",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "15:30",
+    "sport": "Pallavolo femminile",
+    "competition": "Serie A1",
+    "title": "Firenze-Scandicci",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "16:00",
+    "sport": "Basket",
+    "competition": "Serie A",
+    "title": "Olimpia Milano-Maxima Roma",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "17:15",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Cesena-Pisa",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "17:30",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Manchester United-Nottingham Forest",
+    "channels": "Sky Sport Calcio, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "19:30",
+    "sport": "Calcio",
+    "competition": "Serie B",
+    "title": "Sampdoria-Hellas Verona",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "20:00",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Crystal Palace-Arsenal",
+    "channels": "Sky Sport Calcio, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "time": "20:45",
+    "sport": "Rugby",
+    "competition": "United Rugby Championship",
+    "title": "Munster-Leinster",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-27"
   }
 ]
