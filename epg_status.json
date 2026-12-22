@@ -46,6 +46,7 @@
     "Match Premier (RU) · 1200: nessun programma futuro importato",
     "Okko Спорт (RU) · 1201: nessun programma futuro importato",
     "Setanta Sports 1 (RU) · 1202: nessun programma futuro importato",
+    "Setanta Sports 2 (Baltic, RU audio) · 1203: soltanto voci generiche o finestre troppo lunghe",
     "Setanta Sports 2 (Eurasia, RU audio) · 1204: nessun programma futuro importato",
     "МАТЧ! Футбол 1 (RU) · 1205: nessun programma futuro importato",
     "МАТЧ! Футбол 2 (RU) · 1206: nessun programma futuro importato",
@@ -78,66 +79,6 @@
   ],
   "unmatched_events": [
     {
-      "date": "2026-12-21",
-      "time": "01:00",
-      "title": "Cleveland Cavaliers-New York Knicks",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "time": "11:00",
-      "title": "Lazio-Hellas Verona",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "time": "13:00",
-      "title": "Sassuolo-Roma",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "time": "15:00",
-      "title": "Albinoleffe-Torino",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "time": "17:45",
-      "title": "Slalom M (1a manche): 1a manche",
-      "broadcasters": [
-        "Eurosport",
-        "HBO Max",
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "time": "18:00",
-      "title": "All Ittihad-Al Shabab",
-      "broadcasters": [
-        "Sportitalia"
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "time": "21:00",
-      "title": "Slalom M (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport",
-        "HBO Max",
-        "Rai Sport"
-      ]
-    },
-    {
       "date": "2026-12-22",
       "time": "02:00",
       "title": "Oklahoma City Thunder-Detroit Pistons",
@@ -147,7 +88,7 @@
     },
     {
       "date": "2026-12-22",
-      "time": "17:30",
+      "time": "17:45",
       "title": "Slalom F (1a manche): 1a manche",
       "broadcasters": [
         "Eurosport",
@@ -173,20 +114,20 @@
     },
     {
       "date": "2026-12-22",
-      "time": "20:30",
-      "title": "Slalom F (2a manche): 2a manche",
+      "time": "20:45",
+      "title": "Inter-Lazio",
       "broadcasters": [
-        "Eurosport",
-        "HBO Max",
-        "Rai Sport"
+        "Canale 5"
       ]
     },
     {
       "date": "2026-12-22",
       "time": "20:45",
-      "title": "Inter-Lazio",
+      "title": "Slalom F (2a manche): 2a manche",
       "broadcasters": [
-        "Canale 5"
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
       ]
     },
     {
@@ -486,6 +427,50 @@
       "title": "Munster-Leinster",
       "broadcasters": [
         "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "02:00",
+      "title": "Boston-Cleveland",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "04:30",
+      "title": "Denver-Minnesota",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:00",
+      "title": "Slalom Gigante F (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:30",
+      "title": "Bormio. Discesa Libera M",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "title": "Slalom Gigante F (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max"
       ]
     }
   ]

@@ -4,94 +4,6 @@
     "sport": "Basket",
     "competition": "NBA",
     "title": "Cleveland Cavaliers-New York Knicks",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "time": "11:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Lazio-Hellas Verona",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "time": "13:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Sassuolo-Roma",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Primavera 1",
-    "title": "Albinoleffe-Torino",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "time": "17:45",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Alta Badia",
-    "title": "Slalom M (1a manche): 1a manche",
-    "channels": "Eurosport, HBO Max, Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "time": "18:00",
-    "sport": "Calcio",
-    "competition": "Saudi League",
-    "title": "All Ittihad-Al Shabab",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Chelsea-Aston Villa",
-    "channels": "Sky Sport 1, Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "time": "21:00",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Alta Badia",
-    "title": "Slalom M (2a manche): 2a manche",
-    "channels": "Eurosport, HBO Max, Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "time": "01:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Cleveland Cavaliers-New York Knicks",
     "channels": "Sky Sport Basket",
     "sources": [
       "Virgilio"
@@ -110,7 +22,7 @@
     "date": "2026-12-22"
   },
   {
-    "time": "17:30",
+    "time": "17:45",
     "sport": "Sci alpino",
     "competition": "Coppa del Mondo – Courchevel",
     "title": "Slalom F (1a manche): 1a manche",
@@ -177,17 +89,6 @@
   },
   {
     "time": "20:30",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Courchevel",
-    "title": "Slalom F (2a manche): 2a manche",
-    "channels": "Eurosport, HBO Max, Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "20:30",
     "sport": "Basket",
     "competition": "Eurolega",
     "title": "Virtus Bologna-Real Madrid",
@@ -203,6 +104,17 @@
     "competition": "Supercoppa Italiana",
     "title": "Inter-Lazio",
     "channels": "Canale 5",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "time": "20:45",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Courchevel",
+    "title": "Slalom F (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
     "sources": [
       "Virgilio"
     ],
@@ -680,5 +592,60 @@
       "Virgilio"
     ],
     "date": "2026-12-27"
+  },
+  {
+    "time": "02:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Boston-Cleveland",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "time": "04:30",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Denver-Minnesota",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "time": "10:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Gosau",
+    "title": "Slalom Gigante F (1a manche): 1a manche",
+    "channels": "Eurosport, HBO Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "time": "11:30",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo",
+    "title": "Bormio. Discesa Libera M",
+    "channels": "Eurosport, HBO Max, Rai 2",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "time": "13:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Gosau",
+    "title": "Slalom Gigante F (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-28"
   }
 ]
