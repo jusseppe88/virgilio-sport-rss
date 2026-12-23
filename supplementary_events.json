@@ -1,126 +1,5 @@
 [
   {
-    "time": "01:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Cleveland Cavaliers-New York Knicks",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "02:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Oklahoma City Thunder-Detroit Pistons",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "17:45",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Courchevel",
-    "title": "Slalom F (1a manche): 1a manche",
-    "channels": "Eurosport, HBO Max, Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "18:00",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Besiktas-Fenerbahce",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "18:30",
-    "sport": "Pallamano femminile",
-    "competition": "Supercoppa Italiana",
-    "title": "Erice-Salerno",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "19:00",
-    "sport": "Pallanuoto maschile",
-    "competition": "Coppa Italia",
-    "title": "Finale",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "20:30",
-    "sport": "Pallamano maschile",
-    "competition": "Supercoppa Italiana",
-    "title": "Cassano M.-Siracusa",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "San Pablo Burgos-Derthona Tortona",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Virtus Bologna-Real Madrid",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "20:45",
-    "sport": "Calcio",
-    "competition": "Supercoppa Italiana",
-    "title": "Inter-Lazio",
-    "channels": "Canale 5",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "time": "20:45",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Courchevel",
-    "title": "Slalom F (2a manche): 2a manche",
-    "channels": "Eurosport, HBO Max, Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-22"
-  },
-  {
     "time": "02:00",
     "sport": "Basket",
     "competition": "NBA",
@@ -647,5 +526,170 @@
       "Virgilio"
     ],
     "date": "2026-12-28"
+  },
+  {
+    "time": "02:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Boston-Cleveland",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "02:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Dallas-Miami",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "04:30",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Denver-Minnesota",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "04:30",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "L.A. Lakers-Houston",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "10:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Gosau",
+    "title": "Slalom F (1a manche): 1a manche",
+    "channels": "Eurosport, HBO Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "11:30",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo",
+    "title": "Bormio. Super G M",
+    "channels": "Eurosport, HBO Max, Rai 2",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "13:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Gosau",
+    "title": "Slalom F (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "18:45",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Fenerbahce-Panathinaikos",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "19:00",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "Buducnost-Aquila Trento",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "20:00",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "Reyer Venezia-Tenerife",
+    "channels": "Sky Sport Mix",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "20:30",
+    "sport": "Pallamano maschile",
+    "competition": "Amichevole",
+    "title": "Croazia-Italia",
+    "channels": "Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "20:30",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "Maxima Roma-Siauliai Basketball",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Tottenham-Brighton",
+    "channels": "Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "21:00",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Real Madrid-Dubai Basketball",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "21:15",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Everton-Manchester City",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2026-12-29"
   }
 ]

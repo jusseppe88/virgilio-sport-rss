@@ -318,6 +318,130 @@
         "Eurosport",
         "HBO Max"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:00",
+      "title": "Boston-Cleveland",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "02:00",
+      "title": "Dallas-Miami",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:30",
+      "title": "Denver-Minnesota",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:30",
+      "title": "L.A. Lakers-Houston",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:00",
+      "title": "Slalom F (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "11:30",
+      "title": "Bormio. Super G M",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "13:00",
+      "title": "Slalom F (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "18:45",
+      "title": "Fenerbahce-Panathinaikos",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:00",
+      "title": "Buducnost-Aquila Trento",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:00",
+      "title": "Reyer Venezia-Tenerife",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "title": "Croazia-Italia",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "title": "Maxima Roma-Siauliai Basketball",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:30",
+      "title": "Tottenham-Brighton",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:00",
+      "title": "Real Madrid-Dubai Basketball",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "21:15",
+      "title": "Everton-Manchester City",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
     }
   ]
 }
