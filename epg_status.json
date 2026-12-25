@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-24T13:07:05.421308+00:00",
-  "stale": false,
+  "stale": true,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport 251 · 251: nessun programma futuro importato",
@@ -10,7 +10,8 @@
     "Sky Sport 255 · 255: nessun programma futuro importato",
     "Sky Sport 256 · 256: nessun programma futuro importato",
     "Sky Sport 257 · 257: nessun programma futuro importato",
-    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
+    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
+    "Setanta Sports 2 (Baltic, RU audio) · 1203: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Dazn",
