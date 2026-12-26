@@ -3,94 +3,6 @@
     "time": "02:00",
     "sport": "Basket",
     "competition": "NBA",
-    "title": "Minnesota Timberwolves-Oklahoma City Thunder",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "time": "04:30",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Golden State Warriors-Denver Nuggets",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "time": "18:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "New York Knicks-San Antonio Spurs",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "time": "18:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "New York-San Antonio",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Boston Celtics-Miami Heat",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Boston-Miami",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "time": "23:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "L.A. Lakers-Philadelphia",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "time": "23:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "L.A. Lakers-Philadelphia 76ers",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "time": "02:00",
-    "sport": "Basket",
-    "competition": "NBA",
     "title": "Minnesota-Oklahoma City",
     "channels": "Sky Sport Basket",
     "sources": [
@@ -691,5 +603,27 @@
       "Virgilio"
     ],
     "date": "2026-12-30"
+  },
+  {
+    "time": "17:30",
+    "sport": "Calcio",
+    "competition": "Saudi League",
+    "title": "Al Nassr-Al Hilal",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-01"
+  },
+  {
+    "time": "21:00",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Leeds-Everton",
+    "channels": "Sky Sport Calcio, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-01"
   }
 ]

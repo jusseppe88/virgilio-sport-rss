@@ -3,6 +3,62 @@
   "stale": true,
   "missing_channels": [],
   "epg_gaps": [
+    "Rai 1 HD · 1: nessun programma futuro importato",
+    "Rai 2 HD · 2: nessun programma futuro importato",
+    "Rai 3 HD · 3: nessun programma futuro importato",
+    "Rete 4 HD · 4: nessun programma futuro importato",
+    "Canale 5 HD · 5: nessun programma futuro importato",
+    "Italia 1 HD · 6: nessun programma futuro importato",
+    "La 7 HD · 7: nessun programma futuro importato",
+    "TV8 HD · 8: nessun programma futuro importato",
+    "Nove · 9: nessun programma futuro importato",
+    "20 HD · 20: nessun programma futuro importato",
+    "Rai 4 HD · 21: nessun programma futuro importato",
+    "Iris HD · 22: nessun programma futuro importato",
+    "Rai 5 HD · 23: nessun programma futuro importato",
+    "Rai Movie HD · 24: nessun programma futuro importato",
+    "Rai Premium HD · 25: nessun programma futuro importato",
+    "Cielo HD · 26: nessun programma futuro importato",
+    "27 TwentySeven HD · 27: nessun programma futuro importato",
+    "La 5 HD · 30: nessun programma futuro importato",
+    "Real Time · 31: nessun programma futuro importato",
+    "Food Network · 33: nessun programma futuro importato",
+    "Cine34 HD · 34: nessun programma futuro importato",
+    "Focus HD · 35: nessun programma futuro importato",
+    "Discovery · 37: nessun programma futuro importato",
+    "Giallo · 38: nessun programma futuro importato",
+    "Top Crime HD · 39: nessun programma futuro importato",
+    "Boing HD · 40: nessun programma futuro importato",
+    "Rai Gulp HD · 42: nessun programma futuro importato",
+    "Rai YoYo HD · 43: nessun programma futuro importato",
+    "Cartoonito HD · 45: nessun programma futuro importato",
+    "Super! · 46: nessun programma futuro importato",
+    "Rai News 24 HD · 48: nessun programma futuro importato",
+    "Mediaset Italia 2 HD · 49: nessun programma futuro importato",
+    "TGCOM24 HD · 51: nessun programma futuro importato",
+    "DMAX · 52: nessun programma futuro importato",
+    "HGTV · 53: nessun programma futuro importato",
+    "Rai Storia HD · 54: nessun programma futuro importato",
+    "Deejay TV (IT) · 107: nessun programma futuro importato",
+    "RTL 102.5 TV (IT) · 108: nessun programma futuro importato",
+    "Sky Sport 1 HD · 201: nessun programma futuro importato",
+    "Sky Sport Calcio · 202: nessun programma futuro importato",
+    "Sky Sport Tennis · 203: nessun programma futuro importato",
+    "Sky Sport Arena · 204: nessun programma futuro importato",
+    "Sky Sport Basket · 205: nessun programma futuro importato",
+    "Sky Sport Max · 206: nessun programma futuro importato",
+    "Sky Sport F1 (IT) · 207: nessun programma futuro importato",
+    "Sky Sport MotoGP (IT) · 208: nessun programma futuro importato",
+    "Sky Sport Mix · 211: nessun programma futuro importato",
+    "SuperTennis (IT) · 212: nessun programma futuro importato",
+    "DAZN 1 · 214: nessun programma futuro importato",
+    "DAZN 2 · 215: nessun programma futuro importato",
+    "Eurosport 1 · 216: nessun programma futuro importato",
+    "Eurosport 2 · 217: nessun programma futuro importato",
+    "Sportitalia HD · 225: nessun programma futuro importato",
+    "Rai Sport HD · 227: nessun programma futuro importato",
+    "ACI Sport TV (IT) · 228: nessun programma futuro importato",
+    "Horse TV · 230: nessun programma futuro importato",
     "Sky Sport 251 · 251: nessun programma futuro importato",
     "Sky Sport 252 · 252: nessun programma futuro importato",
     "Sky Sport 253 · 253: nessun programma futuro importato",
@@ -11,7 +67,56 @@
     "Sky Sport 256 · 256: nessun programma futuro importato",
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "Setanta Sports 2 (Baltic, RU audio) · 1203: nessun programma futuro importato"
+    "DAZN 1 (DE) · 500: nessun programma futuro importato",
+    "DAZN 2 (DE) · 501: nessun programma futuro importato",
+    "Sky Sport F1 (DE) · 503: nessun programma futuro importato",
+    "Sportdigital 1+ (DE) · 512: nessun programma futuro importato",
+    "DAZN LaLiga (ES) · 601: nessun programma futuro importato",
+    "Deportes por M+ (ES) · 602: nessun programma futuro importato",
+    "Vamos por M+ (ES) · 603: nessun programma futuro importato",
+    "beIN SPORTS 1 (FR) · 700: nessun programma futuro importato",
+    "beIN SPORTS 2 (FR) · 701: nessun programma futuro importato",
+    "beIN SPORTS 3 (FR) · 702: nessun programma futuro importato",
+    "Ziggo Sport 1 (NL) · 800: nessun programma futuro importato",
+    "Ziggo Sport 2 (NL) · 801: nessun programma futuro importato",
+    "Sport TV 1 (PT) · 1000: nessun programma futuro importato",
+    "Sport TV 2 (PT) · 1001: nessun programma futuro importato",
+    "DAZN 4 (PT) · 1002: nessun programma futuro importato",
+    "DAZN 5 (PT) · 1003: nessun programma futuro importato",
+    "Match Premier (RU) · 1200: nessun programma futuro importato",
+    "Okko Спорт (RU) · 1201: nessun programma futuro importato",
+    "Setanta Sports 1 (RU) · 1202: nessun programma futuro importato",
+    "Setanta Sports 2 (Baltic, RU audio) · 1203: nessun programma futuro importato",
+    "Setanta Sports 2 (Eurasia, RU audio) · 1204: nessun programma futuro importato",
+    "МАТЧ! Футбол 1 (RU) · 1205: nessun programma futuro importato",
+    "МАТЧ! Футбол 2 (RU) · 1206: nessun programma futuro importato",
+    "МАТЧ! Футбол 3 (RU) · 1207: nessun programma futuro importato",
+    "Старт (RU) · 1208: nessun programma futuro importato",
+    "МАТЧ! ТВ (RU) · 1209: nessun programma futuro importato",
+    "МАТЧ! Арена (RU) · 1210: nessun programma futuro importato",
+    "Belarus 5 (BY) · 1211: nessun programma futuro importato",
+    "KHL TV (RU) · 1212: nessun programma futuro importato",
+    "KHL Prime (RU) · 1213: nessun programma futuro importato",
+    "МАТЧ! Боец (RU) · 1214: nessun programma futuro importato",
+    "viju+ Sport (RU) · 1215: nessun programma futuro importato",
+    "Футбол (RU) · 1216: nessun programma futuro importato",
+    "МАТЧ! Игра (RU) · 1217: nessun programma futuro importato",
+    "Premier Sports 1 (UK) · 1300: nessun programma futuro importato",
+    "Premier Sports 2 (UK) · 1301: nessun programma futuro importato",
+    "Sky Sports Football (UK) · 1302: nessun programma futuro importato",
+    "TNT Sports 1 (UK) · 1304: nessun programma futuro importato",
+    "TNT Sports 2 (UK) · 1305: nessun programma futuro importato",
+    "TNT Sports 3 (UK) · 1306: nessun programma futuro importato",
+    "TNT Sports 4 (UK) · 1307: nessun programma futuro importato",
+    "Sky Sports Premier League (GB) · 1308: nessun programma futuro importato",
+    "Sky Sports Cricket (GB) · 1309: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sports F1 (UK) · 1310: nessun programma futuro importato",
+    "NBA TV (US) · 1401: nessun programma futuro importato",
+    "NFL Network (US) · 1402: nessun programma futuro importato",
+    "beIN SPORTS XTRA (US) · 1403: nessun programma futuro importato",
+    "beIN SPORTS 1 (TR) · 1503: nessun programma futuro importato",
+    "A Spor (TR) · 1506: nessun programma futuro importato",
+    "Nova Sport 6 (CZ) · 1700: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Dazn",
@@ -19,38 +124,6 @@
     "HBO Max"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-25",
-      "time": "02:00",
-      "title": "Minnesota Timberwolves-Oklahoma City Thunder",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "time": "04:30",
-      "title": "Golden State Warriors-Denver Nuggets",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "time": "23:00",
-      "title": "L.A. Lakers-Philadelphia",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "time": "23:00",
-      "title": "L.A. Lakers-Philadelphia 76ers",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
     {
       "date": "2026-12-26",
       "time": "13:30",
@@ -487,6 +560,23 @@
       "title": "Aston Villa-Liverpool",
       "broadcasters": [
         "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:30",
+      "title": "Al Nassr-Al Hilal",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "title": "Leeds-Everton",
+      "broadcasters": [
+        "Sky Sport Calcio",
+        "Sky Sport 1"
       ]
     }
   ]
