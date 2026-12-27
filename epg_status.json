@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:07:05.382747+00:00",
+  "generated_at": "2026-12-27T22:07:05.329961+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -11,8 +11,13 @@
     "Sky Sport 256 · 256: nessun programma futuro importato",
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
+    "Okko Спорт (RU) · 1201: nessun programma futuro importato",
     "МАТЧ! Футбол 2 (RU) · 1206: nessun programma futuro importato",
+    "Старт (RU) · 1208: nessun programma futuro importato",
+    "МАТЧ! ТВ (RU) · 1209: nessun programma futuro importato",
+    "МАТЧ! Арена (RU) · 1210: nessun programma futuro importato",
     "Футбол (RU) · 1216: nessun programma futuro importato",
+    "МАТЧ! Игра (RU) · 1217: nessun programma futuro importato",
     "Nova Sport 6 (CZ) · 1700: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
