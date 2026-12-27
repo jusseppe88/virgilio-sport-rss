@@ -13,17 +13,72 @@
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
+    "Como TV",
+    "DAZN Italy",
     "Dazn",
     "Eurosport",
-    "HBO Max"
+    "HBO Max",
+    "LaB Channel",
+    "Sky",
+    "Sky Go IT",
+    "Sky Sport 4K IT"
   ],
   "unmatched_events": [
+    {
+      "date": "2026-12-27",
+      "time": "01:00",
+      "title": "Paddy Power World Darts Championship Round 3 Day 1",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "02:00",
+      "title": "Minnesota Vikings-Washington Commanders",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "title": "Baskonia-CB Breogan",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "12:00",
+      "title": "Joventut Badalona-Basquet Manresa",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:00",
+      "title": "CB 1939 Canarias-Bilbao Basket",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:30",
+      "title": "Anderlecht-Sint-Truiden",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
     {
       "date": "2026-12-27",
       "time": "15:00",
       "title": "Arezzo-Vicenza",
       "broadcasters": [
-        "Dazn"
+        "Dazn",
+        "LaB Channel"
       ]
     },
     {
@@ -31,7 +86,8 @@
       "time": "15:00",
       "title": "Catanzaro-Empoli",
       "broadcasters": [
-        "Dazn"
+        "Dazn",
+        "LaB Channel"
       ]
     },
     {
@@ -39,7 +95,8 @@
       "time": "15:00",
       "title": "Cremonese-Ascoli",
       "broadcasters": [
-        "Dazn"
+        "Dazn",
+        "LaB Channel"
       ]
     },
     {
@@ -47,7 +104,8 @@
       "time": "15:00",
       "title": "Mantova-Padova",
       "broadcasters": [
-        "Dazn"
+        "Dazn",
+        "LaB Channel"
       ]
     },
     {
@@ -55,7 +113,8 @@
       "time": "15:00",
       "title": "Sudtirol-Carrarese",
       "broadcasters": [
-        "Dazn"
+        "Dazn",
+        "LaB Channel"
       ]
     },
     {
@@ -63,7 +122,209 @@
       "time": "15:00",
       "title": "Virtus Entella-Benevento",
       "broadcasters": [
-        "Dazn"
+        "Dazn",
+        "LaB Channel"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "15:30",
+      "title": "Azzurra Volley Firenze Women-Savino Del Bene Scandicci Women",
+      "broadcasters": [
+        "Rai Sport 1",
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:00",
+      "title": "Boulazac Basket Dordogne-Nanterre",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:00",
+      "title": "Bristol Flyers-Sheffield Sharks",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:00",
+      "title": "Gravelines-Dunkerque-Élan Béarnais",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "title": "Bourg-en-Bresse-Limoges",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "title": "Básquet Coruña-Baloncesto Málaga",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "16:30",
+      "title": "CB San Pablo Burgos-Basket Zaragoza",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:00",
+      "title": "BC Andorra-Força Lleida CE",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:00",
+      "title": "Leicester Riders-Newcastle Eagles",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:00",
+      "title": "Liverpool Basketball-Caledonia Gladiators",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:05",
+      "title": "Racing Métro 92-Stade Français Paris",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "title": "Cheshire Phoenix-Manchester Basketball",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "title": "Gent-Antwerp",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:30",
+      "title": "Le Mans Sarthe Basket-Cholet",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Atlanta Falcons-Tampa Bay Buccaneers",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Baltimore Ravens-Cleveland Browns",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Bàsquet Girona-Valencia Basket",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Miami Dolphins-Los Angeles Chargers",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "New Orleans Saints-Arizona Cardinals",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "New York Jets-New England Patriots",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Obradoiro CAB-CB Murcia",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:00",
+      "title": "Pittsburgh Steelers-Carolina Panthers",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:00",
+      "title": "FC Barcelona Basquet-Real Madrid Baloncesto",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "21:05",
+      "title": "Stade Toulousain-RC Toulonnais",
+      "broadcasters": [
+        "DAZN Italy"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:25",
+      "title": "Kansas City Chiefs-San Francisco 49ers",
+      "broadcasters": [
+        "DAZN Italy"
       ]
     },
     {
@@ -224,6 +485,174 @@
       "time": "21:00",
       "title": "Leeds-Everton",
       "broadcasters": [
+        "Sky Sport Calcio",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "02:30",
+      "title": "Houston-Dallas",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00",
+      "title": "Slalom Gigante M (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai 2"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "11:00",
+      "title": "Juventus-Bologna",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "12:30",
+      "title": "Cagliari-Genoa",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:00",
+      "title": "Milan-Como",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:00",
+      "title": "Slalom Gigante M (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:30",
+      "title": "Brighton-Manchester United",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "title": "Albinoleffe-Inter",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "title": "Fiorentina-Lazio",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "title": "Torino-Venezia",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "title": "Arsenal-Ipswich",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "title": "Brentford-Crystal Palace",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "title": "Liverpool-Coventry",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "title": "Zebre-Glasgow Warriors",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:30",
+      "title": "Monopoli-Altamura",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:30",
+      "title": "Savoia-AZ Picerno",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:00",
+      "title": "Roma-Frosinone",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:30",
+      "title": "Bournemouth-Aston Villa",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "18:30",
+      "title": "Edinburgh-Benetton Rugby",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:45",
+      "title": "Monza-Milan",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
         "Sky Sport Calcio",
         "Sky Sport 1"
       ]
