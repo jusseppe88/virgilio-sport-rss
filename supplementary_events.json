@@ -1,570 +1,5 @@
 [
   {
-    "time": "01:00",
-    "channels": "DAZN Italy",
-    "sport": "Darts",
-    "competition": "PDC Darts",
-    "title": "Paddy Power World Darts Championship Round 3 Day 1",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "01:30",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NCAA Division 1 Football",
-    "title": "UCF-Minnesota",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "02:00",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "Minnesota Vikings-Washington Commanders",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "12:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "Baskonia-CB Breogan",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "12:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "Joventut Badalona-Basquet Manresa",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "12:30",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Modena-Palermo",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "13:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "CB 1939 Canarias-Bilbao Basket",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "13:00",
-    "channels": "Como TV",
-    "sport": "Calcio",
-    "competition": "Scottish Premier League",
-    "title": "Heart of Midlothian-Hibernian",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "13:30",
-    "channels": "DAZN Italy",
-    "sport": "Calcio",
-    "competition": "Belgian Pro League",
-    "title": "Anderlecht-Sint-Truiden",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "14:30",
-    "sport": "Rugby",
-    "competition": "United Rugby Championship",
-    "title": "Benetton Rugby-Zebre",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Arezzo-Vicenza",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Catanzaro-Empoli",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Coventry City-Chelsea",
-    "channels": "Sky Sport Calcio, Sky Sport 1, Sky Sport 4K IT, Sky Go IT",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Cremonese-Ascoli",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Mantova-Padova",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Sudtirol-Carrarese",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:00",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Virtus Entella-Benevento",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:30",
-    "channels": "Rai Sport 1, DAZN Italy",
-    "sport": "Pallavolo",
-    "competition": "Italian Womens Volleyball League",
-    "title": "Azzurra Volley Firenze Women-Savino Del Bene Scandicci Women",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "15:30",
-    "sport": "Pallavolo femminile",
-    "competition": "Serie A1",
-    "title": "Firenze-Scandicci",
-    "channels": "Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "16:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "French LNB",
-    "title": "Boulazac Basket Dordogne-Nanterre",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "16:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "British Super League Basketball",
-    "title": "Bristol Flyers-Sheffield Sharks",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "16:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "French LNB",
-    "title": "Gravelines-Dunkerque-Élan Béarnais",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "16:00",
-    "sport": "Basket",
-    "competition": "Serie A",
-    "title": "Olimpia Milano-Maxima Roma",
-    "channels": "Sky Sport Basket, Sky Sport Uno",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "16:30",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "French LNB",
-    "title": "Bourg-en-Bresse-Limoges",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "16:30",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "Básquet Coruña-Baloncesto Málaga",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "16:30",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "CB San Pablo Burgos-Basket Zaragoza",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "17:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "BC Andorra-Força Lleida CE",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "17:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "British Super League Basketball",
-    "title": "Leicester Riders-Newcastle Eagles",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "17:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "British Super League Basketball",
-    "title": "Liverpool Basketball-Caledonia Gladiators",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "17:15",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Cesena-Pisa",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "17:30",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Manchester United-Nottingham Forest",
-    "channels": "Sky Sport Calcio, Sky Sport 1, Sky Sport 4K IT, Sky Go IT",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "18:05",
-    "channels": "DAZN Italy",
-    "sport": "Rugby",
-    "competition": "French Top 14",
-    "title": "Racing Métro 92-Stade Français Paris",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "18:30",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "British Super League Basketball",
-    "title": "Cheshire Phoenix-Manchester Basketball",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "18:30",
-    "channels": "DAZN Italy",
-    "sport": "Calcio",
-    "competition": "Belgian Pro League",
-    "title": "Gent-Antwerp",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "18:30",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "French LNB",
-    "title": "Le Mans Sarthe Basket-Cholet",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:00",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "Atlanta Falcons-Tampa Bay Buccaneers",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:00",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "Baltimore Ravens-Cleveland Browns",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "Bàsquet Girona-Valencia Basket",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:00",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "Miami Dolphins-Los Angeles Chargers",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:00",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "New Orleans Saints-Arizona Cardinals",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:00",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "New York Jets-New England Patriots",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "Obradoiro CAB-CB Murcia",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:00",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "Pittsburgh Steelers-Carolina Panthers",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "19:30",
-    "sport": "Calcio",
-    "competition": "Serie B",
-    "title": "Sampdoria-Hellas Verona",
-    "channels": "Dazn, LaB Channel",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "20:00",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Crystal Palace-Arsenal",
-    "channels": "Sky Sport Calcio, Sky Sport 1, Sky Sport 4K IT, Sky Sport Uno, Sky Go IT",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "20:45",
-    "sport": "Rugby",
-    "competition": "United Rugby Championship",
-    "title": "Munster-Leinster",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio",
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "21:00",
-    "channels": "DAZN Italy",
-    "sport": "Basket",
-    "competition": "Spanish Liga ACB",
-    "title": "FC Barcelona Basquet-Real Madrid Baloncesto",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "21:05",
-    "channels": "DAZN Italy",
-    "sport": "Rugby",
-    "competition": "French Top 14",
-    "title": "Stade Toulousain-RC Toulonnais",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "22:05",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "Las Vegas Raiders-Tennessee Titans",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
-    "time": "22:25",
-    "channels": "DAZN Italy",
-    "sport": "American Football",
-    "competition": "NFL",
-    "title": "Kansas City Chiefs-San Francisco 49ers",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-27"
-  },
-  {
     "time": "02:00",
     "sport": "Basket",
     "competition": "NBA",
@@ -1113,5 +548,269 @@
       "Virgilio"
     ],
     "date": "2027-01-02"
+  },
+  {
+    "time": "02:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "06:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "10:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Kranjska Gora",
+    "title": "Slalom M (1a manche): 1a manche",
+    "channels": "Eurosport, HBO Max, Rai 2",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "12:00",
+    "sport": "Basket",
+    "competition": "Serie A",
+    "title": "Napoli-Virtus Bologna",
+    "channels": "Sky Sport Basket, Cielo, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "12:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Cavese-Bari",
+    "channels": "Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "12:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Foggia-Crotone",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "12:30",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Inter-Sassuolo",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "12:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Lumezzane-Ospitaletto F.",
+    "channels": "Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "13:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Kranjska Gora",
+    "title": "Slalom M (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "14:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Atalanta U23-Vado",
+    "channels": "Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "14:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Gubbio-Guidonia Montecelio",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "14:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Inter U23-Catania",
+    "channels": "Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Chelsea-Newcastle",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Como-Lecce",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Udinese-Atalanta",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "17:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Carpi-Union Brescia",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "17:30",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Manchester City-Tottenham",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "17:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Ravenna-Reggiana",
+    "channels": "Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "18:00",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Parma-Napoli",
+    "channels": "Sky, Dazn, Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "18:30",
+    "sport": "Pallavolo maschile",
+    "competition": "SuperLega",
+    "title": "Trento-Verona",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "19:30",
+    "sport": "Basket",
+    "competition": "Serie A",
+    "title": "Reggio Emilia-Roma Basketball",
+    "channels": "Sky Sport Basket, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "20:45",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Bologna-Juventus",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "23:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "23:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Denver-Detroit",
+    "channels": "Sky Sport Basket, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
   }
 ]
