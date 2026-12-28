@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:07:02.656525+00:00",
+  "generated_at": "2026-12-28T06:07:05.408282+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -13,7 +13,15 @@
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
     "DAZN 1 (DE) · 500: soltanto voci generiche o finestre troppo lunghe",
     "DAZN 2 (DE) · 501: soltanto voci generiche o finestre troppo lunghe",
+    "Sky Sport F1 (DE) · 503: nessun programma futuro importato",
+    "Ziggo Sport 1 (NL) · 800: nessun programma futuro importato",
+    "Ziggo Sport 2 (NL) · 801: nessun programma futuro importato",
     "Okko Спорт (RU) · 1201: nessun programma futuro importato",
+    "Setanta Sports 2 (Eurasia, RU audio) · 1204: nessun programma futuro importato",
+    "Premier Sports 1 (UK) · 1300: nessun programma futuro importato",
+    "Premier Sports 2 (UK) · 1301: nessun programma futuro importato",
+    "Sky Sports Cricket (GB) · 1309: nessun programma futuro importato",
+    "NBA TV (US) · 1401: soltanto voci generiche o finestre troppo lunghe",
     "S Sport 2 (TR) · 1501: nessun programma futuro importato",
     "Nova Sport 6 (CZ) · 1700: soltanto voci generiche o finestre troppo lunghe"
   ],
