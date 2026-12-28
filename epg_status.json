@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:07:05.428791+00:00",
+  "generated_at": "2026-12-28T02:07:03.355671+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -14,13 +14,7 @@
     "DAZN 1 (DE) · 500: soltanto voci generiche o finestre troppo lunghe",
     "DAZN 2 (DE) · 501: soltanto voci generiche o finestre troppo lunghe",
     "Okko Спорт (RU) · 1201: nessun programma futuro importato",
-    "МАТЧ! Футбол 1 (RU) · 1205: nessun programma futuro importato",
-    "МАТЧ! Футбол 2 (RU) · 1206: nessun programma futuro importato",
-    "Старт (RU) · 1208: nessun programma futuro importato",
-    "МАТЧ! ТВ (RU) · 1209: nessun programma futuro importato",
-    "МАТЧ! Арена (RU) · 1210: nessun programma futuro importato",
-    "Футбол (RU) · 1216: nessun programma futuro importato",
-    "МАТЧ! Игра (RU) · 1217: nessun programma futuro importato",
+    "S Sport 2 (TR) · 1501: nessun programma futuro importato",
     "Nova Sport 6 (CZ) · 1700: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
