@@ -4,61 +4,6 @@
     "sport": "Basket",
     "competition": "NBA",
     "title": "Boston-Cleveland",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "time": "04:30",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Denver-Minnesota",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "time": "10:00",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Gosau",
-    "title": "Slalom Gigante F (1a manche): 1a manche",
-    "channels": "Eurosport, HBO Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "time": "11:30",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo",
-    "title": "Bormio. Discesa Libera M",
-    "channels": "Eurosport, HBO Max, Rai 2",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "time": "13:00",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Gosau",
-    "title": "Slalom Gigante F (2a manche): 2a manche",
-    "channels": "Eurosport, HBO Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "time": "02:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Boston-Cleveland",
     "channels": "Sky Sport Basket",
     "sources": [
       "Virgilio"
@@ -114,9 +59,20 @@
     "sport": "Sci alpino",
     "competition": "Coppa del Mondo",
     "title": "Bormio. Super G M",
-    "channels": "Eurosport, HBO Max, Rai 2",
+    "channels": "Eurosport, HBO Max, Rai Sport",
     "sources": [
       "Virgilio"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "time": "11:30",
+    "channels": "Eurosport Italia, DAZN Italy",
+    "sport": "Skiing",
+    "competition": "FIS Alpine Ski World Cup",
+    "title": "Mens Super G at Bormio",
+    "sources": [
+      "TheSportsDB"
     ],
     "date": "2026-12-29"
   },
@@ -812,5 +768,38 @@
       "Virgilio"
     ],
     "date": "2027-01-03"
+  },
+  {
+    "time": "17:45",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Flachau",
+    "title": "Slalom Gigante F (1a manche): 1a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "19:00",
+    "sport": "Curling",
+    "competition": "Mondiale Doppio Misto Lohja 2027",
+    "title": "Corea del Sud-Italia",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "20:45",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Flachau",
+    "title": "Slalom Gigante F (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
   }
 ]
