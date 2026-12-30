@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-28T13:07:05.467492+00:00",
-  "stale": true,
+  "generated_at": "2026-12-30T07:54:36.010724+00:00",
+  "stale": false,
   "missing_channels": [],
   "epg_gaps": [
+    "Discovery · 37: nessun programma futuro importato",
     "Sky Sport 251 · 251: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 252 · 252: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 253 · 253: soltanto voci generiche o finestre troppo lunghe",
-    "Sky Sport 254 · 254: nessun programma futuro importato",
+    "Sky Sport 254 · 254: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 255 · 255: nessun programma futuro importato",
     "Sky Sport 256 · 256: nessun programma futuro importato",
     "Sky Sport 257 · 257: nessun programma futuro importato",
-    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "Okko Спорт (RU) · 1201: nessun programma futuro importato",
-    "Setanta Sports 2 (Baltic, RU audio) · 1203: soltanto voci generiche o finestre troppo lunghe",
-    "S Sport 2 (TR) · 1501: nessun programma futuro importato"
+    "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
     "DAZN Italy",
@@ -25,80 +23,11 @@
   ],
   "unmatched_events": [
     {
-      "date": "2026-12-29",
-      "time": "02:00",
-      "title": "Dallas-Miami",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "time": "04:30",
-      "title": "L.A. Lakers-Houston",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "time": "10:00",
-      "title": "Slalom F (1a manche): 1a manche",
-      "broadcasters": [
-        "Eurosport",
-        "HBO Max"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:30",
-      "title": "Bormio. Super G M",
-      "broadcasters": [
-        "Eurosport",
-        "HBO Max",
-        "Rai Sport"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "time": "11:30",
-      "title": "Mens Super G at Bormio",
-      "broadcasters": [
-        "Eurosport Italia",
-        "DAZN Italy"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "time": "13:00",
-      "title": "Slalom F (2a manche): 2a manche",
-      "broadcasters": [
-        "Eurosport",
-        "HBO Max"
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:30",
-      "title": "Maxima Roma-Siauliai Basketball",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
       "date": "2026-12-30",
       "time": "04:30",
       "title": "L.A. Lakers-Houston",
       "broadcasters": [
         "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "time": "18:30",
-      "title": "Efes-Barcellona",
-      "broadcasters": [
-        "Sky Sport Arena"
       ]
     },
     {
@@ -111,35 +40,10 @@
     },
     {
       "date": "2026-12-30",
-      "time": "20:00",
-      "title": "Napoli-Neptunas Klaipeda",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2026-12-30",
       "time": "20:30",
       "title": "Diretta Gol",
       "broadcasters": [
         "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "title": "Virtus Bologna-Olimpia Milano",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "time": "21:15",
-      "title": "Aston Villa-Liverpool",
-      "broadcasters": [
-        "Sky Sport Arena"
       ]
     },
     {
@@ -175,14 +79,6 @@
       "title": "Juventus-Bologna",
       "broadcasters": [
         "Sportitalia"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "12:30",
-      "title": "Cagliari-Genoa",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
@@ -282,14 +178,6 @@
       "title": "Savoia-AZ Picerno",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "18:00",
-      "title": "Roma-Frosinone",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
