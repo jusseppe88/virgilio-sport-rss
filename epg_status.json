@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:07:05.751952+00:00",
+  "generated_at": "2026-12-30T23:07:05.701953+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -20,14 +20,6 @@
     "Sky"
   ],
   "unmatched_events": [
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "title": "Diretta Gol 18a giornata",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
     {
       "date": "2027-01-02",
       "time": "10:00",
