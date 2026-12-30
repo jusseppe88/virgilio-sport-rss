@@ -1,203 +1,5 @@
 [
   {
-    "time": "02:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Boston-Cleveland",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "02:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Dallas-Miami",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "04:30",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Denver-Minnesota",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "04:30",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "L.A. Lakers-Houston",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "10:00",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Gosau",
-    "title": "Slalom F (1a manche): 1a manche",
-    "channels": "Eurosport, HBO Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "11:30",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo",
-    "title": "Bormio. Super G M",
-    "channels": "Eurosport, HBO Max, Rai Sport",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "11:30",
-    "channels": "Eurosport Italia, DAZN Italy",
-    "sport": "Skiing",
-    "competition": "FIS Alpine Ski World Cup",
-    "title": "Mens Super G at Bormio",
-    "sources": [
-      "TheSportsDB"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "13:00",
-    "sport": "Sci alpino",
-    "competition": "Coppa del Mondo – Gosau",
-    "title": "Slalom F (2a manche): 2a manche",
-    "channels": "Eurosport, HBO Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "18:45",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Fenerbahce-Panathinaikos",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "19:00",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Buducnost-Aquila Trento",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "20:00",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Reyer Venezia-Tenerife",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "20:30",
-    "sport": "Pallamano maschile",
-    "competition": "Amichevole",
-    "title": "Croazia-Italia",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Maxima Roma-Siauliai Basketball",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "20:30",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Tottenham-Brighton",
-    "channels": "Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "21:00",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Real Madrid-Dubai Basketball",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "21:15",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Everton-Manchester City",
-    "channels": "Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "time": "02:00",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "Dallas-Miami",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "time": "04:30",
-    "sport": "Basket",
-    "competition": "NBA",
-    "title": "L.A. Lakers-Houston",
-    "channels": "Sky Sport Basket",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-30"
-  },
-  {
     "time": "18:30",
     "sport": "Basket",
     "competition": "Eurolega",
@@ -209,7 +11,7 @@
     "date": "2026-12-30"
   },
   {
-    "time": "19:00",
+    "time": "19:30",
     "sport": "Basket",
     "competition": "Eurocup",
     "title": "Bosna Royal-Roma Basketball",
@@ -234,7 +36,7 @@
     "time": "20:30",
     "sport": "Calcio",
     "competition": "Premier League",
-    "title": "Diretta Gol",
+    "title": "Diretta Gol 18a giornata",
     "channels": "Sky Sport Calcio",
     "sources": [
       "Virgilio"
@@ -278,7 +80,7 @@
     "time": "21:00",
     "sport": "Calcio",
     "competition": "Premier League",
-    "title": "Leeds-Everton",
+    "title": "Leeds United-Everton",
     "channels": "Sky Sport Calcio, Sky Sport 1",
     "sources": [
       "Virgilio"
@@ -289,7 +91,7 @@
     "time": "02:30",
     "sport": "Basket",
     "competition": "NBA",
-    "title": "Houston-Dallas",
+    "title": "Houston Rockets-Dallas Mavericks",
     "channels": "Sky Sport Basket",
     "sources": [
       "Virgilio"
@@ -399,7 +201,7 @@
     "time": "16:00",
     "sport": "Calcio",
     "competition": "Premier League",
-    "title": "Arsenal-Ipswich",
+    "title": "Arsenal-Ipswich Town",
     "channels": "Sky Sport 1",
     "sources": [
       "Virgilio"
@@ -421,7 +223,7 @@
     "time": "16:00",
     "sport": "Calcio",
     "competition": "Premier League",
-    "title": "Liverpool-Coventry",
+    "title": "Liverpool-Coventry City",
     "channels": "Sky Sport Max",
     "sources": [
       "Virgilio"
@@ -443,7 +245,7 @@
     "time": "17:30",
     "sport": "Calcio",
     "competition": "Serie C",
-    "title": "Monopoli-Altamura",
+    "title": "Monopoli-Team Altamura",
     "channels": "Sky Sport Calcio",
     "sources": [
       "Virgilio"
@@ -487,8 +289,19 @@
     "time": "18:30",
     "sport": "Rugby",
     "competition": "United Rugby Championship",
-    "title": "Edinburgh-Benetton Rugby",
+    "title": "Edinburgh-Benetton",
     "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-02"
+  },
+  {
+    "time": "20:00",
+    "sport": "Basket",
+    "competition": "Serie A",
+    "title": "Reggio Emilia-Roma Basketball",
+    "channels": "Sky Sport Basket",
     "sources": [
       "Virgilio"
     ],
@@ -517,6 +330,17 @@
     "date": "2027-01-03"
   },
   {
+    "time": "04:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Milan-Como",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
     "time": "06:00",
     "sport": "Tennis",
     "competition": "ATP & WTA",
@@ -539,11 +363,22 @@
     "date": "2027-01-03"
   },
   {
+    "time": "11:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Roma-Cagliari",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
     "time": "12:00",
     "sport": "Basket",
     "competition": "Serie A",
     "title": "Napoli-Virtus Bologna",
-    "channels": "Sky Sport Basket, Cielo, Sky Sport 1",
+    "channels": "Sky Sport Basket, Sky Sport 1, Cielo",
     "sources": [
       "Virgilio"
     ],
@@ -662,6 +497,17 @@
   {
     "time": "15:00",
     "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Fiorentina-Torino",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-03"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
     "competition": "Serie A",
     "title": "Udinese-Atalanta",
     "channels": "Dazn",
@@ -726,17 +572,6 @@
     "date": "2027-01-03"
   },
   {
-    "time": "19:30",
-    "sport": "Basket",
-    "competition": "Serie A",
-    "title": "Reggio Emilia-Roma Basketball",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2027-01-03"
-  },
-  {
     "time": "20:45",
     "sport": "Calcio",
     "competition": "Serie A",
@@ -762,12 +597,45 @@
     "time": "23:00",
     "sport": "Basket",
     "competition": "NBA",
-    "title": "Denver-Detroit",
+    "title": "Denver Nuggets-Detroit Pistons",
     "channels": "Sky Sport Basket, Sky Sport 1",
     "sources": [
       "Virgilio"
     ],
     "date": "2027-01-03"
+  },
+  {
+    "time": "06:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "08:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "17:00",
+    "sport": "Calcio a 5 maschile",
+    "competition": "Supercoppa Italiana Futsal",
+    "title": "Meta Catania-Napoli Futsal",
+    "channels": "Sky Sport Calcio, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
   },
   {
     "time": "17:45",
@@ -792,6 +660,61 @@
     "date": "2027-01-04"
   },
   {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Barletta-Casertana",
+    "channels": "Sky Sport Mix",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Casarano-Potenza",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio a 5 maschile",
+    "competition": "Supercoppa Italiana Futsal",
+    "title": "L84 Torino-Feldi Eboli",
+    "channels": "Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Ostiamare-Perugia",
+    "channels": "Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Vis Pesaro-Pescara",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
     "time": "20:45",
     "sport": "Sci alpino",
     "competition": "Coppa del Mondo – Flachau",
@@ -801,5 +724,203 @@
       "Virgilio"
     ],
     "date": "2027-01-04"
+  },
+  {
+    "time": "23:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-04"
+  },
+  {
+    "time": "01:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Indiana Pacers-Chicago Bulls",
+    "channels": "Sky Sport Basket, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "06:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "08:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "11:30",
+    "sport": "Curling",
+    "competition": "Mondiale Doppio Misto Lohja 2027",
+    "title": "Italia-Scozia",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "14:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Empoli-Milan",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "16:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Como-Albinoleffe",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "18:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Flachau",
+    "title": "Slalom F (1a manche): 1a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "18:30",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Genoa-Monza",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "18:30",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Venezia-Roma",
+    "channels": "Sky, Dazn, Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "19:00",
+    "sport": "Pallamano maschile",
+    "competition": "Amichevole",
+    "title": "Italia-Cile",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "19:10",
+    "sport": "Curling",
+    "competition": "Mondiale Doppio Misto Lohja 2027",
+    "title": "Lettonia-Italia",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "20:00",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "Aquila Trento-Napoli",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Arsenal-Brentford",
+    "channels": "Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio a 5 maschile",
+    "competition": "Supercoppa Italiana Futsal",
+    "title": "Finale",
+    "channels": "Sky Sport Mix",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "20:45",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Milan-Fiorentina",
+    "channels": "Sky, Dazn, Sky Sport Calcio, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "21:00",
+    "sport": "Pallavolo maschile",
+    "competition": "CEV Champions League",
+    "title": "Montpellier-Perugia",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
+  },
+  {
+    "time": "21:00",
+    "sport": "Sci alpino",
+    "competition": "Coppa del Mondo – Flachau",
+    "title": "Slalom F (2a manche): 2a manche",
+    "channels": "Eurosport, HBO Max, Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-05"
   }
 ]

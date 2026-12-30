@@ -14,34 +14,16 @@
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
   ],
   "unresolved_broadcasters": [
-    "DAZN Italy",
     "Dazn",
     "Eurosport",
-    "Eurosport Italia",
     "HBO Max",
     "Sky"
   ],
   "unmatched_events": [
     {
       "date": "2026-12-30",
-      "time": "04:30",
-      "title": "L.A. Lakers-Houston",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2026-12-30",
-      "time": "19:00",
-      "title": "Bosna Royal-Roma Basketball",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2026-12-30",
       "time": "20:30",
-      "title": "Diretta Gol",
+      "title": "Diretta Gol 18a giornata",
       "broadcasters": [
         "Sky Sport Calcio"
       ]
@@ -49,7 +31,7 @@
     {
       "date": "2027-01-01",
       "time": "21:00",
-      "title": "Leeds-Everton",
+      "title": "Leeds United-Everton",
       "broadcasters": [
         "Sky Sport Calcio",
         "Sky Sport 1"
@@ -58,7 +40,7 @@
     {
       "date": "2027-01-02",
       "time": "02:30",
-      "title": "Houston-Dallas",
+      "title": "Houston Rockets-Dallas Mavericks",
       "broadcasters": [
         "Sky Sport Basket"
       ]
@@ -135,7 +117,7 @@
     {
       "date": "2027-01-02",
       "time": "16:00",
-      "title": "Arsenal-Ipswich",
+      "title": "Arsenal-Ipswich Town",
       "broadcasters": [
         "Sky Sport 1"
       ]
@@ -151,7 +133,7 @@
     {
       "date": "2027-01-02",
       "time": "16:00",
-      "title": "Liverpool-Coventry",
+      "title": "Liverpool-Coventry City",
       "broadcasters": [
         "Sky Sport Max"
       ]
@@ -167,7 +149,7 @@
     {
       "date": "2027-01-02",
       "time": "17:30",
-      "title": "Monopoli-Altamura",
+      "title": "Monopoli-Team Altamura",
       "broadcasters": [
         "Sky Sport Calcio"
       ]
@@ -191,9 +173,17 @@
     {
       "date": "2027-01-02",
       "time": "18:30",
-      "title": "Edinburgh-Benetton Rugby",
+      "title": "Edinburgh-Benetton",
       "broadcasters": [
         "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:00",
+      "title": "Reggio Emilia-Roma Basketball",
+      "broadcasters": [
+        "Sky Sport Basket"
       ]
     },
     {
@@ -217,6 +207,14 @@
     },
     {
       "date": "2027-01-03",
+      "time": "04:00",
+      "title": "Milan-Como",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-03",
       "time": "06:00",
       "title": "",
       "broadcasters": [
@@ -235,12 +233,20 @@
     },
     {
       "date": "2027-01-03",
+      "time": "11:00",
+      "title": "Roma-Cagliari",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-03",
       "time": "12:00",
       "title": "Napoli-Virtus Bologna",
       "broadcasters": [
         "Sky Sport Basket",
-        "Cielo",
-        "Sky Sport 1"
+        "Sky Sport 1",
+        "Cielo"
       ]
     },
     {
@@ -328,6 +334,14 @@
     {
       "date": "2027-01-03",
       "time": "15:00",
+      "title": "Fiorentina-Torino",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "15:00",
       "title": "Udinese-Atalanta",
       "broadcasters": [
         "Dazn"
@@ -377,15 +391,6 @@
     },
     {
       "date": "2027-01-03",
-      "time": "19:30",
-      "title": "Reggio Emilia-Roma Basketball",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2027-01-03",
       "time": "20:45",
       "title": "Bologna-Juventus",
       "broadcasters": [
@@ -403,9 +408,34 @@
     {
       "date": "2027-01-03",
       "time": "23:00",
-      "title": "Denver-Detroit",
+      "title": "Denver Nuggets-Detroit Pistons",
       "broadcasters": [
         "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "06:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "08:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "17:00",
+      "title": "Meta Catania-Napoli Futsal",
+      "broadcasters": [
+        "Sky Sport Calcio",
         "Sky Sport 1"
       ]
     },
@@ -429,8 +459,202 @@
     },
     {
       "date": "2027-01-04",
+      "time": "20:30",
+      "title": "Barletta-Casertana",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "20:30",
+      "title": "Casarano-Potenza",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "20:30",
+      "title": "L84 Torino-Feldi Eboli",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "20:30",
+      "title": "Ostiamare-Perugia",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "20:30",
+      "title": "Vis Pesaro-Pescara",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-04",
       "time": "20:45",
       "title": "Slalom Gigante F (2a manche): 2a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "time": "23:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "01:00",
+      "title": "Indiana Pacers-Chicago Bulls",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "06:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "08:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "11:30",
+      "title": "Italia-Scozia",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "14:00",
+      "title": "Empoli-Milan",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "16:00",
+      "title": "Como-Albinoleffe",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "18:00",
+      "title": "Slalom F (1a manche): 1a manche",
+      "broadcasters": [
+        "Eurosport",
+        "HBO Max",
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "18:30",
+      "title": "Genoa-Monza",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "18:30",
+      "title": "Venezia-Roma",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "19:00",
+      "title": "Italia-Cile",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "19:10",
+      "title": "Lettonia-Italia",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "20:00",
+      "title": "Aquila Trento-Napoli",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "20:30",
+      "title": "Arsenal-Brentford",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "20:30",
+      "title": "Finale",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "20:45",
+      "title": "Milan-Fiorentina",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "21:00",
+      "title": "Montpellier-Perugia",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "time": "21:00",
+      "title": "Slalom F (2a manche): 2a manche",
       "broadcasters": [
         "Eurosport",
         "HBO Max",
