@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:07:05.747779+00:00",
+  "generated_at": "2026-12-30T21:07:05.704191+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -26,23 +26,6 @@
       "title": "Diretta Gol 18a giornata",
       "broadcasters": [
         "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "time": "21:00",
-      "title": "Leeds United-Everton",
-      "broadcasters": [
-        "Sky Sport Calcio",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "02:30",
-      "title": "Houston Rockets-Dallas Mavericks",
-      "broadcasters": [
-        "Sky Sport Basket"
       ]
     },
     {
