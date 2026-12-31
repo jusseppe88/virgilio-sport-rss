@@ -1,15 +1,9 @@
 {
-  "generated_at": "2026-12-31T21:07:05.621246+00:00",
+  "generated_at": "2026-12-31T22:07:05.440058+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
-    "Discovery · 37: nessun programma futuro importato",
-    "Sky Sport 251 · 251: nessun programma futuro importato",
-    "Sky Sport 252 · 252: nessun programma futuro importato",
-    "Sky Sport 253 · 253: nessun programma futuro importato",
-    "Sky Sport 254 · 254: nessun programma futuro importato",
-    "Sky Sport 255 · 255: nessun programma futuro importato",
-    "Sky Sport 256 · 256: nessun programma futuro importato",
+    "Sky Sport 256 · 256: soltanto voci generiche o finestre troppo lunghe",
     "Sky Sport 257 · 257: nessun programma futuro importato",
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe"
   ],
@@ -57,14 +51,6 @@
     },
     {
       "date": "2027-01-02",
-      "time": "13:30",
-      "title": "Brighton-Manchester United",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2027-01-02",
       "time": "15:00",
       "title": "Albinoleffe-Inter",
       "broadcasters": [
@@ -73,95 +59,10 @@
     },
     {
       "date": "2027-01-02",
-      "time": "15:00",
-      "title": "Torino-Venezia",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "16:00",
-      "title": "Arsenal-Ipswich Town",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "16:00",
-      "title": "Brentford-Crystal Palace",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "16:00",
-      "title": "Liverpool-Coventry City",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "16:00",
-      "title": "Zebre-Glasgow Warriors",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "17:30",
-      "title": "Monopoli-Team Altamura",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2027-01-02",
       "time": "17:30",
       "title": "Savoia-AZ Picerno",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "18:30",
-      "title": "Bournemouth-Aston Villa",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "18:30",
-      "title": "Edinburgh-Benetton",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "20:00",
-      "title": "Reggio Emilia-Roma Basketball",
-      "broadcasters": [
-        "Sky Sport Basket"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "20:45",
-      "title": "Monza-Milan",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport Calcio",
-        "Sky Sport 1"
       ]
     },
     {
