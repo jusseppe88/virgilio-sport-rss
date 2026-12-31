@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:07:05.606633+00:00",
+  "generated_at": "2026-12-31T08:07:05.484529+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -243,14 +243,6 @@
     {
       "date": "2027-01-03",
       "time": "12:30",
-      "title": "Inter-Sassuolo",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2027-01-03",
-      "time": "12:30",
       "title": "Lumezzane-Ospitaletto F.",
       "broadcasters": [
         "Sky Sport Max"
@@ -316,14 +308,6 @@
     },
     {
       "date": "2027-01-03",
-      "time": "15:00",
-      "title": "Udinese-Atalanta",
-      "broadcasters": [
-        "Dazn"
-      ]
-    },
-    {
-      "date": "2027-01-03",
       "time": "17:30",
       "title": "Carpi-Union Brescia",
       "broadcasters": [
@@ -344,16 +328,6 @@
       "title": "Ravenna-Reggiana",
       "broadcasters": [
         "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2027-01-03",
-      "time": "18:00",
-      "title": "Parma-Napoli",
-      "broadcasters": [
-        "Sky",
-        "Dazn",
-        "Sky Sport Calcio"
       ]
     },
     {
