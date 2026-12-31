@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:07:05.440058+00:00",
+  "generated_at": "2026-12-31T23:07:05.593600+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -181,14 +181,6 @@
       "title": "Chelsea-Newcastle",
       "broadcasters": [
         "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2027-01-03",
-      "time": "15:00",
-      "title": "Como-Lecce",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
@@ -406,14 +398,6 @@
         "Eurosport",
         "HBO Max",
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2027-01-05",
-      "time": "18:30",
-      "title": "Genoa-Monza",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
