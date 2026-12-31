@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T09:07:05.619777+00:00",
-  "stale": true,
+  "generated_at": "2026-12-31T15:07:05.205384+00:00",
+  "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Discovery · 37: nessun programma futuro importato",
@@ -69,14 +69,6 @@
       "title": "Albinoleffe-Inter",
       "broadcasters": [
         "Sportitalia"
-      ]
-    },
-    {
-      "date": "2027-01-02",
-      "time": "15:00",
-      "title": "Fiorentina-Lazio",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
@@ -336,14 +328,6 @@
       "title": "Trento-Verona",
       "broadcasters": [
         "Rai Sport"
-      ]
-    },
-    {
-      "date": "2027-01-03",
-      "time": "20:45",
-      "title": "Bologna-Juventus",
-      "broadcasters": [
-        "Dazn"
       ]
     },
     {
