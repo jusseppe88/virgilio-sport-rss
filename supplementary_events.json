@@ -1,71 +1,5 @@
 [
   {
-    "time": "18:30",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Efes-Barcellona",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "time": "19:30",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Bosna Royal-Roma Basketball",
-    "channels": "Sky Sport Mix",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "time": "20:00",
-    "sport": "Basket",
-    "competition": "Eurocup",
-    "title": "Napoli-Neptunas Klaipeda",
-    "channels": "Sky Sport Max",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "time": "20:30",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Diretta Gol 18a giornata",
-    "channels": "Sky Sport Calcio",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "time": "20:30",
-    "sport": "Basket",
-    "competition": "Eurolega",
-    "title": "Virtus Bologna-Olimpia Milano",
-    "channels": "Sky Sport Basket, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "time": "21:15",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Aston Villa-Liverpool",
-    "channels": "Sky Sport Arena",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2026-12-30"
-  },
-  {
     "time": "17:30",
     "sport": "Calcio",
     "competition": "Saudi League",
@@ -378,7 +312,7 @@
     "sport": "Basket",
     "competition": "Serie A",
     "title": "Napoli-Virtus Bologna",
-    "channels": "Sky Sport Basket, Sky Sport 1, Cielo",
+    "channels": "Sky Sport Basket, Cielo, Sky Sport 1",
     "sources": [
       "Virgilio"
     ],
@@ -922,5 +856,247 @@
       "Virgilio"
     ],
     "date": "2027-01-05"
+  },
+  {
+    "time": "01:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "02:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Houston Rockets-Minnesota Timberwolves",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "04:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Denver Nuggets-Phoenix Suns",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "06:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "08:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "12:30",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Juventus-Torino",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "13:00",
+    "sport": "Curling",
+    "competition": "Mondiale Doppio Misto Lohja 2027",
+    "title": "Italia-Germania",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Frosinone-Bologna",
+    "channels": "Sky, Dazn, Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "15:00",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Lecce-Parma",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "17:30",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "Siauliai-Reyer Venezia",
+    "channels": "Sky Sport Basket, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "18:00",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Atalanta-Como",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "19:00",
+    "sport": "Pallavolo femminile",
+    "competition": "Serie A1",
+    "title": "Conegliano-Chieri",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "19:00",
+    "sport": "Pallavolo maschile",
+    "competition": "CEV Champions League",
+    "title": "Zagabria-Verona",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "19:30",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "Derthona Tortona-Olimpija Ljubljana",
+    "channels": "Sky Sport Mix",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "20:00",
+    "sport": "Basket",
+    "competition": "Eurocup",
+    "title": "BC Roma-PAOK",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Crystal Palace-Chelsea",
+    "channels": "Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Diretta Gol 20a g.",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "20:30",
+    "sport": "Pallavolo maschile",
+    "competition": "CEV Champions League",
+    "title": "Maaseik-Civitanova",
+    "channels": "Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "20:45",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Lazio-Inter",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "21:15",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Leeds United-Manchester City",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "22:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
+  },
+  {
+    "time": "22:30",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Leeds United-Manchester City",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-06"
   }
 ]

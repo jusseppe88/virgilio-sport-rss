@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-31T09:07:05.619777+00:00",
-  "stale": false,
+  "stale": true,
   "missing_channels": [],
   "epg_gaps": [
     "Discovery · 37: nessun programma futuro importato",
@@ -220,8 +220,8 @@
       "title": "Napoli-Virtus Bologna",
       "broadcasters": [
         "Sky Sport Basket",
-        "Sky Sport 1",
-        "Cielo"
+        "Cielo",
+        "Sky Sport 1"
       ]
     },
     {
@@ -608,6 +608,185 @@
         "Eurosport",
         "HBO Max",
         "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "01:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "02:00",
+      "title": "Houston Rockets-Minnesota Timberwolves",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "04:00",
+      "title": "Denver Nuggets-Phoenix Suns",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "06:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "08:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "12:30",
+      "title": "Juventus-Torino",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "13:00",
+      "title": "Italia-Germania",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "15:00",
+      "title": "Frosinone-Bologna",
+      "broadcasters": [
+        "Sky",
+        "Dazn",
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "15:00",
+      "title": "Lecce-Parma",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "17:30",
+      "title": "Siauliai-Reyer Venezia",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "18:00",
+      "title": "Atalanta-Como",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "19:00",
+      "title": "Conegliano-Chieri",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "19:00",
+      "title": "Zagabria-Verona",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "19:30",
+      "title": "Derthona Tortona-Olimpija Ljubljana",
+      "broadcasters": [
+        "Sky Sport Mix"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "20:00",
+      "title": "BC Roma-PAOK",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "20:30",
+      "title": "Crystal Palace-Chelsea",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "20:30",
+      "title": "Diretta Gol 20a g.",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "20:30",
+      "title": "Maaseik-Civitanova",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "20:45",
+      "title": "Lazio-Inter",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "21:15",
+      "title": "Leeds United-Manchester City",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "22:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "time": "22:30",
+      "title": "Leeds United-Manchester City",
+      "broadcasters": [
+        "Sky Sport 1"
       ]
     }
   ]
