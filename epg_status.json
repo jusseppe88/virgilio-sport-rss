@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:07:04.469615+00:00",
+  "generated_at": "2027-01-01T23:07:04.488124+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -563,14 +563,6 @@
       "title": "",
       "broadcasters": [
         "Sky Sport Tennis"
-      ]
-    },
-    {
-      "date": "2027-01-07",
-      "time": "04:00",
-      "title": "Golden State Warriors-New York Knicks",
-      "broadcasters": [
-        "Sky Sport Basket"
       ]
     },
     {
