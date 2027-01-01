@@ -1098,5 +1098,192 @@
       "Virgilio"
     ],
     "date": "2027-01-06"
+  },
+  {
+    "time": "01:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "04:00",
+    "sport": "Basket",
+    "competition": "NBA",
+    "title": "Golden State Warriors-New York Knicks",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "06:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "08:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "08:00",
+    "sport": "Curling",
+    "competition": "Mondiale Doppio Misto Lohja 2027",
+    "title": "Giappone-Italia",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "12:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Inter-Lecce",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "14:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Torino-Genoa",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "15:00",
+    "sport": "Curling",
+    "competition": "Mondiale Doppio Misto Lohja 2027",
+    "title": "Italia-Paesi Bassi",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "16:00",
+    "sport": "Calcio",
+    "competition": "Primavera 1",
+    "title": "Sassuolo-Juventus",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "18:30",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Efes-Fenerbahce",
+    "channels": "Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "18:30",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Sassuolo-Udinese",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "20:00",
+    "sport": "Pallavolo femminile",
+    "competition": "Serie A1",
+    "title": "San Giovanni in Marignano-Novara",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "20:30",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Olimpia Milano-Hapoel Tel Aviv",
+    "channels": "Sky Sport Basket, Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "20:30",
+    "sport": "Pallavolo maschile",
+    "competition": "CEV Champions League",
+    "title": "Trentino-Warszawa",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "20:45",
+    "sport": "Calcio",
+    "competition": "Serie A",
+    "title": "Napoli-Cagliari",
+    "channels": "Dazn",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "20:45",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Real Madrid-Olympiacos",
+    "channels": "Sky Sport Mix, Sky Sport Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
+  },
+  {
+    "time": "21:00",
+    "sport": "Calcio",
+    "competition": "Premier League",
+    "title": "Manchester United-Newcastle",
+    "channels": "Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-07"
   }
 ]

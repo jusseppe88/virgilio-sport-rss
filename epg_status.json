@@ -657,6 +657,144 @@
       "broadcasters": [
         "Sky Sport 1"
       ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "01:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "04:00",
+      "title": "Golden State Warriors-New York Knicks",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "06:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "08:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "08:00",
+      "title": "Giappone-Italia",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "12:00",
+      "title": "Inter-Lecce",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "14:00",
+      "title": "Torino-Genoa",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "15:00",
+      "title": "Italia-Paesi Bassi",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "16:00",
+      "title": "Sassuolo-Juventus",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "18:30",
+      "title": "Efes-Fenerbahce",
+      "broadcasters": [
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "18:30",
+      "title": "Sassuolo-Udinese",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:00",
+      "title": "San Giovanni in Marignano-Novara",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:30",
+      "title": "Olimpia Milano-Hapoel Tel Aviv",
+      "broadcasters": [
+        "Sky Sport Basket",
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:30",
+      "title": "Trentino-Warszawa",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:45",
+      "title": "Napoli-Cagliari",
+      "broadcasters": [
+        "Dazn"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "20:45",
+      "title": "Real Madrid-Olympiacos",
+      "broadcasters": [
+        "Sky Sport Mix",
+        "Sky Sport Max"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "time": "21:00",
+      "title": "Manchester United-Newcastle",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
     }
   ]
 }
