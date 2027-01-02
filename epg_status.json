@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:07:04.480707+00:00",
+  "generated_at": "2027-01-02T12:07:04.483687+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
@@ -159,15 +159,6 @@
     },
     {
       "date": "2027-01-04",
-      "time": "17:00",
-      "title": "Meta Catania-Napoli Futsal",
-      "broadcasters": [
-        "Sky Sport Calcio",
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2027-01-04",
       "time": "17:45",
       "title": "Slalom Gigante F (1a manche): 1a manche",
       "broadcasters": [
@@ -186,46 +177,6 @@
     },
     {
       "date": "2027-01-04",
-      "time": "20:30",
-      "title": "Barletta-Casertana",
-      "broadcasters": [
-        "Sky Sport Mix"
-      ]
-    },
-    {
-      "date": "2027-01-04",
-      "time": "20:30",
-      "title": "Casarano-Potenza",
-      "broadcasters": [
-        "Sky Sport 1"
-      ]
-    },
-    {
-      "date": "2027-01-04",
-      "time": "20:30",
-      "title": "L84 Torino-Feldi Eboli",
-      "broadcasters": [
-        "Sky Sport Calcio"
-      ]
-    },
-    {
-      "date": "2027-01-04",
-      "time": "20:30",
-      "title": "Ostiamare-Perugia",
-      "broadcasters": [
-        "Sky Sport Max"
-      ]
-    },
-    {
-      "date": "2027-01-04",
-      "time": "20:30",
-      "title": "Vis Pesaro-Pescara",
-      "broadcasters": [
-        "Sky Sport Arena"
-      ]
-    },
-    {
-      "date": "2027-01-04",
       "time": "20:45",
       "title": "Slalom Gigante F (2a manche): 2a manche",
       "broadcasters": [
@@ -240,15 +191,6 @@
       "title": "",
       "broadcasters": [
         "Sky Sport Tennis"
-      ]
-    },
-    {
-      "date": "2027-01-05",
-      "time": "01:00",
-      "title": "Indiana Pacers-Chicago Bulls",
-      "broadcasters": [
-        "Sky Sport Basket",
-        "Sky Sport 1"
       ]
     },
     {
