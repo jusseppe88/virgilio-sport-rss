@@ -1,27 +1,5 @@
 [
   {
-    "time": "17:30",
-    "sport": "Calcio",
-    "competition": "Saudi League",
-    "title": "Al Nassr-Al Hilal",
-    "channels": "Sportitalia",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2027-01-01"
-  },
-  {
-    "time": "21:00",
-    "sport": "Calcio",
-    "competition": "Premier League",
-    "title": "Leeds United-Everton",
-    "channels": "Sky Sport Calcio, Sky Sport 1",
-    "sources": [
-      "Virgilio"
-    ],
-    "date": "2027-01-01"
-  },
-  {
     "time": "02:30",
     "sport": "Basket",
     "competition": "NBA",
@@ -1285,5 +1263,170 @@
       "Virgilio"
     ],
     "date": "2027-01-07"
+  },
+  {
+    "time": "01:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "06:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport Tennis",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "08:00",
+    "sport": "Tennis",
+    "competition": "ATP & WTA",
+    "title": "",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "09:00",
+    "sport": "Curling",
+    "competition": "Mondiale Doppio Misto Lohja 2027",
+    "title": "Italia-Ungheria",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "14:35",
+    "sport": "Calcio",
+    "competition": "Saudi League",
+    "title": "Al Faisaly-Al Hilal",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "17:00",
+    "sport": "Curling",
+    "competition": "Mondiale Doppio Misto Lohja 2027",
+    "title": "Usa-Italia",
+    "channels": "Rai Sport",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "18:00",
+    "sport": "Calcio",
+    "competition": "Saudi League",
+    "title": "Al Ahli-Diriyah",
+    "channels": "Sportitalia",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "20:30",
+    "sport": "Basket",
+    "competition": "Eurolega",
+    "title": "Baskonia-Virtus Bologna",
+    "channels": "Sky Sport Basket",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Bundesliga",
+    "title": "Borussia Dortmund-Mainz",
+    "channels": "Sky Sport Calcio",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "Serie C",
+    "title": "Crotone-Sorrento",
+    "channels": "Sky Sport 1",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "FA Cup",
+    "title": "Leicester City-Wigan Athletic",
+    "channels": "HBO Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio a 5 maschile",
+    "competition": "Serie A Futsal",
+    "title": "Sandro Abate-Defender Giovinazzo",
+    "channels": "Sky Sport Arena",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "FA Cup",
+    "title": "Southampton-Millwall",
+    "channels": "HBO Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "20:30",
+    "sport": "Calcio",
+    "competition": "FA Cup",
+    "title": "Wolverhampton-Everton",
+    "channels": "HBO Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
+  },
+  {
+    "time": "20:45",
+    "sport": "Calcio",
+    "competition": "FA Cup",
+    "title": "Bradford City-Arsenal",
+    "channels": "HBO Max",
+    "sources": [
+      "Virgilio"
+    ],
+    "date": "2027-01-08"
   }
 ]

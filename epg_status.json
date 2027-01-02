@@ -688,6 +688,126 @@
       "broadcasters": [
         "Sky Sport Calcio"
       ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "01:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "06:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport Tennis"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "08:00",
+      "title": "",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "09:00",
+      "title": "Italia-Ungheria",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "14:35",
+      "title": "Al Faisaly-Al Hilal",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "17:00",
+      "title": "Usa-Italia",
+      "broadcasters": [
+        "Rai Sport"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "18:00",
+      "title": "Al Ahli-Diriyah",
+      "broadcasters": [
+        "Sportitalia"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "title": "Baskonia-Virtus Bologna",
+      "broadcasters": [
+        "Sky Sport Basket"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "title": "Borussia Dortmund-Mainz",
+      "broadcasters": [
+        "Sky Sport Calcio"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "title": "Crotone-Sorrento",
+      "broadcasters": [
+        "Sky Sport 1"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "title": "Leicester City-Wigan Athletic",
+      "broadcasters": [
+        "HBO Max"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "title": "Sandro Abate-Defender Giovinazzo",
+      "broadcasters": [
+        "Sky Sport Arena"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "title": "Southampton-Millwall",
+      "broadcasters": [
+        "HBO Max"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:30",
+      "title": "Wolverhampton-Everton",
+      "broadcasters": [
+        "HBO Max"
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "time": "20:45",
+      "title": "Bradford City-Arsenal",
+      "broadcasters": [
+        "HBO Max"
+      ]
     }
   ]
 }
