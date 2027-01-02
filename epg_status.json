@@ -1,10 +1,11 @@
 {
-  "generated_at": "2027-01-02T04:07:04.481286+00:00",
+  "generated_at": "2027-01-02T05:07:04.477775+00:00",
   "stale": false,
   "missing_channels": [],
   "epg_gaps": [
     "Sky Sport 259 · 259: soltanto voci generiche o finestre troppo lunghe",
-    "beIN SPORTS 1 (FR) · 700: nessun programma futuro importato"
+    "beIN SPORTS 1 (FR) · 700: nessun programma futuro importato",
+    "beIN SPORTS 3 (FR) · 702: nessun programma futuro importato"
   ],
   "unresolved_broadcasters": [
     "Dazn",
